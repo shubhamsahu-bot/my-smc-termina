@@ -1,0 +1,1914 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-15",
+  "runtimeRules": {
+    "shuffleOptions": true,
+    "freezeChartOnAnswer": true,
+    "showRuleReferenceAndWhyOthersWrong": true,
+    "wrongAnswerAction": "Log to MISTAKE_DATABASE, re-test after 3 questions, schedule spaced repetition 1/3/7/14/30d, queue 3 fresh windows of same rule"
+  },
+  "coverageByLecture": {
+    "L01": { "mcqCount": 5, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_AND_7_OF_7_SCREENSHOTS_NO_PDF" },
+    "L02": { "mcqCount": 13, "status": "100_PERCENT_VERIFIED_DOCS_AND_9_OF_9_SCREENSHOTS" },
+    "L03": { "mcqCount": 21, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_14_OF_14_SCREENSHOTS" },
+    "L04": { "mcqCount": 15, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_13_OF_13_SCREENSHOTS" },
+    "L05": { "mcqCount": 17, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_19_OF_19_SCREENSHOTS" },
+    "L06": { "mcqCount": 19, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_27_OF_27_SCREENSHOTS" },
+    "L07": { "mcqCount": 18, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_49_OF_49_SCREENSHOTS" },
+    "L08": { "mcqCount": 16, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_36_OF_36_SCREENSHOTS" },
+    "L09": { "mcqCount": 16, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_22_OF_22_SCREENSHOTS" },
+    "L10": { "mcqCount": 16, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_DOCS_AND_20_OF_20_SCREENSHOTS" },
+    "L11": { "mcqCount": 16, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_AND_32_OF_32_SCREENSHOTS_PDF_PENDING" },
+    "L12": { "mcqCount": 16, "status": "100_PERCENT_VERIFIED_RAW_TRANSCRIPT_AND_16_OF_16_SCREENSHOTS_PDF_PENDING" }
+  },
+  "totalQuestionsMigrated": 188,
+  "questions": [
+    {
+      "id": "L01-Q01", "lecture": "L01", "ruleIds": ["L01-I01", "L01-I02"], "topicId": "T00_SMC_FOUNDATION_AND_INSTITUTIONAL_LIQUIDITY_ORIGIN", "cumulative": false,
+      "prompt": "Lecture 01 ke hisaab se market me trillions / hazaaron-lakhon crore ka volume kaun chalata hai, aur kya wo EMA 50/100, RSI 60/40 ya trendline dekh kar trade karte hain?",
+      "correctOption": "Big Players (FIIs, DIIs, Banks, Institutions, Hedge Funds) — wo retail S/R, trendlines ya indicators par trade nahi karte",
+      "distractors": [
+        { "text": "Retail traders — aur Big Players RSI 60/40 crossover ka wait karte hain", "whyWrong": "L01-I02 kehta hai institutions retail indicators par kaam nahi karte." },
+        { "text": "Sirf option sellers jo pin bar aur hammer dekhte hain", "whyWrong": "Pin bar, hammer, inside bar retail tools hain (L01-I01)." },
+        { "text": "Market randomly chalta hai, volume ka koi role nahi", "whyWrong": "L01-I02 & L01-I05: institutional volume aur liquidity hi price chalati hai." }
+      ]
+    },
+    {
+      "id": "L01-Q02", "lecture": "L01", "ruleIds": ["L01-I03", "L01-I04"], "topicId": "T00_SMC_FOUNDATION_AND_INSTITUTIONAL_LIQUIDITY_ORIGIN", "cumulative": false,
+      "prompt": "Retail W-pattern jaisi cheezein kabhi-kabhi (speaker claim ~3-4/10 baar) kaam kyun karti hain?",
+      "correctOption": "Taaki retail ka bharosa bana rahe aur Big Players un zones ko manipulate kar ke liquidity build kar sakein; asli buying neeche ke zone se hoti hai",
+      "distractors": [
+        { "text": "Kyunki W neckline breakout hi institutional entry point hai", "whyWrong": "L01-I03: asli buying neeche ke zone se aati hai, neckline se nahi." },
+        { "text": "Retail patterns 0/10 baar kaam karte hain", "whyWrong": "L01-I04: agar bilkul kaam na karein to retail trade hi nahi karega aur liquidity nahi banegi." },
+        { "text": "Kyunki Big Players W-pattern complete hone ka wait karte hain", "whyWrong": "Institutions neeche ke zone me pehle hi position bana chuke hote hain." }
+      ]
+    },
+    {
+      "id": "L01-Q03", "lecture": "L01", "ruleIds": ["L01-I05", "L01-I06"], "topicId": "T00_SMC_FOUNDATION_AND_INSTITUTIONAL_LIQUIDITY_ORIGIN", "cumulative": false,
+      "prompt": "Big Players (10,000 Cr – 1 Lakh Cr orders) ko market ko sideways confusion zone me kyun chalana padta hai?",
+      "correctOption": "Itna bada order 1 click me fill nahi ho sakta — sideways me retail dono taraf buy/sell kar ke SL aur premium decay deta hai, jisse Big Players ka order fill hota hai",
+      "distractors": [
+        { "text": "Kyunki 10,000 Cr order bhi 10 lots ki tarah 1 second me fill ho jata hai", "whyWrong": "L01-I06: sirf chhote retail orders (10-100 lots) turant fill hote hain, institutional orders nahi." },
+        { "text": "Sideways ka matlab market me koi Big Player maujood nahi", "whyWrong": "Sideways zone hi institutional order-filling aur SL collection ka maidan hota hai." },
+        { "text": "Sideways zone me roz scalping karna sabse safe hota hai", "whyWrong": "L01-I06 & L06-H04: sideways me retail SL hits aur option decay se paisa khota hai." }
+      ]
+    },
+    {
+      "id": "L01-Q04", "lecture": "L01", "ruleIds": ["L01-I07"], "topicId": "T00_SMC_FOUNDATION_AND_INSTITUTIONAL_LIQUIDITY_ORIGIN", "cumulative": false,
+      "prompt": "Lecture 01 ka sabse main SMC Axiom (core rule) kya hai?",
+      "correctOption": "Agar aapko nahi pata ki liquidity kahan hai, to AAP khud liquidity hain (aap trap ho chuke hain)",
+      "distractors": [
+        { "text": "Agar aapko liquidity nahi dikhti, to 50 EMA laga kar trade lo", "whyWrong": "L01-I01/I07: SMC trader liquidity padhta hai, retail indicators nahi." },
+        { "text": "Liquidity sirf Daily timeframe par hoti hai", "whyWrong": "Har retail buy/sell order liquidity banata hai (L01-I05)." },
+        { "text": "Bina SL lagaye trade karne se aap liquidity nahi bante", "whyWrong": "SL na lagana ya galat jagah trade karna dono aapko counterparty fuel banata hai." }
+      ]
+    },
+    {
+      "id": "L01-Q05", "lecture": "L01", "ruleIds": ["L01-I05", "L01-I06", "L01-I07"], "topicId": "T00_SMC_FOUNDATION_AND_INSTITUTIONAL_LIQUIDITY_ORIGIN", "cumulative": false,
+      "prompt": "Price 45000 se 45100 aur 45150 tak kyun badhta hai, aur SMC seekhne ka mukhya maqsad kya hai?",
+      "correctOption": "Liquidity (counterparty orders/fuel) ke kaaran price move hota hai; SMC humein retail trap ke bajaye institutional liquidity footprint samajhna sikhata hai",
+      "distractors": [
+        { "text": "RSI overbought/oversold hone se price move hota hai", "whyWrong": "L01-I01/I02: indicators lagging retail tools hain, market ka fuel nahi." },
+        { "text": "SMC 100% bina loss ki guarantee deta hai", "whyWrong": "Market me koi guarantee nahi hoti; SMC logic aur liquidity probability par kaam karta hai." },
+        { "text": "SMC sirf candlestick patterns ka doosra naam hai", "whyWrong": "SMC institutional liquidity, structure mapping, PoI aur order flow par based hai (L01-I08)." }
+      ]
+    },
+
+    {
+      "id": "L02-Q01", "lecture": "L02", "ruleIds": ["L02-C08"], "topicId": "T01_FRACTAL_MTF_ALIGNMENT", "cumulative": false,
+      "prompt": "Fractal kya hai?",
+      "correctOption": "Bade shape ke andar chhote shapes ki layers",
+      "distractors": [
+        { "text": "Ek 5-candle indicator", "whyWrong": "Wo Williams Fractal hai, alag cheez (PDF+)." },
+        { "text": "Neckline breakout", "whyWrong": "Wo W pattern ka hissa hai." },
+        { "text": "Sirf 1m chart", "whyWrong": "Fractal saari timeframe layers ka rishta hai." }
+      ]
+    },
+    {
+      "id": "L02-Q02", "lecture": "L02", "ruleIds": ["L02-C14"], "topicId": "T01_FRACTAL_MTF_ALIGNMENT", "cumulative": false,
+      "prompt": "Ek poori 1H candle me kitni 1m candles (lecture model)?",
+      "correctOption": "60",
+      "distractors": [
+        { "text": "4", "whyWrong": "Ye 15m candles ki ginti hai." },
+        { "text": "12", "whyWrong": "Ye 5m candles ki ginti hai." },
+        { "text": "180", "whyWrong": "Ye 3 ghante ki 1m candles hain." }
+      ],
+      "xauusdDataNote": "First 1H candle of XAUUSD trading day starts at 01:02, so actual count on that bar can be slightly less than 60."
+    },
+    {
+      "id": "L02-Q03", "lecture": "L02", "ruleIds": ["L02-C16"], "topicId": "T03_PULLBACK_VS_LTF_TREND_AND_IMAGE_TRAP", "cumulative": false,
+      "prompt": "1H up hai, 1m par LH-LL. Abhi kya ho raha hai?",
+      "correctOption": "Ho sakta hai 1H ka pullback ho",
+      "distractors": [
+        { "text": "Bada trend pakka down", "whyWrong": "Ek LTF se HTF trend tay nahi hota." },
+        { "text": "W confirm ho gaya", "whyWrong": "Iska koi saboot nahi dikhaya gaya." },
+        { "text": "Market band hai", "whyWrong": "Candles chal rahi hain." }
+      ]
+    },
+    {
+      "id": "L02-Q04", "lecture": "L02", "ruleIds": ["L02-C02", "L02-C04"], "topicId": "T02_RETAIL_W_TRAP_AND_ZONE_ORIGIN", "cumulative": false,
+      "prompt": "Lecture ke hisaab se W me asli buying kahan se aayi?",
+      "correctOption": "Neeche ke zone se",
+      "distractors": [
+        { "text": "Neckline break se", "whyWrong": "Yahi retail ki kahani hai." },
+        { "text": "Target level se", "whyWrong": "Target exit ke liye hai." },
+        { "text": "Retest candle ke High se", "whyWrong": "Speaker ne neeche ka zone bataya." }
+      ]
+    },
+    {
+      "id": "L02-Q05", "lecture": "L02", "ruleIds": ["L02-C05"], "topicId": "T02_RETAIL_W_TRAP_AND_ZONE_ORIGIN", "cumulative": false,
+      "prompt": "Zone se entry ka fayda?",
+      "correctOption": "Chhota SL aur zyada momentum",
+      "distractors": [
+        { "text": "Guaranteed profit", "whyWrong": "Market me koi guarantee nahi hoti." },
+        { "text": "SL ki zarurat nahi", "whyWrong": "Lecture SL lagane ko kehta hai." },
+        { "text": "W complete hone ka pakka saboot", "whyWrong": "Entry W complete hone se pehle hoti hai." }
+      ]
+    },
+    {
+      "id": "L02-Q06", "lecture": "L02", "ruleIds": ["L02-C11"], "topicId": "T01_FRACTAL_MTF_ALIGNMENT", "cumulative": false,
+      "prompt": "Sirf 5m dekhkar trade lena kaisa?",
+      "correctOption": "Puzzle ka ek tukda; TF combine karo",
+      "distractors": [
+        { "text": "Kaafi hai", "whyWrong": "Poori image nahi dikhti." },
+        { "text": "1m aur sahi hoga", "whyWrong": "Wo bhi sirf ek hi tukda hai." },
+        { "text": "Daily akela kaafi", "whyWrong": "Daily se exact entry jagah nahi dikhti (L02-C23)." }
+      ]
+    },
+    {
+      "id": "L02-Q07", "lecture": "L02", "ruleIds": ["L02-C13"], "topicId": "T01_FRACTAL_MTF_ALIGNMENT", "cumulative": false,
+      "prompt": "1m par structures zyada kyun dikhte hain?",
+      "correctOption": "Candles zyada, isliye structures aur 'images' zyada",
+      "distractors": [
+        { "text": "Data galat hai", "whyWrong": "Aisa lecture me nahi kaha." },
+        { "text": "1m ka price alag hota hai", "whyWrong": "Wahi price data hota hai." },
+        { "text": "Trend har minute badalta hai", "whyWrong": "Chhota move trend badalna nahi hota." }
+      ]
+    },
+    {
+      "id": "L02-Q08", "lecture": "L02", "ruleIds": ["L02-C15"], "topicId": "T01_FRACTAL_MTF_ALIGNMENT", "cumulative": false,
+      "prompt": "1H candle ke andar 1m price uske High se upar ja sakta hai?",
+      "correctOption": "Nahi",
+      "distractors": [
+        { "text": "Haan, pullback me", "whyWrong": "Us hour ki har 1m candle 1H High-Low range ke andar hoti hai." },
+        { "text": "Haan, news par", "whyWrong": "Tab 1H High bhi wahi ban jata." },
+        { "text": "Sirf green candle me", "whyWrong": "Rang se koi farak nahi padta." }
+      ]
+    },
+    {
+      "id": "L02-Q09", "lecture": "L02", "ruleIds": ["L02-C19"], "topicId": "T03_PULLBACK_VS_LTF_TREND_AND_IMAGE_TRAP", "cumulative": false,
+      "prompt": "1H candle ke andar SELL ka mauka kahan dikhaya?",
+      "correctOption": "Neeche jane ke baad upar ke tap par, LTF me",
+      "distractors": [
+        { "text": "Candle ke Low par", "whyWrong": "Wo target tha, entry nahi." },
+        { "text": "Candle close hone ke baad hi", "whyWrong": "Tab move nikal chuka hota hai." },
+        { "text": "1H chart se hi", "whyWrong": "1H par ye entry jagah nahi dikhti." }
+      ]
+    },
+    {
+      "id": "L02-Q10", "lecture": "L02", "ruleIds": ["L02-C22"], "topicId": "T03_PULLBACK_VS_LTF_TREND_AND_IMAGE_TRAP", "cumulative": false,
+      "prompt": "Downtrend me chhota upar move. Lecture ka matlab?",
+      "correctOption": "Liquidity lene wala minor pullback ho sakta hai",
+      "distractors": [
+        { "text": "Trend pakka palat gaya", "whyWrong": "Sirf ek chhote move se reversal tay nahi." },
+        { "text": "W confirm", "whyWrong": "Koi saboot nahi." },
+        { "text": "Hamesha SL hit karke girega", "whyWrong": "'Hamesha' lecture se saabit nahi." }
+      ]
+    },
+    {
+      "id": "L02-Q11", "lecture": "L02", "ruleIds": ["L02-C23"], "topicId": "T03_PULLBACK_VS_LTF_TREND_AND_IMAGE_TRAP", "cumulative": false,
+      "prompt": "Daily down pata hai. Kya abhi bhi baaki hai?",
+      "correctOption": "Selling kahan se aayegi",
+      "distractors": [
+        { "text": "Kuch nahi, turant SELL", "whyWrong": "Entry jagah abhi pata nahi." },
+        { "text": "Daily ignore karo", "whyWrong": "Direction kaam ki hai." },
+        { "text": "Sirf expiry date", "whyWrong": "Jagah ka jawab LTF se milta hai." }
+      ]
+    },
+    {
+      "id": "L02-Q12", "lecture": "L02", "ruleIds": ["L02-C24"], "topicId": "T03_PULLBACK_VS_LTF_TREND_AND_IMAGE_TRAP", "cumulative": false,
+      "prompt": "Lamba up trend dekhkar sabse bada khatra?",
+      "correctOption": "'Image' me bandh kar aankh band BUY",
+      "distractors": [
+        { "text": "Trend hamesha chalega", "whyWrong": "Trap ki sambhavna ignore ho rahi hai." },
+        { "text": "Turant SELL hi sahi", "whyWrong": "Sirf lambai se reversal tay nahi hota." },
+        { "text": "Chart band kar do", "whyWrong": "Lecture saare TF dekhne aur mapping karne ko kehta hai." }
+      ]
+    },
+    {
+      "id": "L02-Q13", "lecture": "L02", "ruleIds": ["L02-C21", "L02-C26"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Price kahan tak jayega, lecture ke hisaab se kaise pata chalega?",
+      "correctOption": "Structure Mapping se (agla part)",
+      "distractors": [
+        { "text": "Neckline se", "whyWrong": "Retail tareeka hai." },
+        { "text": "Candle ke rang se", "whyWrong": "Rang pehle se pata nahi hota." },
+        { "text": "14 din ya 40 din ginkar", "whyWrong": "Din ginkar target tay nahi hota; Structure Mapping se hota hai (aur L02 visual E60 me actual move ~14 din / 13d 22h 10m tha)." }
+      ]
+    },
+
+    {
+      "id": "L03-Q01", "lecture": "L03", "ruleIds": ["L03-R01"], "topicId": "T04_BOS_AND_CONTINUATION", "cumulative": false,
+      "prompt": "Mapping ke 3 hisse?",
+      "correctOption": "BOS, CHoCH, IDM",
+      "distractors": [
+        { "text": "OB/FVG/BOS", "whyWrong": "OB/FVG aage ke topic hain." },
+        { "text": "HH/HL/RSI", "whyWrong": "RSI indicator SMC mapping nahi." },
+        { "text": "S/R/Trendline", "whyWrong": "Lecture rule nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q02", "lecture": "L03", "ruleIds": ["L03-R19", "L03-R20"], "topicId": "T06_BODY_CLOSE_VS_WICK_SWEEP", "cumulative": false,
+      "prompt": "Wick purane high ke upar, close neeche",
+      "correctOption": "Sweep",
+      "distractors": [
+        { "text": "BOS", "whyWrong": "Body close nahi hua." },
+        { "text": "CHoCH", "whyWrong": "Body close nahi aur direction bhi nahi." },
+        { "text": "IDM confirm", "whyWrong": "Ye structure high hai, IDM nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q03", "lecture": "L03", "ruleIds": ["L03-R21"], "topicId": "T06_BODY_CLOSE_VS_WICK_SWEEP", "cumulative": false,
+      "prompt": "Wick ke baad BOS kab?",
+      "correctOption": "Close > wick High",
+      "distractors": [
+        { "text": "> purana level", "whyWrong": "Sweep ke baad level wick extreme par shift ho gaya, purana level kaafi nahi." },
+        { "text": "Koi bhi nayi wick", "whyWrong": "Wick nahi chalti, body close chahiye." },
+        { "text": "Turant green candle", "whyWrong": "Rang se nahi, wick High ke upar close se." }
+      ]
+    },
+    {
+      "id": "L03-Q04", "lecture": "L03", "ruleIds": ["L03-R10"], "topicId": "T05_CHOCH_AND_DOUBLE_CHOCH", "cumulative": false,
+      "prompt": "Uptrend me HL ke neeche close",
+      "correctOption": "CHoCH",
+      "distractors": [
+        { "text": "BOS", "whyWrong": "Trend ke khilaf break hai." },
+        { "text": "IDM", "whyWrong": "HL external safe level tha." },
+        { "text": "Sweep", "whyWrong": "Body close hua hai." }
+      ]
+    },
+    {
+      "id": "L03-Q05", "lecture": "L03", "ruleIds": ["L03-R08"], "topicId": "T04_BOS_AND_CONTINUATION", "cumulative": false,
+      "prompt": "CHoCH ke baad naya LL toota",
+      "correctOption": "BOS",
+      "distractors": [
+        { "text": "CHoCH", "whyWrong": "Trend pehle hi badal chuka hai." },
+        { "text": "IDM", "whyWrong": "Ye external continuation break hai." },
+        { "text": "Kuch nahi", "whyWrong": "Valid continuation break hai." }
+      ]
+    },
+    {
+      "id": "L03-Q06", "lecture": "L03", "ruleIds": ["L03-R13"], "topicId": "T05_CHOCH_AND_DOUBLE_CHOCH", "cumulative": false,
+      "prompt": "Downtrend CHoCH point",
+      "correctOption": "LL ke left ka nearest LH",
+      "distractors": [
+        { "text": "Sabse door LH", "whyWrong": "Door wala LH nahi lete." },
+        { "text": "Right side high", "whyWrong": "Right side kabhi CHoCH point nahi (R14)." },
+        { "text": "IDM", "whyWrong": "IDM par CHoCH nahi (R18)." }
+      ]
+    },
+    {
+      "id": "L03-Q07", "lecture": "L03", "ruleIds": ["L03-R15"], "topicId": "T04_BOS_AND_CONTINUATION", "cumulative": false,
+      "prompt": "BOS se pehle chhota high",
+      "correctOption": "HH nahi",
+      "distractors": [
+        { "text": "HH", "whyWrong": "Purane high se neeche hai." },
+        { "text": "CHoCH", "whyWrong": "Trend break nahi hua." },
+        { "text": "HL", "whyWrong": "HL low hota hai, high nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q08", "lecture": "L03", "ruleIds": ["L03-R26"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "IDM kaun?",
+      "correctOption": "High ke left ka nearest valid pullback low",
+      "distractors": [
+        { "text": "2nd/3rd swing", "whyWrong": "Door wala swing nahi." },
+        { "text": "Right side", "whyWrong": "Right side kabhi nahi (R27)." },
+        { "text": "Sabse bada low", "whyWrong": "Size ka rule nahi hai." }
+      ]
+    },
+    {
+      "id": "L03-Q09", "lecture": "L03", "ruleIds": ["L03-R28"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "HH kab confirm?",
+      "correctOption": "IDM liya",
+      "distractors": [
+        { "text": "Naya high bante hi", "whyWrong": "Price aur upar ja sakta hai." },
+        { "text": "Green close", "whyWrong": "Rang se confirm nahi." },
+        { "text": "BOS se pehle", "whyWrong": "IDM liye bina HH mark nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q10", "lecture": "L03", "ruleIds": ["L03-R29"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "HL kab confirm?",
+      "correctOption": "BOS",
+      "distractors": [
+        { "text": "IDM liya", "whyWrong": "Wo HH confirm karne ke liye hai." },
+        { "text": "Pehli green candle", "whyWrong": "Structure confirmation nahi." },
+        { "text": "Low bante hi", "whyWrong": "Lowest point pehle se pata nahi chalta." }
+      ]
+    },
+    {
+      "id": "L03-Q11", "lecture": "L03", "ruleIds": ["L03-R30"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "IDM sirf wick se chhua gaya",
+      "correctOption": "Liya maana",
+      "distractors": [
+        { "text": "Close chahiye", "whyWrong": "Body close BOS/CHoCH ka rule hai, IDM ka nahi." },
+        { "text": "Invalid", "whyWrong": "Wick/tap se IDM valid hai." },
+        { "text": "CHoCH", "whyWrong": "IDM lena CHoCH nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q12", "lecture": "L03", "ruleIds": ["L03-R31", "L03-R32"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Seedha rally, pullback nahi",
+      "correctOption": "HH mark nahi, wait",
+      "distractors": [
+        { "text": "HH mark", "whyWrong": "Bina IDM HH mark nahi hota." },
+        { "text": "Door wale low ko IDM", "whyWrong": "Sirf valid nearest pullback chalta hai." },
+        { "text": "CHoCH", "whyWrong": "Koi break nahi hua." }
+      ]
+    },
+    {
+      "id": "L03-Q13", "lecture": "L03", "ruleIds": ["L03-R35", "L03-R36"], "topicId": "T07_VALID_PULLBACK_AND_INSIDE_BAR", "cumulative": false,
+      "prompt": "Valid swing ki shartein",
+      "correctOption": "Liquidity grab + body close",
+      "distractors": [
+        { "text": "Sirf 3 candle", "whyWrong": "Liquidity grab aur body close zaroori." },
+        { "text": "Sirf wick", "whyWrong": "Body close zaroori (R36)." },
+        { "text": "Sirf rang badalna", "whyWrong": "Rang se swing tay nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q14", "lecture": "L03", "ruleIds": ["L03-R38"], "topicId": "T07_VALID_PULLBACK_AND_INSIDE_BAR", "cumulative": false,
+      "prompt": "Sirf inside candle ka low toota",
+      "correctOption": "Invalid",
+      "distractors": [
+        { "text": "Valid", "whyWrong": "Mother candle ka low tootna zaroori (E02)." },
+        { "text": "CHoCH", "whyWrong": "Inside bar noise hai." },
+        { "text": "BOS", "whyWrong": "Structure break nahi." }
+      ]
+    },
+    {
+      "id": "L03-Q15", "lecture": "L03", "ruleIds": ["L03-R12"], "topicId": "T05_CHOCH_AND_DOUBLE_CHOCH", "cumulative": false,
+      "prompt": "CHoCH ke baad BOS nahi, ulta level toota",
+      "correctOption": "Doosra CHoCH",
+      "distractors": [
+        { "text": "BOS", "whyWrong": "Ulta level toota hai." },
+        { "text": "IDM", "whyWrong": "External level break hua." },
+        { "text": "Pehla CHoCH cancel maan kar kuch nahi", "whyWrong": "Double CHoCH mark hota hai." }
+      ]
+    },
+    {
+      "id": "L03-Q16", "lecture": "L03", "ruleIds": ["L03-R24"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "HH-HL ke andar chhota high toota",
+      "correctOption": "Ignore",
+      "distractors": [
+        { "text": "CHoCH", "whyWrong": "Internal structure external CHoCH nahi." },
+        { "text": "BOS", "whyWrong": "External HH nahi toota." },
+        { "text": "Naya HH", "whyWrong": "HH-HL range ke andar hai." }
+      ]
+    },
+    {
+      "id": "L03-Q17", "lecture": "L03", "ruleIds": ["L03-R42"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Gap up LH ke upar close",
+      "correctOption": "CHoCH",
+      "distractors": [
+        { "text": "Gap ignore", "whyWrong": "Gap ko 1 candle maante hain (R41)." },
+        { "text": "BOS", "whyWrong": "Downtrend ke khilaf break hai." },
+        { "text": "Sweep", "whyWrong": "Body close upar hua hai." }
+      ]
+    },
+    {
+      "id": "L03-Q18", "lecture": "L03", "ruleIds": ["L03-R44", "L03-R46"], "topicId": "T08_IDM_AND_FULL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Mapping kahan se?",
+      "correctOption": "HTF ka lowest/highest point",
+      "distractors": [
+        { "text": "Aaj ki candle", "whyWrong": "Beech se shuru nahi karte." },
+        { "text": "Koi bhi 1m swing", "whyWrong": "HTF extreme zaroori." },
+        { "text": "2001 se har candle", "whyWrong": "Zoom-out extreme se shuru karte hain." }
+      ]
+    },
+    {
+      "id": "L03-Q19", "lecture": "L03", "ruleIds": ["L03-R34"], "topicId": "T07_VALID_PULLBACK_AND_INSIDE_BAR", "cumulative": false,
+      "prompt": "Swing par sirf wick gayi, close nahi",
+      "correctOption": "Agla valid swing IDM",
+      "distractors": [
+        { "text": "Wahi IDM", "whyWrong": "Body close bina wo swing valid IDM nahi." },
+        { "text": "Koi IDM kabhi nahi", "whyWrong": "Peeche agla valid swing check karte hain." },
+        { "text": "HH badlo", "whyWrong": "HH candidate wahi rehta hai." }
+      ]
+    },
+    {
+      "id": "L03-Q20", "lecture": "L03", "ruleIds": ["L03-R17"], "topicId": "T05_CHOCH_AND_DOUBLE_CHOCH", "cumulative": false,
+      "prompt": "Down se up CHoCH ke turant baad CHoCH point",
+      "correctOption": "Last LL",
+      "distractors": [
+        { "text": "Purana LH", "whyWrong": "Wo to abhi toot kar CHoCH bana." },
+        { "text": "IDM", "whyWrong": "IDM CHoCH point nahi." },
+        { "text": "Abhi koi bhi high", "whyWrong": "Uptrend me CHoCH point low par hota hai." }
+      ]
+    },
+    {
+      "id": "L03-Q21", "lecture": "L03", "ruleIds": ["L02-C16", "L03-R10"], "topicId": "T05_CHOCH_AND_DOUBLE_CHOCH", "cumulative": true,
+      "prompt": "1m par CHoCH, 1H up, ye kya ho sakta hai?",
+      "correctOption": "1H ka pullback",
+      "distractors": [
+        { "text": "1H trend pakka badla", "whyWrong": "LTF CHoCH se HTF trend tay nahi hota (L02-C16)." },
+        { "text": "Market band", "whyWrong": "Price active hai." },
+        { "text": "BOS on 1H", "whyWrong": "1m CHoCH 1H BOS nahi." }
+      ]
+    },
+
+    {
+      "id": "L04-Q01", "lecture": "L04", "ruleIds": ["L04-F03"], "topicId": "T09_HEALTHY_UNHEALTHY_PA_AND_FVG", "cumulative": false,
+      "prompt": "Bullish FVG?",
+      "correctOption": "C1 High - C3 Low",
+      "distractors": [
+        { "text": "C2 High-Low", "whyWrong": "C2 skip hoti hai." },
+        { "text": "C1 Low-C3 High", "whyWrong": "Ye bearish FVG ki formula hai." },
+        { "text": "C1 close-C2 open", "whyWrong": "Wo opening gap hai, 3-candle FVG nahi." }
+      ]
+    },
+    {
+      "id": "L04-Q02", "lecture": "L04", "ruleIds": ["L04-F04"], "topicId": "T09_HEALTHY_UNHEALTHY_PA_AND_FVG", "cumulative": false,
+      "prompt": "Bearish FVG?",
+      "correctOption": "C3 High - C1 Low",
+      "distractors": [
+        { "text": "C1 High-C3 Low", "whyWrong": "Ye bullish FVG hai." },
+        { "text": "C2 body", "whyWrong": "C2 skip hoti hai." },
+        { "text": "C3 close", "whyWrong": "Wick extreme (High) lete hain." }
+      ]
+    },
+    {
+      "id": "L04-Q03", "lecture": "L04", "ruleIds": ["L04-F05"], "topicId": "T09_HEALTHY_UNHEALTHY_PA_AND_FVG", "cumulative": false,
+      "prompt": "C3 Low, C1 High ko chhuta",
+      "correctOption": "FVG nahi",
+      "distractors": [
+        { "text": "Chhota FVG", "whyWrong": "Khali jagah zero hai." },
+        { "text": "Valid", "whyWrong": "Touch matlab imbalance bhar gaya." },
+        { "text": "OB", "whyWrong": "OB alag concept hai." }
+      ]
+    },
+    {
+      "id": "L04-Q04", "lecture": "L04", "ruleIds": ["L04-F06"], "topicId": "T09_HEALTHY_UNHEALTHY_PA_AND_FVG", "cumulative": false,
+      "prompt": "Bada FVG zyada strong?",
+      "correctOption": "Zaroori nahi",
+      "distractors": [
+        { "text": "Haan", "whyWrong": "Speaker ke hisaab se chhota-bada barabar." },
+        { "text": "Chhota bekaar", "whyWrong": "Chhota FVG bhi valid aur strong ho sakta hai." },
+        { "text": "Rang se tay", "whyWrong": "Rang matter nahi karta." }
+      ]
+    },
+    {
+      "id": "L04-Q05", "lecture": "L04", "ruleIds": ["L04-F10", "L04-F12"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": true,
+      "prompt": "Uptrend search zone",
+      "correctOption": "IDM-HL",
+      "distractors": [
+        { "text": "HH-IDM", "whyWrong": "Is hisse me search mana hai (F12)." },
+        { "text": "HL ke neeche", "whyWrong": "External range se bahar hai." },
+        { "text": "Poora chart", "whyWrong": "Sirf IDM se HL ke beech." }
+      ]
+    },
+    {
+      "id": "L04-Q06", "lecture": "L04", "ruleIds": ["L04-O02", "L04-O05"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": false,
+      "prompt": "Uptrend OB",
+      "correctOption": "Last selling + FVG",
+      "distractors": [
+        { "text": "Last buying", "whyWrong": "Wo downtrend OB hai." },
+        { "text": "Koi FVG candle", "whyWrong": "Har FVG candle OB nahi (O07)." },
+        { "text": "Sabse badi green", "whyWrong": "Rang/size se OB tay nahi." }
+      ]
+    },
+    {
+      "id": "L04-Q07", "lecture": "L04", "ruleIds": ["L04-O06"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": false,
+      "prompt": "OB me FVG nahi",
+      "correctOption": "Shift agli candle",
+      "distractors": [
+        { "text": "Wahi OB", "whyWrong": "FVG zaroori hai (O05)." },
+        { "text": "Trade ulta", "whyWrong": "Aisa koi rule nahi." },
+        { "text": "IDM badlo", "whyWrong": "IDM structure se tay hota hai." }
+      ]
+    },
+    {
+      "id": "L04-Q08", "lecture": "L04", "ruleIds": ["L04-O08", "L04-O04"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": false,
+      "prompt": "Green candle ka low sabse neeche",
+      "correctOption": "Wahi last selling",
+      "distractors": [
+        { "text": "Pichli red", "whyWrong": "Usme kam selling hui thi." },
+        { "text": "Rang se tay", "whyWrong": "Rang matter nahi karta (O04)." },
+        { "text": "Koi nahi", "whyWrong": "Sabse neeche low wali valid candidate hai." }
+      ]
+    },
+    {
+      "id": "L04-Q09", "lecture": "L04", "ruleIds": ["L04-O11"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": false,
+      "prompt": "3 OB ek leg me",
+      "correctOption": "Pehla (IDM paas) + extreme",
+      "distractors": [
+        { "text": "Beech wala", "whyWrong": "Beech wale weak/temporary move dete hain." },
+        { "text": "Teeno", "whyWrong": "Multiple OB rule ignore ho raha hai." },
+        { "text": "Sabse bada", "whyWrong": "Size nahi, location matter karti hai." }
+      ]
+    },
+    {
+      "id": "L04-Q10", "lecture": "L04", "ruleIds": ["L04-W01"], "topicId": "T11_ORDER_FLOW_TAPPED_UNTAPPED", "cumulative": false,
+      "prompt": "Downtrend order flow",
+      "correctOption": "Last buying pullback",
+      "distractors": [
+        { "text": "Selling pullback", "whyWrong": "Wo trend leg hai." },
+        { "text": "Ek candle", "whyWrong": "Ek candle OB hoti hai, OF poori pullback leg." },
+        { "text": "IDM", "whyWrong": "IDM entry OF nahi (W02)." }
+      ]
+    },
+    {
+      "id": "L04-Q11", "lecture": "L04", "ruleIds": ["L04-W02"], "topicId": "T11_ORDER_FLOW_TAPPED_UNTAPPED", "cumulative": true,
+      "prompt": "Pehla pullback (HH/LL ke sabse paas)",
+      "correctOption": "IDM",
+      "distractors": [
+        { "text": "Entry OF", "whyWrong": "IDM entry OF nahi hota (E06)." },
+        { "text": "Extreme", "whyWrong": "Extreme CHoCH point ke paas hota hai." },
+        { "text": "BOS", "whyWrong": "BOS external break hai." }
+      ]
+    },
+    {
+      "id": "L04-Q12", "lecture": "L04", "ruleIds": ["L04-W04"], "topicId": "T11_ORDER_FLOW_TAPPED_UNTAPPED", "cumulative": false,
+      "prompt": "Tapped OF",
+      "correctOption": "Khatam",
+      "distractors": [
+        { "text": "Zyada strong", "whyWrong": "Tapped OF invalid/exhausted ho jata hai." },
+        { "text": "CHoCH", "whyWrong": "Tap CHoCH nahi banata." },
+        { "text": "Naya IDM", "whyWrong": "Tapped OF naya IDM nahi." }
+      ]
+    },
+    {
+      "id": "L04-Q13", "lecture": "L04", "ruleIds": ["L04-R04"], "topicId": "T12_REFINED_ORDER_BLOCK", "cumulative": false,
+      "prompt": "OB ne pichla low wick se liya",
+      "correctOption": "Wick hissa",
+      "distractors": [
+        { "text": "Poori candle", "whyWrong": "Wick case me sirf wick refine karte hain." },
+        { "text": "50% body", "whyWrong": "Wo body-take case hai (R05)." },
+        { "text": "Pichli candle", "whyWrong": "Sweep karne wali OB candle ka wick hissa." }
+      ]
+    },
+    {
+      "id": "L04-Q14", "lecture": "L04", "ruleIds": ["L04-F02"], "topicId": "T09_HEALTHY_UNHEALTHY_PA_AND_FVG", "cumulative": false,
+      "prompt": "FVG kahan banta hai?",
+      "correctOption": "Unhealthy PA",
+      "distractors": [
+        { "text": "Sideways", "whyWrong": "Sideways healthy PA hota hai." },
+        { "text": "Har candle", "whyWrong": "Displacement chahiye." },
+        { "text": "Sirf gap open", "whyWrong": "Normal 3-candle unhealthy PA me banta hai." }
+      ]
+    },
+    {
+      "id": "L04-Q15", "lecture": "L04", "ruleIds": ["L03-R10", "L04-F10", "L04-F11", "L04-F13"], "topicId": "T10_SEARCH_ZONE_AND_ORDER_BLOCKS", "cumulative": true,
+      "prompt": "CHoCH ke baad purane zone?",
+      "correctOption": "Naya structure, naya IDM, nayi zone",
+      "distractors": [
+        { "text": "Purana zone", "whyWrong": "Trend/bias badal gaya hai." },
+        { "text": "Bias ignore", "whyWrong": "Ulte bias me zones fail hote hain (F13)." },
+        { "text": "Bina IDM turant", "whyWrong": "Bina IDM search zone valid nahi (F12)." }
+      ]
+    },
+
+    {
+      "id": "L05-Q01", "lecture": "L05", "ruleIds": ["L05-Q01", "L05-Q03"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": true,
+      "prompt": "OB aur FVG perfect dikh rahe hain, lekin koi liquidity grab nahi hua. Lecture 05 ka kya rule hai?",
+      "correctOption": "Bina liquidity ke OB/FVG bekaar hain; liquidity hi market ka fuel hai",
+      "distractors": [
+        { "text": "OB/FVG akela kaafi hai, turant trade lo", "whyWrong": "L05-Q03 kehta hai market liquidity par chalta hai, sirf OB/FVG par nahi." },
+        { "text": "Sirf candle colour dekho", "whyWrong": "Colour matter nahi karta (L04-O04, E12)." },
+        { "text": "SL hata kar entry lo", "whyWrong": "Bina SL trading rules ke khilaf hai." }
+      ]
+    },
+    {
+      "id": "L05-Q02", "lecture": "L05", "ruleIds": ["L05-Q05", "L05-Q06"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": false,
+      "prompt": "Daily trend UP hai aur aaj price ne PDL (Previous Day Low) grab kar liya. Primary target kya hoga?",
+      "correctOption": "PDH (Previous Day High)",
+      "distractors": [
+        { "text": "Naya Lower Low", "whyWrong": "Daily trend UP hai, PDL grab with-trend buying setup banata hai." },
+        { "text": "Sirf 5m ka sabse nazdeeki minor candle high", "whyWrong": "Case 1 (UP + PDL grab) me full target PDH / Equal Highs hota hai." },
+        { "text": "Koi target nahi, market sideways rahega", "whyWrong": "PDL fuel ke baad with-trend move PDH tak target karta hai." }
+      ]
+    },
+    {
+      "id": "L05-Q03", "lecture": "L05", "ruleIds": ["L05-Q05", "L05-Q07", "L05-Q15"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": false,
+      "prompt": "Daily trend UP hai aur price ne PDH grab kar liya. Counter-trend SELL ka target kahan tak hoga?",
+      "correctOption": "Sirf bacha hua untapped LTF PoI (uske baad trend fir UP continue kar sakta hai)",
+      "distractors": [
+        { "text": "Seedha PDL tak", "whyWrong": "PDL target tab hota hai jab Daily trend DOWN ho (Case 3, L05-Q08)." },
+        { "text": "Monthly Low tak", "whyWrong": "Against-trend counter trade ka target chhota aur last untapped PoI par limited hota hai." },
+        { "text": "PDH ke upar breakout BUY karo", "whyWrong": "PDH liquidity grab ke upar chasing retail trap hai." }
+      ]
+    },
+    {
+      "id": "L05-Q04", "lecture": "L05", "ruleIds": ["L05-Q08", "L05-Q09", "L05-Q10"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": false,
+      "prompt": "Daily trend DOWN hai aur price ne PDL grab kar liya. Price upar kahan tak jaa sakta hai?",
+      "correctOption": "Bache hue untapped PoI tak bounce, phir DOWN resume (aage tabhi jayega jab koi untapped PoI na bache)",
+      "distractors": [
+        { "text": "Hamesha PDH tak jayega", "whyWrong": "Case 4 me trend DOWN hai; untapped PoI price ko rok kar wapas neeche bhejta hai." },
+        { "text": "Trend permanently UP badal gaya", "whyWrong": "Sirf PDL grab se Daily trend change nahi hota." },
+        { "text": "Koi bounce nahi hoga", "whyWrong": "PDL liquidity grab ke baad remaining PoI tak counter bounce aata hai." }
+      ]
+    },
+    {
+      "id": "L05-Q05", "lecture": "L05", "ruleIds": ["L05-Q12", "L05-Q13", "L05-Q39", "L03-R47"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": true,
+      "prompt": "PDH/PDL grab hone ke baad LTF (5m/1m) par pehle left swing ke break ko kya maante hain aur kyun?",
+      "correctOption": "Entry planning ke liye CHoCH maante hain (mindset alignment + active HTF PoI), halanki structural trend nahi badla",
+      "distractors": [
+        { "text": "Hamesha sirf IDM hi maante hain, kabhi CHoCH nahi", "whyWrong": "L03-R47 aur L05-Q12/Q39 is specific PDH/PDL exception ko unlock karte hain." },
+        { "text": "Permanent HTF trend reversal confirm ho gaya", "whyWrong": "L05-Q13 kehta hai ye sirf entry planning ke liye hai, asli trend nahi badla." },
+        { "text": "Isse ignore kar ke direct breakout par entry lo", "whyWrong": "L05-Q14 kehta hai CHoCH + PoI tap confirmation zaroori hai." }
+      ]
+    },
+    {
+      "id": "L05-Q06", "lecture": "L05", "ruleIds": ["L05-Q15", "L05-Q16"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": false,
+      "prompt": "Ek hi din me counter-trade (against Daily trend) apna untapped PoI target hit kar deta hai. Agla valid step kya ho sakta hai?",
+      "correctOption": "Usi PoI se confirmation par with-trend (Daily trend ki disha me) doosra trade plan karna",
+      "distractors": [
+        { "text": "Counter-trade ko aur hold kar ke opposite PDH/PDL tak rakhna", "whyWrong": "PoI se main trend wapas resume hone ki high sambhavna hoti hai." },
+        { "text": "Ek din me do trade bilkul mana hain", "whyWrong": "L05-Q16 me speaker ne 29 Nov+1 example me dual-trade day dikhaya hai." },
+        { "text": "Bina confirmation ke usi PoI par ulta trade karna", "whyWrong": "Confirmation (CHoCH/PoI tap) zaroori hai (L05-Q14)." }
+      ]
+    },
+    {
+      "id": "L05-Q07", "lecture": "L05", "ruleIds": ["L05-Q11", "L05-Q38", "L05-Q42"], "topicId": "T13_LIQUIDITY_FUNDAMENTALS_AND_PDH_PDL", "cumulative": true,
+      "prompt": "Gap-down open ne PDL sweep kiya aur neeche mother candle + 4 inner candles + FVG bana. Is PoI ko kaise mark karoge?",
+      "correctOption": "Mother candle + saari inner candles + uske upar ka FVG = EK hi Inside-Bar OB PoI",
+      "distractors": [
+        { "text": "Har inner candle ko alag-alag OB mark karoge", "whyWrong": "L05-Q38 aur L04-O09 kehte hain pura inside-bar group ek hi PoI hota hai." },
+        { "text": "Gap-down ko ignore karoge kyunki normal candle nahi", "whyWrong": "L05-Q11/L03-R41: gap open PDH/PDL grab kar sakta hai aur FVG/1 candle jaisa kaam karta hai." },
+        { "text": "Sirf sabse chhoti inner red candle loge", "whyWrong": "Inner candle akele valid OB nahi hoti." }
+      ]
+    },
+    {
+      "id": "L05-Q08", "lecture": "L05", "ruleIds": ["L05-Q18", "L05-Q19"], "topicId": "T14_SWING_LIQUIDITY_AND_POST_CHOCH_RETRACEMENT", "cumulative": true,
+      "prompt": "Uptrend me BOS breakout hote hi retail BUY karta hai. Lecture 05 ke hisaab se sahi SMC action kya hai?",
+      "correctOption": "PoI par BUY karo aur BOS/High par SELL (exit/book) karo; kabhi BOS breakout par BUY nahi",
+      "distractors": [
+        { "text": "BOS breakout candle close par turant BUY karo", "whyWrong": "HH ke upar liquidity hoti hai; BOS par chasing retail trap hai (L05-Q19)." },
+        { "text": "BOS par chhota counter scalp zaroori hai", "whyWrong": "E18 correction: speaker ne 'High/BOS par SELL' kaha, 'chhota trade' nahi." },
+        { "text": "HL ke neeche BUY limit lagao", "whyWrong": "HL break hone par bearish CHoCH ho jata hai." }
+      ]
+    },
+    {
+      "id": "L05-Q09", "lecture": "L05", "ruleIds": ["L05-Q20", "L05-Q21", "L05-Q22", "L05-Q36"], "topicId": "T14_SWING_LIQUIDITY_AND_POST_CHOCH_RETRACEMENT", "cumulative": true,
+      "prompt": "Uptrend me abhi-abhi bearish CHoCH (body close below HL) hua hai. Turant aggressive SELL kyun nahi karna chahiye?",
+      "correctOption": "CHoCH ke baad pehle counter-move (buying retracement) aata hai jo pichle leg ke pehle untapped OB/FVG tak jata hai",
+      "distractors": [
+        { "text": "CHoCH ke baad market hamesha seedha 90 degree girta hai", "whyWrong": "L05-Q20/Q36: CHoCH ke baad normal pullback se bada counter-move aata hai." },
+        { "text": "Counter-move agle CHoCH level tak jata hai", "whyWrong": "L05-Q22/Q36: target pehla OB / order-flow OB hota hai, agla CHoCH kabhi nahi." },
+        { "text": "CHoCH hote hi trend wapas UP ho jata hai", "whyWrong": "Trend DOWN badal chuka hai; counter-move sirf PoI tap karne aata hai (L05-Q23)." }
+      ]
+    },
+    {
+      "id": "L05-Q10", "lecture": "L05", "ruleIds": ["L05-Q21", "L05-Q37"], "topicId": "T14_SWING_LIQUIDITY_AND_POST_CHOCH_RETRACEMENT", "cumulative": true,
+      "prompt": "Post-CHoCH counter-move ke liye pehla OB already toot (break ho) chuka hai. Ab kis PoI par focus karoge?",
+      "correctOption": "Extreme untouched OB/FVG par fallback karo (Bank Nifty 30m example)",
+      "distractors": [
+        { "text": "Toote hue pehle OB se hi dobara entry lo", "whyWrong": "L05-Q37: pehle OB ka rule tabhi lagta hai jab wo unbroken ho." },
+        { "text": "Beech ka koi bhi random candle OB choose karo", "whyWrong": "L04-O11 aur L05-Q37: sirf pehla unbroken OB ya extreme untouched OB valid hai." },
+        { "text": "CHoCH cancel maan lo", "whyWrong": "CHoCH valid rehta hai; price sirf extreme PoI tak retrace karta hai." }
+      ]
+    },
+    {
+      "id": "L05-Q11", "lecture": "L05", "ruleIds": ["L05-Q24", "L05-Q25", "L05-Q40", "L05-Q41"], "topicId": "T15_BOS_AND_CHOCH_SWEEPS_IFC", "cumulative": true,
+      "prompt": "Uptrend BOS level par sirf wick upar gayi aur body neeche close hui (BOS Sweep). Iske baad kya sambhavna hai aur SL kahan?",
+      "correctOption": "Price nazdeeki PoI tak retrace ya full CHoCH kar sakta hai; tight SL sweep candle ke upar (spot chart par, premium par nahi)",
+      "distractors": [
+        { "text": "BOS confirm ho gaya, ab BUY karo", "whyWrong": "BOS ke liye body close zaroori hai; wick-only breach BOS Sweep hai (L03-R19, L05-Q24)." },
+        { "text": "10-15 points SL options premium par lagao", "whyWrong": "L05-Q41: speaker ka 10-15 pt SL example spot chart ke liye hai, premium ke liye nahi." },
+        { "text": "Sweep tabhi valid jab candle red ho", "whyWrong": "L05-Q28: sweep candle ka colour matter nahi karta." }
+      ]
+    },
+    {
+      "id": "L05-Q12", "lecture": "L05", "ruleIds": ["L05-Q26", "L05-Q27", "L05-Q29"], "topicId": "T15_BOS_AND_CHOCH_SWEEPS_IFC", "cumulative": true,
+      "prompt": "Koi OB/FVG nahi bacha, IDM liya ja chuka hai, aur ek candle ne CHoCH level ko sirf wick se sweep kar ke andar close diya (IFC). Trend aur target kya hai?",
+      "correctOption": "Trend nahi badla (CHoCH Sweep); trend direction me entry, SL sweep candle ke bahar, target BOS",
+      "distractors": [
+        { "text": "Trend badal gaya, naye direction me trade lo", "whyWrong": "Body close nahi hua, isliye CHoCH confirm nahi hua (L03-R19, L05-Q26)." },
+        { "text": "Sirf green IFC par hi trade valid hai", "whyWrong": "L05-Q28: IFC/sweep candle ka colour matter nahi karta." },
+        { "text": "No OB hone ki wajah se koi setup nahi ban sakta", "whyWrong": "L05-Q27: CHoCH sweep aksar tabhi hota hai jab koi OB/FVG na bache." }
+      ]
+    },
+    {
+      "id": "L05-Q13", "lecture": "L05", "ruleIds": ["L05-Q30", "L05-Q17"], "topicId": "T15_BOS_AND_CHOCH_SWEEPS_IFC", "cumulative": true,
+      "prompt": "5m chart par clean sweep nahi dikh raha lekin level ke paas rejection aur Equal Highs dikh rahe hain. Kya check karna chahiye?",
+      "correctOption": "Adjacent timeframes (15m / 1m) check karo — jo sweep ek TF par nahi dikhta wo doosre TF par dikh sakta hai; Equal Highs target ban sakte hain",
+      "distractors": [
+        { "text": "Sirf 5m hi dekho, doosre TF check karna mana hai", "whyWrong": "L05-Q30 aur L02-C11 multi-TF check karne ko kehte hain." },
+        { "text": "Equal Highs strong resistance hain, unse pehle reverse hoga", "whyWrong": "L05-Q17: Equal Highs/Lows heavy liquidity rakhte hain aur high-prob target hote hain." },
+        { "text": "Indicator laga kar sweep check karo", "whyWrong": "SMC price action & multi-TF candle close/wick par based hai." }
+      ]
+    },
+    {
+      "id": "L05-Q14", "lecture": "L05", "ruleIds": ["L05-Q31", "L05-Q32", "L05-Q44"], "topicId": "T16_INTERNAL_LIQUIDITY_RETAIL_TRAPS", "cumulative": false,
+      "prompt": "PoI tak pahunchne ke raaste me ek clean trendline, wedge, aur 4x resistance breakout dikh raha hai. SMC me iska asli role kya hai?",
+      "correctOption": "Ye Internal Liquidity / Retail Traps hain jo Big Players ke liye SL fuel ikhatta karte hain; entry sirf untouched PoI par leni hai",
+      "distractors": [
+        { "text": "4x resistance toot gaya, ab safe breakout BUY hai", "whyWrong": "L05-Q31/Q44: S/R, D/S, wedges aur trendlines retail SL pools hote hain." },
+        { "text": "Demand/Supply zones traps nahi hote, sirf trendlines hoti hain", "whyWrong": "L05-Q44: S/R aur Demand/Supply dono identical retail liquidity pools ban sakte hain." },
+        { "text": "Retail patterns kabhi kaam nahi karte (0/10)", "whyWrong": "L05-Q43 (speaker claim): Big Players inhe ~2/10 baar kaam karne dete hain trust banane ke liye." }
+      ]
+    },
+    {
+      "id": "L05-Q15", "lecture": "L05", "ruleIds": ["L05-Q33", "L05-Q34"], "topicId": "T16_INTERNAL_LIQUIDITY_RETAIL_TRAPS", "cumulative": false,
+      "prompt": "Market me sharp fall aaya hai. Kya turant V-shaped sharp rally expect karni chahiye? Aur sahi workflow kya hai?",
+      "correctOption": "Nahi — pehle liquidity buildup/traps banenge. Workflow: Untapped PoI mark karo -> raaste ke traps mark karo -> PoI par enter -> Equal H/L target",
+      "distractors": [
+        { "text": "Haan, sharp fall ke baad hamesha 90-degree V-reversal aata hai", "whyWrong": "L05-Q33 mana karta hai; market pehle buyers/sellers ko trap karta hai." },
+        { "text": "Hamesha pehle sellers trap hote hain, phir buyers", "whyWrong": "E19 correction: internal traps me buyers-first ya sellers-first dono ho sakte hain." },
+        { "text": "PoI mark kiye bina pehle pattern par entry le lo", "whyWrong": "L05-Q34: entry sirf untouched PoI par hoti hai." }
+      ]
+    },
+    {
+      "id": "L05-Q16", "lecture": "L05", "ruleIds": ["L05-Q45", "L05-Q20", "L05-Q21"], "topicId": "T14_SWING_LIQUIDITY_AND_POST_CHOCH_RETRACEMENT", "cumulative": true,
+      "prompt": "Bearish CHoCH hone ke baad aapko pata karna hai ki counter-move (buying retracement) KAHAN SE shuru hoga. L05 raw transcript ka exact rule kya hai?",
+      "correctOption": "Chart ko LEFT (purane historical structure) me zoom-out kar ke CHoCH ke theek neeche ka PEHLA (nearest) historical OB mark karo — uske tap par 1m me 'CHoCH-with-CHoCH' / MSS + FVG se counter-move pakdo",
+      "distractors": [
+        { "text": "LEFT me 2nd ya 3rd door wala historical OB mark karo", "whyWrong": "L05-Q45 explicitly mana karta hai: hamesha VERY FIRST (nearest) historical OB mark karna hai, 2nd ya 3rd nahi." },
+        { "text": "CHoCH close hote hi bina kisi prior-left OB ke aankh band BUY kar lo", "whyWrong": "Counter-move ki origin location prior-left 1st OB tap + LTF CHoCH-with-CHoCH confirmation se milti hai." },
+        { "text": "Prior-left historical structure dekhna mana hai", "whyWrong": "L05-Q45 (41:21-44:48, 52:12-52:53) me speaker ne isi rule se 1:28-29 RR counter-trade dikhaya (E20)." }
+      ]
+    },
+    {
+      "id": "L05-Q17", "lecture": "L05", "ruleIds": ["L05-Q46", "L05-Q48"], "topicId": "T14_SWING_LIQUIDITY_AND_POST_CHOCH_RETRACEMENT", "cumulative": true,
+      "prompt": "Price aapke marked PoI par pahunch gaya, lekin LTF par FVG aur OB bilkul clean/clear nahi dikh rahe. Sahi action kya hai?",
+      "correctOption": "Force entry mat karo — WAIT karo jab tak clean structure aur clear FVG na ban jaye; logic-driven trade lo",
+      "distractors": [
+        { "text": "PoI tap ho gaya hai isliye bina clear FVG ke turant market order daal do", "whyWrong": "L05-Q46 (31:27-31:49): agar LTF FVG/OB clear nahi hai to wait for clean structure + clear FVG." },
+        { "text": "Doosre traders (herd/sheep) jo kar rahe hain wahi follow kar lo", "whyWrong": "L05-Q48: hamesha explicit SMC logic/probability se trade karo aur SL hit hone par apni logic audit karo." },
+        { "text": "PoI ko delete kar ke ulte direction me trade lo", "whyWrong": "Unclear LTF entry ka matlab bias flip nahi, balki patience/WAIT hota hai." }
+      ]
+    },
+
+    {
+      "id": "L06-Q01", "lecture": "L06", "ruleIds": ["L06-P01", "L06-P02"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "Uptrend me price ne IDM ko wick se sweep kiya aur body upar close hui (PoI #1), lekin IDM ke neeche abhi untapped OB aur FVG maujood hain. Is setup ki priority kaisi hai?",
+      "correctOption": "Risky / trap (speaker heuristic ~50%) — price neeche ke OB/FVG tap karne aa sakta hai",
+      "distractors": [
+        { "text": "95-100% high-probability setup hai", "whyWrong": "95-100% speaker heuristic tab hoti hai jab IDM ke neeche KOI OB/FVG na bacha ho (L06-P02)." },
+        { "text": "IDM sweep se trend BEARISH ho gaya", "whyWrong": "IDM lena trend reversal nahi hota; ye HH confirm karta hai (L03-R28)." },
+        { "text": "Wick sweep invalid hai, body close neeche chahiye", "whyWrong": "Body close neeche hone par PoI #1 (IDM Sweep) cancel ho jata hai (L06-P03)." }
+      ]
+    },
+    {
+      "id": "L06-Q02", "lecture": "L06", "ruleIds": ["L06-P02"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "30m chart par clean IDM sweep hua hai, lekin 1m par price bilkul sideways ho gaya hai (koi displacement/CHoCH nahi). Sahi decision kya hai?",
+      "correctOption": "AVOID / WAIT — LTF sideways hone par IDM sweep par trade mat lo",
+      "distractors": [
+        { "text": "Turant market order par BUY karo kyunki 30m sweep 75-85% hai", "whyWrong": "L06-P02 (8:14-8:21) explicitly kehta hai ki LTF sideways hone par AVOID karna hai." },
+        { "text": "Ulte direction me SELL karo", "whyWrong": "Trend ke khilaf aur sideways range me trade karna rule violation hai." },
+        { "text": "SL double kar ke entry le lo", "whyWrong": "Confirmation (1m CHoCH/MSS + FVG) ke bina sideways me entry nahi leni." }
+      ]
+    },
+    {
+      "id": "L06-Q03", "lecture": "L06", "ruleIds": ["L06-P02", "L06-P03"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "Uptrend me candle ki BODY IDM ke neeche close ho gayi. Ab PoI #1 aur PoI #2 ka kya status hai?",
+      "correctOption": "PoI #1 (IDM Sweep) cancel ho gaya; ab PoI #2 = IDM ke neeche pehla OB (Demand) active hai",
+      "distractors": [
+        { "text": "PoI #1 abhi bhi active hai, turant BUY karo", "whyWrong": "L06-P03: IDM ke paar body close PoI #1 ko cancel kar deta hai." },
+        { "text": "CHoCH ho gaya, trend bearish hai", "whyWrong": "IDM break CHoCH nahi hota (L03-R18)." },
+        { "text": "IDM ke neeche saare OBs ko Demand mark karo", "whyWrong": "Sirf IDM ke baad PEHLA OB Demand/Supply banta hai (L06-P03)." }
+      ]
+    },
+    {
+      "id": "L06-Q04", "lecture": "L06", "ruleIds": ["L06-P03"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "HTF (30m / 1H / 4H / D1) par First OB After IDM (PoI #2) tap ho gaya. Entry execute karne ka L06 rule kya hai?",
+      "correctOption": "1m (LTF) par drop karo, first-swing CHoCH/MSS + FVG tap ka wait karo, SL HTF PoI ke bahar, target BOS",
+      "distractors": [
+        { "text": "HTF par tap hote hi bina LTF confirmation blind limit fill karo", "whyWrong": "1m par sirf tap+wick rejection chalta hai, lekin HTF PoI ke liye LTF CHoCH/MSS + FVG tap rule hai (L06-P03)." },
+        { "text": "SL hamesha 1m ki pehli candle par lagao, HTF PoI ke andar", "whyWrong": "Speaker rule: SL HTF PoI ke bahar ya Last Line of Defence par hota hai." },
+        { "text": "Target sirf IDM tak rakho", "whyWrong": "Target external BOS level hota hai." }
+      ]
+    },
+    {
+      "id": "L06-Q05", "lecture": "L06", "ruleIds": ["L06-P04", "L04-O11"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "Ek hi leg me 4 OBs hain. PoI #2 (First OB after IDM) toot gaya. Beech ke 2 OBs aur Extreme OB me se kis par trade karoge?",
+      "correctOption": "Beech ke SAARE middle OBs skip karo (ye retail traps hain); sirf CHoCH ke paas wala Extreme OB (PoI #3) lo",
+      "distractors": [
+        { "text": "2nd aur 3rd middle OB par BUY karo", "whyWrong": "L06-P04: middle OBs sirf thoda reaction dekar SL hit karwate hain." },
+        { "text": "Jis middle OB ka FVG sabse bada ho use choose karo", "whyWrong": "Size nahi, location (1st after IDM ya Extreme) matter karti hai (L04-F06, L06-P04)." },
+        { "text": "PoI #2 tootne ke baad trend reversal maan kar SELL karo", "whyWrong": "Jab tak CHoCH level body se nahi tootta, trend intact hai." }
+      ]
+    },
+    {
+      "id": "L06-Q06", "lecture": "L06", "ruleIds": ["L06-P05", "L05-Q24"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "Downtrend me price ne BOS low ko sirf wick se sweep kar ke upar close diya (PoI #4 BOS Sweep). Upar ke OB se SELL karna kaisa decision hai?",
+      "correctOption": "Galt / high-failure trap (~90% fail per speaker) — BOS sweep ke baad counter-move BUY (T1 first FVG/OB) valid hai",
+      "distractors": [
+        { "text": "Downtrend hai isliye upar ke OB se zaroor SELL karo", "whyWrong": "L06-P05 (32:47-33:22): BOS sweep ke baad upper OB sell aksar fail hota hai." },
+        { "text": "BOS sweep ka matlab trend permanently UP ho gaya", "whyWrong": "Ye counter-move setup hai; T1 pehla FVG/OB hota hai." },
+        { "text": "Agar doosra BOS sweep aaye to setup cancel kar do", "whyWrong": "Double BOS sweep target ko Equal Highs/Lows par upgrade kar deta hai (L06-P05, G23)." }
+      ]
+    },
+    {
+      "id": "L06-Q07", "lecture": "L06", "ruleIds": ["L06-P05"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": false,
+      "prompt": "PoI #4 (BOS Sweep) trade me exit condition aur double-sweep target kya bataya gaya hai?",
+      "correctOption": "Exit sirf BOS ke paar candle BODY close hone par (ya small buffer SL); double BOS sweep par target Equal Highs/Lows",
+      "distractors": [
+        { "text": "Koi bhi nayi wick BOS ke paar jaane par turant exit karo", "whyWrong": "L06-P05 (33:22-33:37): wick dobara sweep ban sakti hai; exit body close par hai." },
+        { "text": "1m BOS sweep 30m BOS sweep se zyada strong hota hai", "whyWrong": "Speaker heuristic: 1m/5m ~80%, jabki 15m/30m/1H 95-100%." },
+        { "text": "Target hamesha agla CHoCH hota hai", "whyWrong": "Single sweep T1 = first FVG/OB; double sweep = Equal Highs/Lows." }
+      ]
+    },
+    {
+      "id": "L06-Q08", "lecture": "L06", "ruleIds": ["L06-P06", "L05-Q26"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": true,
+      "prompt": "Extreme OB fail ho gaya aur price CHoCH level ke neeche gaya, lekin sirf WICK chhod kar andar close ho gaya (PoI #5). Ab kya karo?",
+      "correctOption": "CHoCH Sweep — trend intact hai; trend direction me entry, T1 = first FVG/OB aur tootne par BOS",
+      "distractors": [
+        { "text": "Trend reverse maan kar opposite direction me trade lo", "whyWrong": "Body close nahi hua, isliye CHoCH nahi bana (L03-R19, L06-P06)." },
+        { "text": "Extreme OB toot gaya isliye ab koi PoI nahi bacha", "whyWrong": "CHoCH Sweep khud 5th valid PoI hai." },
+        { "text": "CHoCH Sweep sirf downtrend me kaam karta hai", "whyWrong": "Dono uptrend aur downtrend me valid hai." }
+      ]
+    },
+    {
+      "id": "L06-Q09", "lecture": "L06", "ruleIds": ["L06-P07", "L06-P04"], "topicId": "T17_FIVE_VALID_POIS_AND_MIDDLE_OB_TRAPS", "cumulative": false,
+      "prompt": "Lecture 06 me Extreme OB ke theek pehle wale swing (skipped middle trap OB ka swing) ke sweep ko kya kaha gaya hai?",
+      "correctOption": "Rare Bonus: Engineering / Extreme Liquidity (SL CHoCH par; speaker ke experience me bahut kam banta hai)",
+      "distractors": [
+        { "text": "Ye sabse common daily setup hai", "whyWrong": "Speaker ne explicitly kaha ye bahut rare hai (38:15-38:55)." },
+        { "text": "Iska naam Volume Imbalance hai", "whyWrong": "Volume Imbalance body-to-body gap hota hai (L06-V01)." },
+        { "text": "Isme SL IDM par rakhte hain", "whyWrong": "SL CHoCH level par rakhte hain (L06-P07)." }
+      ]
+    },
+    {
+      "id": "L06-Q10", "lecture": "L06", "ruleIds": ["L06-H01", "L06-H02"], "topicId": "T19_HTF_LTF_ALIGNMENT_AND_DOUBLE_DISPLACEMENT", "cumulative": true,
+      "prompt": "4H, 1H, 30m, 15m, 5m aur 1m SAB bearish hain, lekin price ek untapped Daily Bullish OB me tap kar chuka hai. Sahi bias kya hoga?",
+      "correctOption": "BUY bias — HTF Priority Law ke hisaab se Daily hamesha saare LTFs ko override karta hai",
+      "distractors": [
+        { "text": "SELL bias — 6 timeframes bearish hain aur sirf 1 bullish hai", "whyWrong": "L06-H02: HTF hamesha LTF par bhaari hota hai (D1 > 4H > 1H > 30m > 15m > 5m > 1m)." },
+        { "text": "1m par har CHoCH par BUY aur SELL dono lo", "whyWrong": "L06-H01: HTF PoI ignore karne se hi LTF CHoCH whipsaws aur lagatar SL hits hote hain." },
+        { "text": "Daily chart sirf investors ke liye hota hai", "whyWrong": "Speaker ne 16-18 Aug Daily Bullish OB se 2,500 pt move dikhaya." }
+      ]
+    },
+    {
+      "id": "L06-Q11", "lecture": "L06", "ruleIds": ["L06-H03"], "topicId": "T19_HTF_LTF_ALIGNMENT_AND_DOUBLE_DISPLACEMENT", "cumulative": true,
+      "prompt": "30m Bullish OB tap hua. 1m chart par 3 candles ki bodies 30m OB ke neeche close ho gayi, lekin 30m candle ne sirf WICK chhod kar upar close diya. Iska kya matlab hai?",
+      "correctOption": "Double Sign confirmation — 30m PoI abhi bhi valid aur intact hai (1m sellers trap ho rahe hain)",
+      "distractors": [
+        { "text": "30m Bullish OB toot kar invalid ho gaya", "whyWrong": "L06-H03: HTF PoI tabhi invalidate hota hai jab HTF candle ki BODY bahar close ho." },
+        { "text": "1m body close 30m wick se zyada powerful hai", "whyWrong": "HTF Priority Law (L06-H02) aur L06-H03 ke hisaab se 30m close govern karta hai." },
+        { "text": "Ab turant 1m breakout SELL karo", "whyWrong": "Active HTF BUY PoI ke khilaf sell karna L06-H01 mistake hai." }
+      ]
+    },
+    {
+      "id": "L06-Q12", "lecture": "L06", "ruleIds": ["L06-E01", "L06-E02"], "topicId": "T18_DISPLACEMENT_VS_FAKE_TRAP_LEG", "cumulative": true,
+      "prompt": "30m Bullish OB tap hone ke baad 1m par 3 badi green candles upar gayi (150 pts), lekin unme KOI FVG aur KOI OB nahi bana. Kya ye valid entry leg hai?",
+      "correctOption": "NAHI — ye Fake Trap Leg hai (Elephant-in-Swimming-Pool footprint gayab); buyers trap honge, WAIT karo",
+      "distractors": [
+        { "text": "Haan, 150 points rally ka matlab strong institutional buying hai", "whyWrong": "L06-E02 (45:02-48:16): bina FVG/OB/displacement wali pehli leg fake trap hoti hai." },
+        { "text": "3rd green candle ke high par turant BUY karo", "whyWrong": "Ye retail trap chasing hai; price wapas neeche aakar SL sweep karega." },
+        { "text": "FVG sirf downtrend me zaroori hota hai", "whyWrong": "Bullish aur bearish dono displacement legs me FVG/VI footprint zaroori hai." }
+      ]
+    },
+    {
+      "id": "L06-Q13", "lecture": "L06", "ruleIds": ["L06-E03", "L06-E04"], "topicId": "T18_DISPLACEMENT_VS_FAKE_TRAP_LEG", "cumulative": true,
+      "prompt": "HTF PoI par pehle buyers aur phir sellers dono trap ho gaye. Ab explosive impulse ne FVG/Volume Imbalance + MSS/CHoCH banaya. Sahi entry, SL aur target kya hai?",
+      "correctOption": "Retracement par FVG / Volume Imbalance tap par entry, SL Last Line of Defence (extreme low/high) par, target HTF BOS / Equal Highs",
+      "distractors": [
+        { "text": "Impulse candle ke extreme top par market BUY karo", "whyWrong": "Entry retracement tap (FVG/VI) par hoti hai, chase karke nahi (L06-E03)." },
+        { "text": "30m par koi OB nahi dikh raha isliye 1m entry invalid hai", "whyWrong": "L06-E04: Fractal Nature se HTF wick ke andar 1m Displacement + MSS + FVG entry milti hai." },
+        { "text": "Target sirf 1m ka agla minor swing rakho", "whyWrong": "HTF PoI trade ka target HTF BOS / Equal Highs hota hai." }
+      ]
+    },
+    {
+      "id": "L06-Q14", "lecture": "L06", "ruleIds": ["L06-E05", "L06-H04"], "topicId": "T19_HTF_LTF_ALIGNMENT_AND_DOUBLE_DISPLACEMENT", "cumulative": true,
+      "prompt": "Daily Bullish OB tap hone ke baad market 4 din se sideways chal raha hai, phir 5m par pehli displacement aayi par upar/neeche Daily Volume Imbalance abhi bhi untapped hai. Beginners ko kya expect karna chahiye?",
+      "correctOption": "Sideways din AVOID karo (Fuel-to-Distance Law) aur Double Displacement expect karo — LTF displacement additional confirmation hai, price Daily VI tap karke HTF displacement se asli swing shuru kar sakta hai",
+      "distractors": [
+        { "text": "Sideways dino me roz 5-10 scalping trades lo", "whyWrong": "L06-H04: sideways liquidity buildup days me trade nahi karna; overtrading mana hai." },
+        { "text": "Daily move 1 ghante me bina liquidity buildup ke 2,500 pts bhag jata hai", "whyWrong": "Gujarat-Rajasthan fuel analogy (L06-H04): bade HTF move ko multi-day fuel chahiye." },
+        { "text": "5m displacement ke baad price kabhi Daily VI tak wapas nahi aata", "whyWrong": "L06-E05 (1:18:05-1:22:16): price aksar bacha hua Daily VI mitigate karke main rally launch karta hai." }
+      ]
+    },
+    {
+      "id": "L06-Q15", "lecture": "L06", "ruleIds": ["L06-I01", "L06-I02"], "topicId": "T20_INTERNAL_VS_EXTERNAL_RANGE_PLAY", "cumulative": true,
+      "prompt": "30m Uptrend me Internal Range (counter-trend SELL pullback on 1m/5m) kab khelna allowed hai?",
+      "correctOption": "SIRF jab 30m IDM liya ja chuka ho (body close beyond IDM); target = pehla untapped 30m OB (ya extreme OB)",
+      "distractors": [
+        { "text": "30m HH bante hi, IDM tootne se pehle SELL shuru kar do", "whyWrong": "L06-I02 Strict IDM Gate: IDM se pehle Internal Range khelne par price seedha SL uda deta hai." },
+        { "text": "Internal Range ka target 30m CHoCH ke neeche rakho", "whyWrong": "Target pehla untapped HTF PoI hota hai, jahan se External trend resume hota hai." },
+        { "text": "Internal Range aur External Range ek hi disha me hote hain", "whyWrong": "L06-I01: External = main HTF trend leg; Internal = counter-trend pullback leg." }
+      ]
+    },
+    {
+      "id": "L06-Q16", "lecture": "L06", "ruleIds": ["L06-I03", "L06-P05"], "topicId": "T20_INTERNAL_VS_EXTERNAL_RANGE_PLAY", "cumulative": true,
+      "prompt": "Aapne 1m par Internal Range SELL khel kar 30m Bullish OB tak profit book kiya, aur wahan 1m par BOS Sweep bhi ban gaya. Ab kya karna chahiye?",
+      "correctOption": "Internal se External flip karo — 30m PoI + 1m BOS Sweep double confirmation par External BUY lo (target 30m BOS)",
+      "distractors": [
+        { "text": "30m OB ke andar aur aggressive SELL add karo", "whyWrong": "L06-I03 & L06-H01: HTF PoI par Internal Range khatam hoti hai aur External trend shuru hota hai." },
+        { "text": "30m PoI par sirf 5m BOS ka wait karo, 1m BOS sweep ignore karo", "whyWrong": "L06-I03 (1:00:44-1:03:36) me 30m PoI + LTF BOS sweep ko double confirmation bataya gaya hai." },
+        { "text": "Chart band kar ke trend reversal announce karo", "whyWrong": "HTF trend abhi bhi UP hai aur external continuation active hai." }
+      ]
+    },
+    {
+      "id": "L06-Q17", "lecture": "L06", "ruleIds": ["L06-V01"], "topicId": "T21_VOLUME_IMBALANCE_AND_LIQUIDITY_VOIDS", "cumulative": true,
+      "prompt": "Do lagatar candles ki BODIES ke beech khali gap hai, jabki unki WICKS aapas me overlap kar rahi hain. Lecture 06 me isse kya kehte hain aur iska use kya hai?",
+      "correctOption": "Volume Imbalance — kyunki real volume bodies me hota hai wicks me nahi; ye bilkul FVG ki tarah entry/mitigation zone ka kaam karta hai",
+      "distractors": [
+        { "text": "Wicks touch ho gayi isliye koi imbalance nahi hai", "whyWrong": "3-candle FVG me C1-C3 wick touch invalid hota hai (L04-F05), lekin 2-candle body-to-body gap Volume Imbalance hota hai (L06-V01)." },
+        { "text": "Ye sirf 1m chart par kaam karta hai, Daily par nahi", "whyWrong": "L06-V01 & L06-E05: Daily Volume Imbalance ne 2,500 pt rally launch ki." },
+        { "text": "Iska naam Order Block Shifting hai", "whyWrong": "OB shifting alag rule hai (L04-O06)." }
+      ]
+    },
+    {
+      "id": "L06-Q18", "lecture": "L06", "ruleIds": ["L06-V02", "L03-R41", "L05-Q11"], "topicId": "T21_VOLUME_IMBALANCE_AND_LIQUIDITY_VOIDS", "cumulative": true,
+      "prompt": "Chart par ek pure price gap dikhta hai jahan na koi body hai na koi wick (zero trading zone). Lecture 06 me iska naam aur role kya hai?",
+      "correctOption": "Liquidity Void (Gap Imbalance) — ye FVG aur 1 candle dono ki tarah function karta hai",
+      "distractors": [
+        { "text": "Broker data error — isse completely ignore karo", "whyWrong": "L06-V02, L05-Q11 aur L03-R41 gap ko valid FVG + 1 candle maante hain." },
+        { "text": "Iska naam Volume Imbalance hai", "whyWrong": "Volume Imbalance me wicks overlap karti hain; Liquidity Void me zero trading/no wicks hoti hain." },
+        { "text": "Isme sirf Mean Threshold 50% par hi entry allowed hai", "whyWrong": "Mean Threshold / Premium-Equilibrium ko speaker ne aage ke ICT series ke liye defer kiya hai." }
+      ]
+    },
+    {
+      "id": "L06-Q19", "lecture": "L06", "ruleIds": ["L06-H05", "L06-E06"], "topicId": "T19_HTF_LTF_ALIGNMENT_AND_DOUBLE_DISPLACEMENT", "cumulative": true,
+      "prompt": "Daily (D1) PoI se trade plan karte waqt minimum kaunsa LTF use karna chahiye, aur agar multi-day hold me options premium decay ka dar ho to kya workaround hai?",
+      "correctOption": "Daily PoI par kam se kam 5m LTF use karo (1m noise nahi); premium decay se bachne ke liye confirmed Daily setup ko directional bias maankar 30m/LTF intraday setups trade karo",
+      "distractors": [
+        { "text": "Daily PoI ke liye hamesha 1m chart hi use karna zaroori hai", "whyWrong": "L06-H05 (1:14:07-1:14:15): Daily PoI ke liye minimum 5m LTF use karna chahiye." },
+        { "text": "Daily setup par options buyers ko bilkul trade nahi karna chahiye", "whyWrong": "L06-E06 (1:22:23-1:22:46): Daily direction ko bias banakar 30m/LTF intraday setups lena valid workaround hai." },
+        { "text": "Multi-day decay se bachne ke liye Daily bias ke khilaf scalping karo", "whyWrong": "HTF Priority Law (L06-H02): kabhi confirmed Daily bias ke khilaf trade nahi karte." }
+      ]
+    },
+    {
+      "id": "L07-Q01", "lecture": "L07", "ruleIds": ["L07-P01", "L07-P02", "L07-P03"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "Fib tool me 0, 0.5, 1 lagane par price Discount zone (0.5 ke neeche) me aa gaya hai, lekin HTF Bias DOWN hai. Lecture 07 ke hisaab se kya karna chahiye?",
+      "correctOption": "Discount me hone par bhi BUY mat karo — Bias overrides zone; sirf Premium zone (0.5 ke upar) se SELL plan karo",
+      "distractors": [
+        { "text": "Discount zone dikhte hi turant BUY karo kyunki 0.5 ke neeche hamesha buy hota hai", "whyWrong": "L07-P03: Bias ko ignore kar ke sirf Discount dekh kar buy karna sabse badi galti hai." },
+        { "text": "Fib ke default 0.382 aur 0.618 levels on karo aur un par trade lo", "whyWrong": "L07-P01: speaker ne saare levels untick kar ke sirf 0, 0.5, 1 rakhne ko kaha." },
+        { "text": "Equilibrium (0.5) par blindly dono side order lagao", "whyWrong": "Hamesha HTF bias ki direction me hi trade plan hota hai (L07-P02/P03)." }
+      ]
+    },
+    {
+      "id": "L07-Q02", "lecture": "L07", "ruleIds": ["L07-A01", "L07-A02"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "Lecture 04 ke normal Order Block aur Lecture 07 ke Advanced Order Block me sabse mukhya fark kya hai?",
+      "correctOption": "Lecture 04 OB ke saath FVG mandatory tha, jabki Advanced Order Block bina FVG ka hota hai (poori last opposite candle ya contiguous same-colour group)",
+      "distractors": [
+        { "text": "Advanced OB sirf 1-minute timeframe par banta hai", "whyWrong": "Advanced OB har timeframe par banta hai (L07-A02/A07)." },
+        { "text": "Advanced OB me BUY ke liye buying candles mark karte hain", "whyWrong": "L07-A01/A02: BUY ke liye last SELLING candles aur SELL ke liye last BUYING candles mark hoti hain." },
+        { "text": "Advanced OB me FVG ka hona aur bhi zyada zaroori hota hai", "whyWrong": "Advanced OB specifically bina FVG wale OB ko kehte hain (L07-A02)." }
+      ]
+    },
+    {
+      "id": "L07-Q03", "lecture": "L07", "ruleIds": ["L07-A03", "L07-A04"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "SELL Advanced OB mark karte waqt 4 green candles ke beech 1 black (selling) candle aa gayi, jo poori tarah pichli green candle ke andar (inside bar, wick bhi bahar nahi) hai. Kya group tootega?",
+      "correctOption": "NAHI — inside bar wali black candle mother green candle ki polarity inherit karti hai, isliye poora group EK hi Advanced OB rahega",
+      "distractors": [
+        { "text": "Haan, black candle aate hi group hamesha do hisson me toot jata hai", "whyWrong": "L07-A04: group tabhi tootta hai jab opposite candle ki wick ya body mother ke bahar nikle." },
+        { "text": "Sirf akeli aakhri green candle ko OB maano, baaki sab chhod do", "whyWrong": "L07-A03: poori contiguous same-colour leg mark karni hoti hai." },
+        { "text": "Inside bar aane par poora OB invalid ho jata hai", "whyWrong": "Inside bar OB ko invalid nahi karta; wo mother candle ke saath ek hi unit hai (L03-R38, L07-A04)." }
+      ]
+    },
+    {
+      "id": "L07-Q04", "lecture": "L07", "ruleIds": ["L07-A04"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "Agar upar wale SELL Advanced OB ke beech aayi black candle ki chhoti si wick bhi mother green candle ke bahar nikal jaye, to kaunsi candles OB banengi?",
+      "correctOption": "Group 2 hisson me split ho jayega — us black candle se pehle ki green candles SKIP karo aur sirf uske baad wali green candles lo",
+      "distractors": [
+        { "text": "Poora 4-5 candle zone phir bhi ek hi OB rahega", "whyWrong": "L07-A04: chhoti si wick bhi bahar nikle to wo inside bar nahi rehti aur group split ho jata hai." },
+        { "text": "Sirf us black candle ko SELL OB bana do", "whyWrong": "SELL OB hamesha last buying candles se banta hai (L07-A02)." },
+        { "text": "Black candle se pehle wali purani green candles ko OB banao", "whyWrong": "Pehle wali candles skip hoti hain; sirf aakhri buying run liya jata hai (L07-A04)." }
+      ]
+    },
+    {
+      "id": "L07-Q05", "lecture": "L07", "ruleIds": ["L07-A05"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "Ek non-overlapping SELL Advanced OB par price wapas aaya aur ek candle ki BODY uske 50% Mean Threshold (MT) ke UPAR close ho gayi. Kya karna chahiye?",
+      "correctOption": "Trade mat lo — 50% MT ke paar body close hone par Advanced OB ke kaam karne ki probability bahut kam (invalid) ho jati hai",
+      "distractors": [
+        { "text": "Turant SELL karo kyunki price OB ke andar hi hai", "whyWrong": "L07-A05: sirf wick MT ke paar jaye to chalta hai, lekin BODY close past MT = invalid/fail." },
+        { "text": "SL double kar ke hold karo", "whyWrong": "Invalid OB par SL badhana trap me fansna hai." },
+        { "text": "MT sirf Rejection Block me hota hai, Advanced OB me nahi", "whyWrong": "L07-A05: Advanced OB ka 0.5 level hi Mean Threshold hota hai." }
+      ]
+    },
+    {
+      "id": "L07-Q06", "lecture": "L07", "ruleIds": ["L07-A06"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "SELL Advanced OB ki BOTTOM wick (ya BUY OB ki TOP wick) ek UNFILLED FVG ko partially overlap kar rahi hai (FVG abhi tak fill nahi hua aur wick poore FVG ko paar bhi nahi kari). Entry zone kaunsa hoga?",
+      "correctOption": "50% MT ka wait mat karo — sirf tight OB-wick + FVG overlap zone hi entry zone hai (is zone ke paar body close nahi honi chahiye)",
+      "distractors": [
+        { "text": "Hamesha 50% MT tak price aane ka wait karo, overlap ignore karo", "whyWrong": "L07-A06: jab unfilled FVG wick se overlap karta hai to price MT tak aata hi nahi, seedha overlap se mud jata hai." },
+        { "text": "SELL OB ki TOP wick par FVG overlap dekho", "whyWrong": "E28 & L07-A06 (22:07-22:47): SELL OB me BOTTOM (low) wick aur BUY OB me TOP (upper) wick dekhte hain." },
+        { "text": "FVG agar pehle hi mitigate ho chuka ho tab bhi sirf overlap wick lo", "whyWrong": "L07-A06: agar FVG fill/mitigate ho chuka hai ya wick usse paar nikal chuki hai (E34), to poora OB + 50% MT use hota hai." }
+      ]
+    },
+    {
+      "id": "L07-Q07", "lecture": "L07", "ruleIds": ["L07-A07", "L02-C09", "L02-C11"], "topicId": "T22_PREMIUM_DISCOUNT_AND_ADVANCED_OB", "cumulative": true,
+      "prompt": "5m chart par downtrend chal raha hai par LL aur IDM ek inside bar ke andar chhupe hue hain. Lecture 07 ke hisaab se is 170-200 pt move ko kaise pakda ja sakta hai?",
+      "correctOption": "Fractal Nature (L02) use kar ke 1m par drop karo — wahan clean LL, IDM aur 5m Advanced OB ke andar refined chhota OB (chhota SL) mil jayega",
+      "distractors": [
+        { "text": "5m chart par hi raho aur bina IDM ke randomly sell karo", "whyWrong": "L03-R31 & L07-A07: bina IDM randomly trade nahi karte; LTF par puzzle ka missing tukda dekhte hain." },
+        { "text": "Sirf ek fixed timeframe par hi hamesha trade karna chahiye", "whyWrong": "L07-A07 (Puzzle Analogy): alag-alag timeframes mil kar hi true picture banate hain." },
+        { "text": "Daily timeframe par ja kar 1m move pakdo", "whyWrong": "HTF inside bar ke andar chhupa structure LTF (1m) par dikhta hai, Daily par nahi." }
+      ]
+    },
+    {
+      "id": "L07-Q08", "lecture": "L07", "ruleIds": ["L07-M01", "L07-M02"], "topicId": "T23_MITIGATION_BLOCK_AND_UNICORN_CONFLUENCE", "cumulative": true,
+      "prompt": "Mitigation Block identify karne ka Step 1 kya hai, aur OB ko 'fail' kab maana jata hai?",
+      "correctOption": "Step 1: Swing Failure check karo (ek side ka swing nahi toot raha — jaise uptrend me HL ya downtrend me LH); OB tab fail hota hai jab BODY uske paar close ho",
+      "distractors": [
+        { "text": "Step 1: sirf wick se OB touch ho jaye to wo Mitigation Block ban jata hai", "whyWrong": "L07-M01 (49:06): sirf wick se block fail nahi hota; BODY CLOSE zaroori hai." },
+        { "text": "Mitigation Block me dono side ke swings (BSL aur SSL) tootna zaroori hai", "whyWrong": "Dono side liquidity sweep Breaker Block me hota hai, Mitigation Block me nahi (L07-B01)." },
+        { "text": "Mitigation Block sirf retail support/resistance ki tarah bina logic ke kaam karta hai", "whyWrong": "L07-M02: trapped traders ke break-even/SL exit se liquidity generate hoti hai." }
+      ]
+    },
+    {
+      "id": "L07-Q09", "lecture": "L07", "ruleIds": ["L07-M04", "L07-M05"], "topicId": "T23_MITIGATION_BLOCK_AND_UNICORN_CONFLUENCE", "cumulative": true,
+      "prompt": "Speaker ne Mitigation Block ke liye kaunsa sakht gate (condition) aur 'Unicorn Setup' bataya hai?",
+      "correctOption": "Standalone MB hazaaron jagah fail hota hai — isse SIRF tab trade karo jab FVG overlap (MB+FVG = Unicorn) aur/ya OB + HTF liquidity reason (jaise PDH/PDL sweep) maujood ho",
+      "distractors": [
+        { "text": "Chart par kahin bhi Swing Failure dikhe to bina FVG ya HTF ke MB trade lo", "whyWrong": "L07-M04 (52:33-52:42): bina confluence/context ke MB use mat karo." },
+        { "text": "Mitigation Block sirf Indian index Nifty par kaam karta hai, Gold/Forex par nahi", "whyWrong": "L07-M05 (59:13): Gold (XAUUSD), US30, GER40, Forex aur Bitcoin sab par kaam karta hai jab context ho." },
+        { "text": "Unicorn Setup ka matlab hai 3 consecutive inside bars", "whyWrong": "L07-M04 (33:10): speaker ne Mitigation Block + FVG overlap ko Unicorn Setup bola hai." }
+      ]
+    },
+    {
+      "id": "L07-Q10", "lecture": "L07", "ruleIds": ["L07-M04", "L05-Q04"], "topicId": "T23_MITIGATION_BLOCK_AND_UNICORN_CONFLUENCE", "cumulative": true,
+      "prompt": "Nifty 5m example (Mon 08 Jan '24 — audio me casually '5–6 Jan' bola, E66) me plain OB+FVG BUY traders ka SL kyun hit hua aur usi jagah Bearish Mitigation Block kyun chala?",
+      "correctOption": "Un traders ne external PDH (21,763.95) liquidity grab ignore kiya — unke BUY SLs (21,634.15 ke neeche) hit hone se liquidity bani aur toota hua OB Bearish Unicorn MB+FVG (21,647.15) ban kar gira",
+      "distractors": [
+        { "text": "Kyunki OB+FVG kabhi kaam nahi karta", "whyWrong": "L07-M04 & L05-Q03: SMC fail nahi hota, external liquidity (PDH) ignore karne se plain OB fail hota hai." },
+        { "text": "Kyunki BUY trade ka SL OB ke upar rakha gaya tha", "whyWrong": "E33 (54:30 visually proved): BUY trade ka SL swing low ke NEECHE (21,634.15) tha; PDH grab ke baad HTF bias bearish ho chuka tha." },
+        { "text": "Kyunki 5m chart par IDM nahi bana tha", "whyWrong": "IDM bana tha, lekin PDH external liquidity grab overriding catalyst tha." }
+      ]
+    },
+    {
+      "id": "L07-Q11", "lecture": "L07", "ruleIds": ["L07-B01", "L07-B02"], "topicId": "T24_BREAKER_BLOCK_VS_MITIGATION_BLOCK", "cumulative": true,
+      "prompt": "Bearish Breaker Block aur Bearish Mitigation Block me exact ek-line ka fark kya hai?",
+      "correctOption": "Bearish Mitigation me pichla swing high nahi tootta (sirf SSL liya); Bearish Breaker me pehle swing high (BSL) liya jata hai, phir swing low (SSL), phir block tap kar ke girta hai",
+      "distractors": [
+        { "text": "Bearish Breaker me BSL lena zaroori nahi hota, sirf SSL kaafi hai", "whyWrong": "E32: PDF P18 box ne audio 1:03:27 galat padha tha; Bearish Breaker = BSL first -> SSL second; Bullish Breaker = SSL first -> BSL second." },
+        { "text": "Har Mitigation Block se pehle Breaker Block banna compulsory hai", "whyWrong": "L07-B02 (1:11:24): MB bina Breaker ke bhi akela ban sakta hai." },
+        { "text": "Bullish Breaker me bhi pehle BSL aur phir SSL liya jata hai", "whyWrong": "L07-B01: Bullish Breaker ulta hota hai — pehle SSL (low), phir BSL (high)." }
+      ]
+    },
+    {
+      "id": "L07-Q12", "lecture": "L07", "ruleIds": ["L07-M03", "L07-B03"], "topicId": "T24_BREAKER_BLOCK_VS_MITIGATION_BLOCK", "cumulative": true,
+      "prompt": "Mitigation Block ya Breaker Block wale failed swing leg ki SAARI candles ek hi colour ki hain (jaise teeno black/red ya teeno green). Speaker ke hisaab se tap level kaunsa lena chahiye?",
+      "correctOption": "Poore same-colour swing ka 50% Mean Threshold (MT) mark karo, sirf pehli candle nahi (halanki kabhi price block edge se thoda pehle bhi mud sakta hai)",
+      "distractors": [
+        { "text": "Same-colour swing hone par block cancel kar do", "whyWrong": "L07-M03 & L07-B03 (1:05:17-1:05:54): same-colour swing valid hota hai aur uska 50% MT use karte hain." },
+        { "text": "Hamesha sirf aakhri candle ki wick lo", "whyWrong": "Wick zone Rejection Block ka rule hai, same-colour MB/Breaker swing ka nahi." },
+        { "text": "Same-colour rule sirf Breaker par lagta hai, Mitigation par nahi", "whyWrong": "Speaker ne 1:05:41 par explicitly kaha ki ye dono (Breaker aur Mitigation) par lagta hai." }
+      ]
+    },
+    {
+      "id": "L07-Q13", "lecture": "L07", "ruleIds": ["L07-B04"], "topicId": "T24_BREAKER_BLOCK_VS_MITIGATION_BLOCK", "cumulative": true,
+      "prompt": "Chart kholte hi aapko ek clean BSL + SSL Bearish Breaker dikha, lekin wahan koi HTF PoI, Extreme OB ya PDH/Weekly/Monthly liquidity grab nahi hai. Kya karna chahiye?",
+      "correctOption": "WAIT / Skip karo — bina HTF PoI ya key liquidity catalyst ke random BSL+SSL Breaker completely meaningless hota hai",
+      "distractors": [
+        { "text": "BSL+SSL dono sweep ho gaye isliye 100% entry lo", "whyWrong": "L07-B04 (1:10:38, 1:14:18): bina HTF reason ke Breaker ka koi matlab nahi." },
+        { "text": "Double lot size lagao kyunki Breaker sabse strong block hai", "whyWrong": "Context ke bina koi bhi block fail ho jata hai." },
+        { "text": "1m par ja kar koi bhi FVG dhundh kar enter karo", "whyWrong": "Catalyst HTF (30m/1H/Daily/Weekly/Monthly PoI ya liquidity) se aana chahiye." }
+      ]
+    },
+    {
+      "id": "L07-Q14", "lecture": "L07", "ruleIds": ["L07-R01", "L07-R02"], "topicId": "T25_REJECTION_BLOCK_AND_COUNTER_TARGETING", "cumulative": true,
+      "prompt": "Rejection Block me LTF (1m/2m/3m) vs HTF (15m/30m/1H/4H/D1) par kam se kam kitni wicks chahiye, aur 50% MT trap rule kya hai?",
+      "correctOption": "LTF par kam se kam 2 wicks, HTF par 1 wick kaafi; agar koi candle BODY wick ke 50% MT ke paar close ho jaye to wo TRAP hai (trade mat lo)",
+      "distractors": [
+        { "text": "Har timeframe par 1 single wick kaafi hai aur body 50% MT ke paar close ho to extra confirmation hai", "whyWrong": "L07-R01/R02: LTF par >=2 wicks chahiye aur body close past wick 50% MT = trap (speaker claim ~90% fail)." },
+        { "text": "Rejection Block me sirf green candle ki wick hi valid hoti hai", "whyWrong": "L07-R01 (1:19:12): candle colour se koi lena-dena nahi, sirf wick zone dekhte hain." },
+        { "text": "Rejection Block me poori candle body + wick dono mark karte hain", "whyWrong": "Body exclude hoti hai — sirf WICK zone aur uska 50% MT mark hota hai." }
+      ]
+    },
+    {
+      "id": "L07-Q15", "lecture": "L07", "ruleIds": ["L07-R03", "L07-R04"], "topicId": "T25_REJECTION_BLOCK_AND_COUNTER_TARGETING", "cumulative": true,
+      "prompt": "Rejection Block kab trade karna chahiye aur agar wo HTF trend ke AGAINST (counter-trade) hai to target kahan rakhna chahiye?",
+      "correctOption": "Sirf tab jab saare OB/FVG fill ho chuke hon, koi OB/FVG na ho, ya PDH/PDL liquidity wahan ho; counter-trend par CHHOTA target (IDM / pehla PoI) rakho, bada nahi",
+      "distractors": [
+        { "text": "Counter-trend Rejection Block par bhi poora HTF BOS bada target rakho", "whyWrong": "L07-R04 (1:25:45): counter-direction me bada target rakh kar SL lagne par 'God can't save you'." },
+        { "text": "Jab paas me fresh untapped OB+FVG pade hon tab unhe chhod kar Rejection Block lo", "whyWrong": "L07-R03 (1:20:58): RB tabhi lete hain jab OB/FVG exhaust/absent hon ya key liquidity ho." },
+        { "text": "HTF par trend change hamesha pehle 30m par dikhta hai, 1m par baad me", "whyWrong": "L07-R04 (1:22:25): fractal chain me pehle LTF (1m->3m->5m->15m) rang dikhata hai, phir 30m." }
+      ]
+    },
+    {
+      "id": "L07-Q16", "lecture": "L07", "ruleIds": ["L07-C01", "L07-C02"], "topicId": "T26_RECLAIM_ORDER_BLOCK_MMBM_MMSM", "cumulative": true,
+      "prompt": "Reclaim Order Block kis institutional model ki neev par hai aur iska sabse important left-side selection rule kya hai?",
+      "correctOption": "MMBM/MMSM (HTF PoI par 2 curves); BUY (neeche se upar) me left side ke SWING-LOW OBs (last selling candles) lo, aur SELL (upar se neeche) me left side ke SWING-HIGH OBs (last buying candles)",
+      "distractors": [
+        { "text": "BUY Reclaim OB ke liye left side ke swing-HIGH OBs lo aur SELL ke liye swing-LOW OBs", "whyWrong": "L07-C02 (1:35:03-1:36:25): ulta lena sabse badi galti hai — 'neeche wale me low wale, upar wale me high wale'." },
+        { "text": "Reclaim OB ke liye kisi HTF PoI ki zaroorat nahi hoti", "whyWrong": "L07-C01 (1:30:49): MMBM/MMSM dono ke liye 30m/1H/4H/Daily HTF PoI zaroori hai." },
+        { "text": "Reclaim OB ka matlab hai koi bhi OB jo pehle ek baar use ho chuka ho (LuxAlgo definition)", "whyWrong": "Category C Web Extra vs Speaker: speaker ka Reclaim OB strictly MMBM/MMSM left-side curve OBs hai." }
+      ]
+    },
+    {
+      "id": "L07-Q17", "lecture": "L07", "ruleIds": ["L07-C03", "L07-C04"], "topicId": "T26_RECLAIM_ORDER_BLOCK_MMBM_MMSM", "cumulative": true,
+      "prompt": "MMBM BUY Reclaim OB sequence me Trade 1 ke baad Trade 2 (agla Reclaim OB) lene se pehle kya zaroori hai, aur agar us Reclaim OB candle ki wick 50% se zyada badi ho to kya karoge?",
+      "correctOption": "Pehle pichle swing level ke UPAR body close honi chahiye; aur agar Reclaim OB candle ki wick >50% hai to us wick ko Rejection Block maankar uske 50% MT par entry lo",
+      "distractors": [
+        { "text": "Bina body close ke turant saare Reclaim OBs par limit orders laga do", "whyWrong": "L07-C03 (1:36:56, 1:42:47): agle Reclaim OB ke liye pichle level ke paar body close zaroori hai." },
+        { "text": "Wick >50% ho to us Reclaim OB ko poori tarah skip kar do", "whyWrong": "L07-C04 (1:42:56-1:43:19): Trade 2 demo me speaker ne >50% wick ko Rejection Block MT bana kar trade liya." },
+        { "text": "Reclaim OB me speaker ne fixed 1:5 RR aur 90% win-rate guarantee di hai", "whyWrong": "Speaker ne Reclaim OB ke liye koi numeric probability ya fixed RR nahi diya." }
+      ]
+    },
+    {
+      "id": "L07-Q18", "lecture": "L07", "ruleIds": ["L07-A02", "L07-M01", "L07-B01", "L07-R01", "L07-C01"], "topicId": "T26_RECLAIM_ORDER_BLOCK_MMBM_MMSM", "cumulative": true,
+      "prompt": "Lecture 07 ke paanchon blocks ko unke exact trigger ke saath sahi match karo:",
+      "correctOption": "No-FVG last opposite leg = Advanced OB; 1-side swing failure + broken OB = Mitigation; BSL+SSL dual sweep = Breaker; Swing wicks zone = Rejection; HTF PoI + MSS + left-curve OBs = Reclaim OB",
+      "distractors": [
+        { "text": "BSL+SSL dual sweep = Mitigation; 1-side swing failure = Breaker", "whyWrong": "Ulta hai! Dual sweep = Breaker (L07-B01), 1-side swing failure = Mitigation (L07-M01)." },
+        { "text": "No-FVG group = Rejection Block; Swing wicks = Advanced OB", "whyWrong": "No-FVG group = Advanced OB (L07-A02); swing wicks = Rejection Block (L07-R01)." },
+        { "text": "Paanchon blocks bina HTF context aur liquidity ke akele trade kiye ja sakte hain", "whyWrong": "L07-M05, L07-B04, L07-R03, L07-C01: har block ke peeche HTF context aur liquidity reason compulsory hai." }
+      ]
+    },
+
+    {
+      "id": "L08-Q01", "lecture": "L08", "ruleIds": ["L08-M01", "L08-M02"], "topicId": "T27_THREE_CANDLE_SWING_AND_HTF_BIAS_CONFIRMATION", "cumulative": true,
+      "prompt": "Forex / Gold (XAUUSD) aur indices (US30/GER40) ke liye Lecture 08 ka cross-market aur timeframe framework kya hai?",
+      "correctOption": "4H par 3-Candle Formation/Bias + 1H par ITH/ITL/STH/STL Structure Mapping + LTF par Sessions (London/NY/Tokyo) ke andar entry — kabhi 1m/5m se direction mat lo",
+      "distractors": [
+        { "text": "1m/5m par direct direction lo aur 24 ghante kisi bhi time trade karo", "whyWrong": "L08-M01/M02: Forex me sessions ke bahar trade ka matlab nahi, aur 1m/5m ki direction har aadhe din badalti rehti hai." },
+        { "text": "Lecture 08 ka ITH/ITL sirf Indian market ke liye hai, Forex me kaam nahi karta", "whyWrong": "L08-M01: L07 ke baad ke concepts (aur L08 ITH/ITL) Forex, Bitcoin aur Indian market teeno me kaam karte hain." },
+        { "text": "BOS/CHoCH/IDM 24h Forex me bilkul manipulate nahi hota", "whyWrong": "L08-M01 (3:07-3:24): BOS/CHoCH/IDM Forex me manipulate hota hai, isliye ITH/ITL + STH/STL behtar hai." }
+      ]
+    },
+    {
+      "id": "L08-Q02", "lecture": "L08", "ruleIds": ["L08-S01", "L08-S02"], "topicId": "T27_THREE_CANDLE_SWING_AND_HTF_BIAS_CONFIRMATION", "cumulative": true,
+      "prompt": "Bullish 3-candle swing ban raha hai, lekin Mid candle poori tarah Left candle ke High-Low ke andar (inside bar) hai. Kya ye valid 3-candle swing hai?",
+      "correctOption": "NAHI — inside bar wala 3-candle swing kabhi accept nahi hota; valid Bullish swing me Mid candle ka Low Left candle ke Low ke neeche jaana zaroori hai (SELL mirror me Mid High > Left High)",
+      "distractors": [
+        { "text": "Haan, agar Right candle green close ho jaye to valid hai", "whyWrong": "L08-S02 (1:07:05-1:07:12): inside bar wala 3-candle swing kabhi accept nahi karte." },
+        { "text": "Sirf SELL side me inside bar mana hai, BUY side me chalega", "whyWrong": "Dono BUY aur SELL mirror me inside bar swing invalid hai (E35 ne Fig 3 ke ulte labels fix kiye)." },
+        { "text": "3-candle swing kisi bhi straight trend leg ke beech me valid hota hai", "whyWrong": "L08-S01: ye tab banta hai jab price kisi point par pahunch kar achanak reverse ho." }
+      ]
+    },
+    {
+      "id": "L08-Q03", "lecture": "L08", "ruleIds": ["L08-S03"], "topicId": "T27_THREE_CANDLE_SWING_AND_HTF_BIAS_CONFIRMATION", "cumulative": false,
+      "prompt": "4H/Daily chart par price HTF PoI-1 (Bias 1) tap kar ke 3-candle swing banata hai aur HTF PoI-2 (Bias 2) ki taraf chalta hai. Beech me banne wale 3-candle swings ki 'nature' kya hoti hai?",
+      "correctOption": "Price in 3-candle swings ko tab tak NAHI todta jab tak agla HTF PoI-2 (Bias 2 / target) pura na ho jaye",
+      "distractors": [
+        { "text": "Har doosri candle pichle 3-candle swing ko tod deti hai", "whyWrong": "L08-S03 (15:54-17:35): bias complete hone tak swings safe rehte hain." },
+        { "text": "Ye rule sirf 1m chart par lagta hai, 4H/Daily par nahi", "whyWrong": "Speaker ne explicitly 4H, Daily aur Forex ke liye ye rule bataya hai." },
+        { "text": "Bias ka matlab hai sirf RSI 50 ke upar hona", "whyWrong": "L08-S03: abhi ke liye Bias = HTF PoI (HTF OB, FVG ya liquidity)." }
+      ]
+    },
+    {
+      "id": "L08-Q04", "lecture": "L08", "ruleIds": ["L08-S04"], "topicId": "T27_THREE_CANDLE_SWING_AND_HTF_BIAS_CONFIRMATION", "cumulative": true,
+      "prompt": "Swing high ke neeche Bullish 3-candle swing bana. Price upar gaya lekin pichle swing high ko sirf WICK se sweep kar paya (BODY close upar nahi hui). Ab is 3-candle low ka status kya hai?",
+      "correctOption": "Ye abhi strong/protected NAHI bana hai — BSL li ja chuki hai isliye price SSL fuel lene is 3-candle low ko sweep kar sakta hai; protection tabhi milti hai jab us high ke upar BODY CLOSE ho jaye",
+      "distractors": [
+        { "text": "Wick sweep hote hi 3-candle low 100% protected ho gaya", "whyWrong": "L08-S04 (43:31-45:17, E40): bina body close ke 3-candle swing strong nahi banta." },
+        { "text": "Trend permanently bearish ho gaya", "whyWrong": "HTF bias up hai; price sirf SSL liquidity (fuel) sweep kar ke rally continue karta hai." },
+        { "text": "High/low ko hamesha 'break' bolna chahiye, 'sweep' nahi", "whyWrong": "L08-S04 (43:14): liquidity lene wali wick ko 'sweep' bolo, 'break' nahi." }
+      ]
+    },
+    {
+      "id": "L08-Q05", "lecture": "L08", "ruleIds": ["L08-S05", "L08-S06"], "topicId": "T27_THREE_CANDLE_SWING_AND_HTF_BIAS_CONFIRMATION", "cumulative": false,
+      "prompt": "HTF PD Array par 3-candle formation bana. Kaise pata chalega ki bias change Short-Term hai ya Long-Term, aur entry kahan dhundhoge?",
+      "correctOption": "Aage bahut saare unfilled FVGs/PD Arrays = Long-Term bias; sirf 1 FVG bacha (baaki fill) = Short-Term bias sirf wahan tak; entry LTF ke sabse extreme/strongest PD Array par",
+      "distractors": [
+        { "text": "Har 3-candle formation hamesha Long-Term trend reversal hota hai", "whyWrong": "L08-S05 (35:33-36:49): agar sirf ek FVG bacha hai to bias sirf us level tak short-term hota hai." },
+        { "text": "Mahine me 40-50 trades lo taaki koi move miss na ho", "whyWrong": "L08-S06 (37:29-37:47): mahine me sirf ~3-4 high-logic trades lo, 40-50 illogical trades nahi." },
+        { "text": "LTF ke pehle weak FVG par blind limit laga do", "whyWrong": "L08-S06: sabse extreme, last, strongest PD Array dhundho." }
+      ]
+    },
+    {
+      "id": "L08-Q06", "lecture": "L08", "ruleIds": ["L08-B01", "L08-B02", "L08-B03"], "topicId": "T28_PD_ARRAY_STACKING_AND_BPR", "cumulative": true,
+      "prompt": "Lecture 08 me Advanced OB ka exact key level nikalne ka naya refinement, Gap Imbalance fallback, aur Plank Analogy kya sikhati hain?",
+      "correctOption": "Advanced OB MT body-to-body ('volume-to-volume') bhi mark kar sakte ho; sab FVG fill hon to Gap Imbalance (kal close-high se aaj open-low) ka 50% MT lo; 2-3 PD Arrays ek jagah stack (Double/Triple) = zyada mazboot probability",
+      "distractors": [
+        { "text": "Real volume sirf wicks me hoti hai isliye kabhi body-to-body mark mat karo", "whyWrong": "L08-B02 (7:10-7:25) & L06-V01: volume candle ki BODY me hoti hai." },
+        { "text": "Ek hi jagah OB + FVG + Volume Imbalance stack hone par setup weak ho jata hai", "whyWrong": "L08-B01 (14:41-15:12): gaddhe par 2 lakdi ke takhte rakhne se mazbooti badhti hai." },
+        { "text": "Uptrend me last selling candles ko Advanced OB lena galat hai", "whyWrong": "E38: uptrend me Bullish Advanced OB hamesha last selling candle(s) hi hota hai (L04-O02, L07-A02)." }
+      ]
+    },
+    {
+      "id": "L08-Q07", "lecture": "L08", "ruleIds": ["L08-B04", "L08-B01"], "topicId": "T28_PD_ARRAY_STACKING_AND_BPR", "cumulative": true,
+      "prompt": "Balanced Price Range (BPR) kya hota hai, aur agar left ya right FVG ke aadhe hisse ko kisi wick ne touch kar diya ho to BPR kaise mark karoge?",
+      "correctOption": "Left leg ke opposing FVG aur right leg ke opposing FVG ka khaali overlap = BPR; wick-touched hissa hata kar SIRF bacha hua saaf unmitigated overlap hi BPR lo",
+      "distractors": [
+        { "text": "Poora wick-touched area bhi BPR me shaamil karo", "whyWrong": "L08-B04 (23:21-23:39): jahan tak wick aa chuki hai use chhod kar sirf bacha hua khaali overlap lo." },
+        { "text": "BPR sirf ek single candle ka Volume Imbalance hota hai", "whyWrong": "Volume Imbalance 2 adjacent candles ka body gap hai (L06-V01); BPR do opposite legs ke FVGs ka overlap hai." },
+        { "text": "BPR ke saath FVG ya Advanced OB stack nahi kar sakte", "whyWrong": "L08-B01 (23:39-24:26): speaker ne BPR + FVG + Advanced OB MT ka Triple PD Array demo diya." }
+      ]
+    },
+    {
+      "id": "L08-Q08", "lecture": "L08", "ruleIds": ["L08-I01", "L08-I02"], "topicId": "T29_ITH_ITL_AND_STH_STL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Valid ITH (Intermediate Term High) aur ITL (Intermediate Term Low) banne ke liye kitne 3-candle swings chahiye aur unki position kaisi honi chahiye?",
+      "correctOption": "3 swings chahiye: ITH = Left swing (neeche), Mid swing (sabse UPAR = ITH), Right swing (neeche); ITL = Left swing (upar), Mid swing (sabse NEECHE = ITL), Right swing (upar)",
+      "distractors": [
+        { "text": "Sirf ek akela 3-candle swing kaafi hai ITH/ITL banne ke liye", "whyWrong": "L08-I01 (47:22-48:05): ITH/ITL me TEEN 3-candle swings (left, mid, right) zaroori hain." },
+        { "text": "ITH me Left aur Right dono swings Mid swing se upar hone chahiye", "whyWrong": "Ulta hai! Wo ITL hota hai; ITH me Left aur Right neeche hote hain (E36 ne Fig 9 ka typo fix kiya)." },
+        { "text": "Left swing na ho aur sirf Mid + Right ho tab bhi ITH valid hai", "whyWrong": "L08-I01: kisi ek side ka swing missing ho to valid ITH/ITL nahi banta." }
+      ]
+    },
+    {
+      "id": "L08-Q09", "lecture": "L08", "ruleIds": ["L08-I04", "L08-I06"], "topicId": "T29_ITH_ITL_AND_STH_STL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "Lecture 08 ka 'Sabse Bada Rule (Must Happen)' aur Sequential Alternation Gate kya kehta hai jab Bias DOWN ho?",
+      "correctOption": "Bias DOWN: ITH hamesha SAFE rahega aur ITL baar-baar TOOTEGA; aur ek ITL tootne ke baad agla ITL tabhi tootega jab pehle naya ITL + valid ITH ban jaye (bias pura hone tak)",
+      "distractors": [
+        { "text": "Bias DOWN me ITH baar-baar tootta hai aur ITL safe rehta hai", "whyWrong": "Ulta hai! Wo BUY Bias ka rule hai (L08-I04, E36)." },
+        { "text": "ITL tootne ke baad price bina naya ITH banaye halka sa bounce kar ke agla ITL tod dega", "whyWrong": "L08-I06 (59:56-1:00:27, E41): naya ITL aur phir valid ITH banne ke baad hi ITL dobara tootta hai." },
+        { "text": "HTF downside bias pura hone ke baad bhi ITL hi toot'ta rahega", "whyWrong": "L08-I06 (1:00:42-1:01:07): bias pura hote hi ITL safe ho jata hai aur 'ab ITH ki baari hai'." }
+      ]
+    },
+    {
+      "id": "L08-Q10", "lecture": "L08", "ruleIds": ["L08-I03", "L08-I05"], "topicId": "T29_ITH_ITL_AND_STH_STL_STRUCTURE_MAPPING", "cumulative": false,
+      "prompt": "STH aur STL kya hote hain, aur active trend me inka trailing Stop-Loss rule kya hai?",
+      "correctOption": "ITH/ITL ke beech ke chhote temporary swings = STH/STL; BUY Bias me ITL ke baad har STL (ITH tootne tak) aur SELL Bias me ITH ke baad har STH (ITL tootne tak) SAFE rehta hai — SL inke peeche trail kar sakte ho",
+      "distractors": [
+        { "text": "STH/STL hamesha toot'te rehte hain isliye SL trail karna mana hai", "whyWrong": "L08-I05 (1:14:04-1:17:33): target ITH/ITL tootne tak ye safe rehte hain aur safe trailing points hain." },
+        { "text": "Bias DOWN me ITH ke baad bane STH tab bhi safe rahenge jab ITL toot chuka ho", "whyWrong": "L08-I05 (1:14:20): target ITL tootne ke baad rally aakar STH ko tod sakti hai aur naya ITH banta hai." },
+        { "text": "Speaker ne Lecture 08 me LTH aur LTL ko bhi core trailing rule bataya", "whyWrong": "LTH/LTL speaker ne L08 me nahi sikhaya (sirf PDF Ch 10 Category C Web Extra me hai)." }
+      ]
+    },
+    {
+      "id": "L08-Q11", "lecture": "L08", "ruleIds": ["L08-T01", "L08-T02"], "topicId": "T29_ITH_ITL_AND_STH_STL_STRUCTURE_MAPPING", "cumulative": true,
+      "prompt": "BUY Bias active hai. ITH-ITL range par Premium-Discount draw kar ke trade plan aur profit booking kaise karoge?",
+      "correctOption": "Discount/Equilibrium ke PD Array (FVG, BPR, Advanced OB MT, MB+FVG, RB) par left-mid-right ITL confirm hone par BUY karo, SL ITL/Last Line of Defence ke neeche, target ITH (naya ITH bante hi profit book karo)",
+      "distractors": [
+        { "text": "Premium zone me BUY karo aur naya ITH banne par bhi hold rakho", "whyWrong": "L07-P02 & L08-T01/T02: BUY Discount/EQ se hota hai aur naya ITH bante hi pullback aata hai isliye profit book karo." },
+        { "text": "Downside bias pura ho chuka ho phir bhi ITH se SELL maar do", "whyWrong": "L08-T01 (1:02:05-1:02:13): jab bias pura ho chuka ho to wahan se sell plan nahi banta." },
+        { "text": "SL hamesha ITH ke upar lagao BUY trade me", "whyWrong": "BUY me SL ITL ke neeche hota hai; SELL me SL ITH ke upar." }
+      ]
+    },
+    {
+      "id": "L08-Q12", "lecture": "L08", "ruleIds": ["L08-T03"], "topicId": "T29_ITH_ITL_AND_STH_STL_STRUCTURE_MAPPING", "cumulative": true,
+      "prompt": "BUY Bias me target abhi baaki hai, lekin poore ITH-ITL leg me KOI FVG, OB ya PD Array nahi hai. Sahi entry aur SL invalidation rule kya hai?",
+      "correctOption": "Pichle ITL/CHoCH ki wick liquidity grab + left-mid-right swing recovery par entry lo; chhota buffer SL rakho aur SL tabhi invalid maano jab candle BODY swept level ke neeche close ho; target ITH",
+      "distractors": [
+        { "text": "Koi PD Array nahi hai to bias ulta maan kar SELL kar do", "whyWrong": "L08-T03 (29:50-30:20, 1:10:02-1:10:37): bias up hai to price liquidity sweep kar ke hi upar jayega." },
+        { "text": "Wick sweep hote hi bina body close dekhe trade cancel maano", "whyWrong": "L08-T03: wick sirf liquidity grab hai; body close beyond swept level par hi invalidation hota hai." },
+        { "text": "Aisi leg me kabhi price upar nahi jaata", "whyWrong": "L08-T03 Example 3 & Ch 2.6: zero-PoI leg me liquidity grab hi price ko launch karta hai." }
+      ]
+    },
+    {
+      "id": "L08-Q13", "lecture": "L08", "ruleIds": ["L08-F01", "L08-F02"], "topicId": "T30_FRACTAL_HTF_STL_STH_TO_LTF_ITL_ITH", "cumulative": true,
+      "prompt": "10 November '23 (11:45, 43,606.60) example me trader ne sirf 1m chart par ITH/ITL mark kar ke BUY liya aur SL hit ho gaya ('Dark Reality'). Iska asli reason aur Fractal Rule kya hai?",
+      "correctOption": "Sirf LTF structure dekhna Puzzle ka ek tukda hai; asli rule hai HTF STL = safe LTF ITL (15m STL = 1m ITL at 43,606.60) aur HTF STH = safe LTF ITH (1H STH = 15m ITH)",
+      "distractors": [
+        { "text": "ITH/ITL strategy fail ho gayi kyunki SMC/ICT kaam nahi karta", "whyWrong": "L08-F01 (1:25:04-1:25:20): strategy fail nahi hui, trader ne fractal nature ignore kiya." },
+        { "text": "HTF STL = LTF STH hota hai, LTF ITL nahi", "whyWrong": "L08-F02 (1:32:12-1:32:34, visually proved 1:32:20): HTF STL = LTF ITL, aur HTF STH = LTF ITH." },
+        { "text": "Speaker ne isse trade 'exit rule' bataya hai", "whyWrong": "E39: raw audio (1:34:54) me speaker ne 'exact rule / exact point' kaha tha, 'exit rule' PDF ASR misread tha." }
+      ]
+    },
+    {
+      "id": "L08-Q14", "lecture": "L08", "ruleIds": ["L08-F02", "L08-F03"], "topicId": "T30_FRACTAL_HTF_STL_STH_TO_LTF_ITL_ITH", "cumulative": true,
+      "prompt": "EUR/USD (25 Jan '24, 1.09026 — ya XAUUSD) par 1H Bias DOWN hai, phir bhi 15m par bana ek random ITH toot gaya. Speaker ka 5-step Fractal workflow kya kehta hai?",
+      "correctOption": "Structure mapping LTF (15m) par nahi, HTF (1H) par karo -> HTF STH ko hi safe LTF ITH maano (1.09026) -> LTF range ko session (London/NY + Judas Swing) me khelo -> target HTF ITL (1.08213) rakho",
+      "distractors": [
+        { "text": "15m ka har ITH safe hota hai, 1H dekhne ki zaroorat nahi", "whyWrong": "L08-F02/F03 (1:40:54-1:42:49, visually proved 1:45:15): random 15m ITH trap hai; sirf 1H STH hi true safe 15m ITH hai." },
+        { "text": "SELL bias me HTF STL = LTF ITL aur target HTF ITH hota hai", "whyWrong": "E37 (100% visually proved 1:45:15): ye BUY ka formula hai (jo PDF Fig 21 me galti se copy-paste ho gaya tha); SELL me HTF STH = LTF ITH, target HTF ITL." },
+        { "text": "Forex me London/NY sessions ko ignore kar ke Asian chop me trade karo", "whyWrong": "L08-M01 & L08-F03: Forex me sessions (London/NY) ke andar hi play karna hai." }
+      ]
+    },
+    {
+      "id": "L08-Q15", "lecture": "L08", "ruleIds": ["L08-F04"], "topicId": "T30_FRACTAL_HTF_STL_STH_TO_LTF_ITL_ITH", "cumulative": true,
+      "prompt": "Speaker 1960s-1980s ke indicators (EMA 9/15, RSI, MACD) aur Telegram calls ke bajaye kis habit ko consistent trader banne ka rasta batate hain?",
+      "correctOption": "Chart ko naked eye se padho, daily mistake journal rakho ('aaj ye galti hui, kal nahi karunga'), loss hone par HTF/LTF switch kar ke reason dhundho, aur baar-baar backtest karo",
+      "distractors": [
+        { "text": "EMA 9/15 + RSI 60/40 modern AI indicators hain jo kabhi lag nahi karte", "whyWrong": "L08-F04 (1:45:06-1:45:52): speaker inhe 1960-80 ke lagging indicators aur 'tukka trading' kehte hain." },
+        { "text": "Telegram calls copy karna sabse tez shortcut hai", "whyWrong": "L08-F04 (1:48:49): Telegram join karna solution nahi; apni khud ki skill aur logic build karo." },
+        { "text": "Ek lecture bina practice kiye seedha agle lecture par jump kar jao", "whyWrong": "L08-F04 (9:01-9:26): pehle chart par apply karo aur 2-3 demo trades lo, phir agla lecture." }
+      ]
+    },
+    {
+      "id": "L08-Q16", "lecture": "L08", "ruleIds": ["L08-S03", "L08-I04", "L08-I05", "L08-F02"], "topicId": "T30_FRACTAL_HTF_STL_STH_TO_LTF_ITL_ITH", "cumulative": true,
+      "prompt": "Lecture 08 ke chaaron core protection rules ko sahi match karo (BUY Bias ke liye):",
+      "correctOption": "HTF 3-Candle Swing = Bias #2 tak safe; ITL = Bias complete hone tak safe (ITH breaks); STL = Target ITH tootne tak safe (trail SL); HTF STL = Safe LTF ITL (target HTF ITH)",
+      "distractors": [
+        { "text": "BUY Bias me ITH safe rehta hai aur ITL baar-baar tootta hai", "whyWrong": "Ulta hai! BUY Bias me ITH tootta hai aur ITL safe rehta hai (L08-I04)." },
+        { "text": "BUY Bias me STL sirf agle 1 candle tak safe rehta hai", "whyWrong": "L08-I05: STL target ITH tootne tak safe rehta hai." },
+        { "text": "HTF STH = LTF ITL hota hai", "whyWrong": "L08-F02: HTF STL = LTF ITL (uptrend), aur HTF STH = LTF ITH (downtrend)." }
+      ]
+    },
+    {
+      "id": "L09-Q01", "lecture": "L09", "ruleIds": ["L09-T01", "L09-T02"], "topicId": "T31_TIME_AND_PRICE_OHLC_OLHC_MACRO_LEVELS", "cumulative": true,
+      "prompt": "Lecture 09 ke hisaab se Institutional Bias ke 3 core pillars kaun se hain, aur analysis ka sahi direction kya hai?",
+      "correctOption": "Time & Price Theory (OLHC/OHLC), Daily/Weekly Bias, aur ICT Dealing Range — aur flow hamesha strict Top-Down (Monthly -> Weekly -> Daily -> 15m/5m/1m) hota hai",
+      "distractors": [
+        { "text": "1m chart se start kar ke 15m aur phir Daily dekhna (Bottom-Up)", "whyWrong": "L09-T02 (4:08-6:52): LTF->HTF galat flow hai; isse trader HTF candle ke andar hi trap ho jaata hai." },
+        { "text": "Bias ka matlab 100% guaranteed prediction hota hai", "whyWrong": "L09-T01 (0:45-1:15): speaker clearly kehte hain koi 100% predict nahi kar sakta; Bias probability framework hai." },
+        { "text": "RSI Divergence, EMA 50 aur Moving Average Crossover", "whyWrong": "Ye retail lagging indicators hain (L01-I01, L08-F04), Bias ke 3 ICT pillars nahi." }
+      ]
+    },
+    {
+      "id": "L09-Q02", "lecture": "L09", "ruleIds": ["L09-T03", "L09-T05"], "topicId": "T31_TIME_AND_PRICE_OHLC_OLHC_MACRO_LEVELS", "cumulative": true,
+      "prompt": "OLHC (Bullish) aur OHLC (Bearish) candle model kin timeframes par laagu hota hai, aur Bearish OHLC candle ka sahi sequence kya hai?",
+      "correctOption": "Sirf Daily (D1), Weekly (W1) aur Monthly (MN1) par — Bearish OHLC me Open -> fake High (H) above Open (SELL ZONE) -> real expansion Low (L) -> Close hota hai",
+      "distractors": [
+        { "text": "Har 1m aur 5m candle par laagu hota hai, aur SELL me top fake wick ko 'L' mark karte hain", "whyWrong": "L09-T03 & E42: OLHC/OHLC sirf D1/W1/MN1 ke liye hai; PDF P5 Fig 2 me top fake wick par 'L' aur bottom par 'H' galti se swapped print ho gaya tha." },
+        { "text": "Bearish OHLC me Open ke neeche girne ke baad sell karo aur upar jaane par buy karo", "whyWrong": "L09-T05 Rule 2: Bearish bias me sirf Open ke UPAR sell karte hain aur Low ke paas book karte hain." },
+        { "text": "Bullish candle ka order OHLC hota hai aur Bearish ka OLHC", "whyWrong": "Ulta hai! Bullish = OLHC (Open->Low->High->Close); Bearish = OHLC (Open->High->Low->Close)." }
+      ]
+    },
+    {
+      "id": "L09-Q03", "lecture": "L09", "ruleIds": ["L09-T04"], "topicId": "T31_TIME_AND_PRICE_OHLC_OLHC_MACRO_LEVELS", "cumulative": true,
+      "prompt": "Kis condition me ek Bullish Daily/Weekly/Monthly candle apna initial fake drop (Low below Open) SKIP kar ke seedha Open se upar expand kar jaati hai?",
+      "correctOption": "Direct-Expansion Exception: jab pichhli candle ne ALREADY liquidity sweep kar li ho ya major HTF PoI/OB (jaise 29 Feb Advanced OB) tap kar diya ho",
+      "distractors": [
+        { "text": "Aisa kabhi nahi hota; har Daily candle ko Open ke neeche aana hi padta hai", "whyWrong": "L09-T04 (12:46-15:11, 1:58:55): agar pichhli candle ne HTF PoI/liquidity le li hai to bina fake wick ke direct expansion hota hai." },
+        { "text": "Sirf jab 1m chart par RSI oversold ho", "whyWrong": "RSI ka OLHC/Direct-Expansion Exception se koi lena-dena nahi hai." },
+        { "text": "Jab market sideways consolidation me phansa ho", "whyWrong": "Sideways chop me expansion nahi balki liquidity build hoti hai (L01-I06, L06-H04)." }
+      ]
+    },
+    {
+      "id": "L09-Q04", "lecture": "L09", "ruleIds": ["L09-T05"], "topicId": "T31_TIME_AND_PRICE_OHLC_OLHC_MACRO_LEVELS", "cumulative": true,
+      "prompt": "Monthly, Weekly aur Daily institutional levels ka hierarchy aur Universal Open-Price Rule 1 & Rule 2 kya hai?",
+      "correctOption": "Monthly = Macro, Weekly = Intermediate, Daily = Short-Term; Bullish Bias me hamesha Open ke NEECHE buy (High par book) aur Bearish Bias me hamesha Open ke UPAR sell (Low par book)",
+      "distractors": [
+        { "text": "Daily = Macro level aur Monthly = Short-Term level", "whyWrong": "L09-T05 (15:26-19:05): Monthly Macro hai, Weekly Intermediate, aur Daily Short-Term." },
+        { "text": "Bullish Bias me Open ke upar breakout chase kar ke buy karo", "whyWrong": "L09-T05 Rule 1: Bullish bias me Open ke upar chase karna trap hai; Open ke neeche buy karo." },
+        { "text": "Open price sirf gap-up days par matter karta hai", "whyWrong": "Universal Open-Price Rules har D1/W1/MN1 OLHC/OHLC candle par laagu hote hain." }
+      ]
+    },
+    {
+      "id": "L09-Q05", "lecture": "L09", "ruleIds": ["L09-T06", "L09-T07"], "topicId": "T31_TIME_AND_PRICE_OHLC_OLHC_MACRO_LEVELS", "cumulative": true,
+      "prompt": "Strong Monthly Bullish Bias me price Weekly Rejection Block MT / Daily OB hurdle se temporary counter-pullback karta hai aur upar ke PoIs par 15m/5m/1m me ZERO rejection milta hai. Kya karna chahiye?",
+      "correctOption": "Upar ke no-rejection PoIs ko SKIP karo, ise fuel-refill pullback ('Petrol Analogy') samjho, aur deepest untapped Monthly PD Array + last 15m PD Array par high-probability setup ka wait karo",
+      "distractors": [
+        { "text": "Pehle hi upper PoI par limit order laga kar bina 15m/5m/1m rejection dekhe buy kar lo", "whyWrong": "L09-T07 (48:42-49:25, 1:08:13-1:08:32, E46): 15m/5m/1m par rejection nahi hai to us PoI ko skip kar ke deeper/last PoI ka wait karo." },
+        { "text": "Monthly uptrend khatam maan kar aggressive multi-week short position hold kar lo", "whyWrong": "L09-T06 (41:09-44:51): ye sirf fuel-refill pullback hai, macro reversal nahi." },
+        { "text": "1m chart ke har chhote FVG par reverse-trade karo", "whyWrong": "L09-T02 & L06-H01: HTF bias/PoI hamesha LTF noise ko override karta hai." }
+      ]
+    },
+    {
+      "id": "L09-Q06", "lecture": "L09", "ruleIds": ["L09-D01", "L09-D02"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Day 2 ne Day 1 ke PDL ko sirf wick se sweep (grab) kiya aur bullish close diya. Lecture 09 Daily Bias ke hisaab se Day 3 ka primary bias aur target kya hoga?",
+      "correctOption": "Day 3 ka Daily Bias UP hoga, aur primary liquidity target Day 2 ka High (PDH) hoga",
+      "distractors": [
+        { "text": "Day 3 ka Bias DOWN hoga kyunki Day 2 ne PDL touch kiya", "whyWrong": "L09-D02 (1:14:42-1:17:40): PDL wick grab + bullish close = SSL collected -> next day UP hunting Day 2 High." },
+        { "text": "PDL grab sirf Forex me kaam karta hai, Bank Nifty / XAUUSD me nahi", "whyWrong": "L09-D02 & L09-R03: speaker ne Bank Nifty aur Gold (XAUUSD) dono par live dikhaya hai." },
+        { "text": "Target hamesha sirf 5m ka nearest inside bar hota hai", "whyWrong": "L09-D02: Daily Bias ka core target Day 2 High (PDH) aur aage ki HTF liquidity hoti hai." }
+      ]
+    },
+    {
+      "id": "L09-Q07", "lecture": "L09", "ruleIds": ["L09-D03"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Next day ka Daily Bias UP clear hai. Kaise pata chalega ki market direct Gap-Up khulega ya Flat Open dekar pehle neeche aayega?",
+      "correctOption": "Agar piche koi clear unmitigated OB/PoI maujood hai -> Flat Open dekar pehle OB tap karega phir upar jayega; agar koi OB/PoI nahi hai -> direct Gap-Up open ki high probability hoti hai",
+      "distractors": [
+        { "text": "OB maujood hone par hamesha bada Gap-Up khulta hai aur OB ignore ho jaata hai", "whyWrong": "L09-D03 (1:16:40-1:16:58, 1:20:30-1:21:44): ulta hai! OB present -> flat open tap OB first; No OB -> Gap-Up/Down." },
+        { "text": "Gap-Up sirf news se aata hai, OB presence ka koi connection nahi", "whyWrong": "L09-D03: speaker ne multiple charts (28:10, 1:16:40, 1:20:30, 1:49:21) par OB-presence vs Gap law demonstrate kiya hai." },
+        { "text": "Flat open aate hi Daily Bias cancel ho jaata hai", "whyWrong": "Flat open par OB tap hona hi L09-D08 ke hisaab se best OB+FVG entry deta hai." }
+      ]
+    },
+    {
+      "id": "L09-Q08", "lecture": "L09", "ruleIds": ["L09-D04", "L09-D05"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Day 2 ne Day 1 ke PDH ke UPAR full candle BODY close kar diya (sirf wick grab nahi), jabki HTF/Weekly target abhi door hai. Day 3 ka Daily Bias kya hoga?",
+      "correctOption": "CONTINUATION UP bias (Close-Location Law) — jab tak HTF bias / PWH-PWL target complete na ho jaye; reversal sirf wick-grab + bearish close par hota hai",
+      "distractors": [
+        { "text": "PDH ke upar body close hone ka matlab ab market pakka neeche girega", "whyWrong": "L09-D04 (1:32:14-1:35:30): body close beyond PDH = continuation, wick-only grab = reversal." },
+        { "text": "Close-location rule sirf Daily par lagta hai, Weekly (PWH/PWL) par nahi", "whyWrong": "L09-D05 (1:47:45-1:51:11): same grab vs continuation logic Weekly PWH/PWL aur Swing H/L par bhi apply hota hai." },
+        { "text": "Body close ke baad hamesha sideways inside bar banta hai", "whyWrong": "Body close beyond PDH/PDL active directional continuation dikhata hai." }
+      ]
+    },
+    {
+      "id": "L09-Q09", "lecture": "L09", "ruleIds": ["L09-D06", "L09-D07"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Strong Monthly/Weekly UP bias ke against ek bearish Daily PDH-grab signal banta hai. Speaker ke live chart audit ke hisaab se isme kya risk rehta hai?",
+      "correctOption": "Counter-HTF Daily signal WEAK hota hai — aksar target (PDL) se ~25-30 points pehle ruk jaata hai ya sirf last PoI tap kar ke wapas HTF direction me palat jaata hai",
+      "distractors": [
+        { "text": "Counter-HTF Daily signal hamesha 100% pure PDL ko sweep karta hai", "whyWrong": "L09-D06 & E46/E47 (1:23:12-1:28:40): counter-direction bias weak hota hai aur 25-30 pts short reh jaata hai." },
+        { "text": "Daily signal hamesha Monthly aur Weekly bias ko override kar deta hai", "whyWrong": "L09-T02 & L09-T05: Monthly Macro > Weekly Intermediate > Daily Short-Term." },
+        { "text": "Counter-HTF Daily signal par full swing BTST hold karna chahiye", "whyWrong": "Counter-bias trades conservative/short targets ke liye hote hain, BTST ke liye nahi." }
+      ]
+    },
+    {
+      "id": "L09-Q10", "lecture": "L09", "ruleIds": ["L09-D07"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Daily timeframe par ek strong bias-flip displacement candle abhi-abhi close hui hai (piche fresh Daily FVG / Volume Balance chhod kar). Speaker ka 'Stop BTST' rule kya kehta hai?",
+      "correctOption": "Daily bias-flip displacement ke turant baad blind BTST band karo — kyunki price pehle newly formed Daily FVG / Volume Balance ko retest karne aata hai; aur Daily inside bar par choppy trap se bacho",
+      "distractors": [
+        { "text": "Daily displacement ke turant baad sabse bada BTST call/put le lo", "whyWrong": "L09-D07 & E46 (1:41:28-1:42:50, 1:44:24): speaker explicitly bolte hain 'BTST band kar do' kyunki Daily FVG/VB retest aata hai." },
+        { "text": "Daily inside bar sabse tez trending day deta hai", "whyWrong": "L09-D07 (1:39:07): Daily inside bar chop trap create karta hai." },
+        { "text": "Daily FVG kabhi retest nahi hota", "whyWrong": "Daily FVG/Volume Balance institutional mitigation magnet hai (L06-V01, L09-D07)." }
+      ]
+    },
+    {
+      "id": "L09-Q11", "lecture": "L09", "ruleIds": ["L09-R01", "L09-R02"], "topicId": "T33_DEALING_RANGE_HTF_BACKING_AND_EXECUTION", "cumulative": true,
+      "prompt": "ICT Dealing Range (DR) kab banta hai, aur agar HTF/Monthly Bias Bullish hai aur price pehle BSL sweep kare phir internal SSL sweep kare (BSL->SSL), to kya wo Bullish DR ho sakta hai?",
+      "correctOption": "Valid DR ke liye DONO sides ki liquidity hunt honi zaroori hai (external ya internal-swing fallback); aur HAAN (E44): Bullish HTF bias + MSS me BSL->SSL bhi valid Bullish DR banata hai",
+      "distractors": [
+        { "text": "NAHI — BSL pehle aur SSL baad me hone par wo hamesha 100% Bearish DR hi hoga", "whyWrong": "E44 & E68 (1:59:28-2:00:44, visual 2:00:30 BANKNIFTY 1D 27 Feb-19 Mar '24: 1=45,687.00 OB / 0.5=46,919.65 / 0=48,152.30): PDF P13 me ye oversimplified tha; live chart par BSL->SSL ko Bullish DR trade kar ke dikhaya gaya hai." },
+        { "text": "Sirf ek side ki liquidity sweep hone se Dealing Range ban jaata hai", "whyWrong": "L09-R01 (1:52:10-1:52:57, visual 1:54:20): Dealing Range ke liye dono sides ki liquidity hunt mandatory hai." },
+        { "text": "Dealing Range sirf 1-minute scalp ke liye hota hai", "whyWrong": "L09-R01: DR 2-4 hafton ka sabse powerful multi-week ICT bias tool hai." }
+      ]
+    },
+    {
+      "id": "L09-Q12", "lecture": "L09", "ruleIds": ["L09-R03", "L09-R05"], "topicId": "T33_DEALING_RANGE_HTF_BACKING_AND_EXECUTION", "cumulative": true,
+      "prompt": "Gold (XAUUSD) Daily Bearish Dealing Range me Bearish MSS ke baad price deep Premium me nahi jaata balki exact EQ (0.5) par tap karta hai. Kya yahan trade valid hai?",
+      "correctOption": "HAAN (E46 & E68 override Web P18 'avoid EQ'): visual 2:13:00 Gold XAUUSD 1D (1=2,067.845 / 0.5 EQ=1,980.798 / 0=1,893.751) par speaker ne live Jul '23 EQ tap se SELL kar ke Aug '23 DR Low target kiya, aur displacement ke baad internal VB MT / BPR continuations bhi valid hain",
+      "distractors": [
+        { "text": "NAHI — EQ (0.5) par trade karna hamesha strictly forbidden hai", "whyWrong": "E46 & E68: 'EQ par trade avoid' sirf PDF P18 ka Web-extra note tha; visual 2:13:00 Gold XAUUSD 1D live demo (1,980.798 EQ -> 1,893.751 DR Low) ne EQ tap ko 100% validate kiya." },
+        { "text": "Bearish Dealing Range me Premium se BUY kar ke DR High target karte hain", "whyWrong": "E43 (2:13:45): speaker ne slip ko turant self-correct kiya — Premium/EQ se SELL -> DR Low; Discount se BUY -> DR High." },
+        { "text": "DR tap ke baad koi internal continuation re-entry allow nahi hoti", "whyWrong": "L09-R05 (2:00:52-2:02:22): fresh internal Volume Balance MT / OB / BPR continuation entries valid hain." }
+      ]
+    },
+    {
+      "id": "L09-Q13", "lecture": "L09", "ruleIds": ["L09-R04"], "topicId": "T33_DEALING_RANGE_HTF_BACKING_AND_EXECUTION", "cumulative": true,
+      "prompt": "Lecture 09 ka 'HTF / Monthly Backing Support Law' (E45) Dealing Range ki probability ko kaise badalta hai?",
+      "correctOption": "Jab HTF/Monthly target UNCOMPLETED ho ('peeche se support'), DR high-conviction aur fast hota hai; jab Monthly target COMPLETE ho chuka ho (no backing support), agla DR drag karta hai, conservative targets mangta hai, aur macro/war shocks ke liye vulnerable ho jaata hai",
+      "distractors": [
+        { "text": "Monthly target complete hone ke baad agla DR sabse zyada strong ho jaata hai", "whyWrong": "L09-R04 & E45 (1:56:45-1:57:16, 2:04:08-2:06:14): backing support khatam hone par DR weak/slow aur macro-shock vulnerable ho jaata hai." },
+        { "text": "Dealing Range apne aap me independent hai, Monthly target dekhne ki zaroorat nahi", "whyWrong": "L09-R04 & L09-R06: DR ko hamesha Monthly/Weekly backing support ke saath jod kar padhna hai." },
+        { "text": "Macro/war events ka unbacked DR par koi asar nahi padta", "whyWrong": "Speaker ne 3rd Bank Nifty DR par Israel-Iran war shock ka live example diya (2:05:35-2:06:14)." }
+      ]
+    },
+    {
+      "id": "L09-Q14", "lecture": "L09", "ruleIds": ["L09-R06"], "topicId": "T33_DEALING_RANGE_HTF_BACKING_AND_EXECUTION", "cumulative": true,
+      "prompt": "Indian market (NSE ~6h / 6h15m session) me multi-week Dealing Range bias ko options buyers ko kaise adapt karna chahiye (E43)?",
+      "correctOption": "Monthly -> Weekly -> Daily -> DR se direction lo, lekin Indian market ke ~6h session aur Options Time/Premium Decay ki wajah se slow multi-day range me options blind hold mat karo — clean intraday/LTF (15m/5m/1m) setups execute karo",
+      "distractors": [
+        { "text": "Dealing Range 2-4 weeks ka hai isliye ATM weekly options 3 hafte hold kar ke baith jao", "whyWrong": "L09-R06 & E43 (1:54:20): Indian market me 6h session + Time/Premium Decay options ko khatam kar deta hai." },
+        { "text": "Indian market 24 ghante chalta hai isliye Forex jaisa same hold rakho", "whyWrong": "L09-R06 & E38: NSE sirf 6h15m (~6h speaker shorthand) chalta hai, 24h nahi." },
+        { "text": "Indian market me Dealing Range bilkul kaam nahi karta", "whyWrong": "Speaker ne Bank Nifty par 3 live Bullish DR walkthroughs dikhaye (1:52:10-2:07:30)." }
+      ]
+    },
+    {
+      "id": "L09-Q15", "lecture": "L09", "ruleIds": ["L09-D08", "L09-T06"], "topicId": "T32_DAILY_WEEKLY_BIAS_GRAB_CONTINUATION_GAP_OB", "cumulative": true,
+      "prompt": "Lecture 09 ke hisaab se Daily Bias retail traps (trendline/breakout) se kaise bachata hai, aur OB+FVG entry par confirmation kya hota hai?",
+      "correctOption": "Daily Bias clear hone par trader opposite-direction retail trendline/breakout traps skip karta hai, aur bias-aligned OB+FVG par candle rejection confirmation ke saath entry leta hai (target swing-high/low liquidity; illustrative SL prior day low / trader risk choice)",
+      "distractors": [
+        { "text": "Daily Bias UP hone par bhi har bearish trendline breakdown par sell karo", "whyWrong": "L09-D08 (37:36-38:50, 1:20:54-1:22:25): Daily Bias ka main fayda hi opposite retail traps filter karna hai." },
+        { "text": "OB+FVG par bina rejection dekhe aankh band kar ke entry lo", "whyWrong": "L09-D08 & L09-T07: rejection confirmation zaroori hai; no-rejection PoIs skip kiye jaate hain." },
+        { "text": "Daily Bias me kabhi stop-loss ki zaroorat nahi hoti", "whyWrong": "L09-T01 & L09-D08: Bias probability hai, guarantee nahi — risk management aur SL mandatory hai." }
+      ]
+    },
+    {
+      "id": "L09-Q16", "lecture": "L09", "ruleIds": ["L09-T01", "L09-T03", "L09-D02", "L09-R01", "L09-R04"], "topicId": "T33_DEALING_RANGE_HTF_BACKING_AND_EXECUTION", "cumulative": true,
+      "prompt": "Lecture 09 ke saare 3 Bias Pillars ko ek saath sahi jodo (Cumulative Mastery Check):",
+      "correctOption": "Time & Price (D1/W1/MN1 OLHC/OHLC: Bullish buy < Open, Bearish sell > Open) + Daily/Weekly Bias (Wick Grab = Reversal, Body Close = Continuation, OB present = Flat Open) + Dealing Range (Dual Liquidity + HTF Backing Support + Discount/Premium/EQ 0.5 Execution)",
+      "distractors": [
+        { "text": "OLHC on 1m chart + Body Close = Reversal + Avoid all EQ 0.5 taps + Ignore Monthly target", "whyWrong": "Ye chaaron points L09-T03, L09-D04, E46 aur E45 ke bilkul ulte hain." },
+        { "text": "Only 50% prior-day close rule + OTE 62-79% + full PO3 AMD execution", "whyWrong": "Ye sab PDF P18-P19 ke Category C 'WEB SE EXTRA' items hain (ungraded), speaker ke raw audio rules nahi." },
+        { "text": "LTF 1m -> HTF Monthly analysis + rigid SSL->BSL-only Bullish DR", "whyWrong": "L09-T02 (Top-Down HTF->LTF) aur E44 (BSL->SSL bhi Bullish DR banata hai) ka violation hai." }
+      ]
+    },
+    {
+      "id": "L10-Q01", "lecture": "L10", "ruleIds": ["L10-N01", "L10-N05"], "topicId": "T34_MARKET_NARRATIVE_AND_DISCIPLINE", "cumulative": true,
+      "prompt": "Lecture 10 ke Archery Analogy aur 'God Level' Risk Management rule (E53) ke hisaab se HTF Bias ke bina trading kaisi hoti hai aur apne capital ko kitne trades ka space dena chahiye?",
+      "correctOption": "HTF Bias ke bina trading aankh band kar ke teer chalane jaisi hai (accuracy <50% gir jaati hai), aur apne capital ko 4 bade trades me udane ke bajaye 14-20 trades ka space dena chahiye",
+      "distractors": [
+        { "text": "HTF Bias optional hai; 4 high-risk all-in trades me account double karna best hai", "whyWrong": "L10-N01 & E53 (11:47-12:59): speaker ne 4 trades me capital blow karne ko sabse badi galti bataya hai; 14-20 trades ka space zaroori hai." },
+        { "text": "Intraday trader ka matlab hai har roz kam se kam 1 trade lena zaroori hai", "whyWrong": "L10-N05 (23:03-23:25): intraday ka matlab har din trade karna bilkul nahi hai — rejection + LTF MSS ka wait karo." },
+        { "text": "Hope aur Fear sirf SL bada rakhne se aate hain, chart detailing miss karne se nahi", "whyWrong": "L10-N05 (29:50-31:54): distractions (mobile/songs/chat) se detailing miss hoti hai jisse Hope & Fear aata hai; visible hurdles ignore karne se Greed aata hai." }
+      ]
+    },
+    {
+      "id": "L10-Q02", "lecture": "L10", "ruleIds": ["L10-N02", "L10-N03"], "topicId": "T34_MARKET_NARRATIVE_AND_DISCIPLINE", "cumulative": true,
+      "prompt": "Market Narrative ke 2 parts kya hain, aur Liquidity Grab hone ke baad price ka agla target (Draw-to-Draw Logic) kaise decide hota hai?",
+      "correctOption": "Part 1: Daily Chart Narrative (Liquidity grab / PD Array tap / MSS) + Part 2: Current Dealing Range Narrative (Discount vs Premium); Liquidity grab ke baad FIRST opposing FVG/OB (min First Line of Defence, max Last Line of Defence) target hota hai — aur agar koi opposing FVG/OB na ho tabhi seedha opposing Liquidity Pool target hota hai",
+      "distractors": [
+        { "text": "Liquidity grab ke baad hamesha seedha opposing Liquidity Pool target karo aur beech ke saare FVG/OB ignore karo", "whyWrong": "L10-N03 (18:09-20:21): agar opposing FVG/OB maujood hai to pehle FIRST opposing FVG/OB target hota hai; zero FVG/OB hone par hi direct Liquidity Pool." },
+        { "text": "Market Narrative sirf 1m aur 5m chart ke candles dekh kar banaya jaata hai", "whyWrong": "L10-N02 (15:31-17:53): Narrative Daily chart + Current Dealing Range se banta hai, LTF se nahi." },
+        { "text": "Speaker ke hisaab se 'Breakaway Gap' ka matlab sirf Monday morning opening gap hota hai", "whyWrong": "L10-N03 & E52 (18:40, 1:43:20): speaker ne 'Breakaway Gap' ko partially filled FVG ke bache hue untapped half ke liye use kiya hai." }
+      ]
+    },
+    {
+      "id": "L10-Q03", "lecture": "L10", "ruleIds": ["L10-N04"], "topicId": "T34_MARKET_NARRATIVE_AND_DISCIPLINE", "cumulative": true,
+      "prompt": "Gold (XAUUSD) me jab ek badi Daily/Weekly candle ke aage hurdle (opposing PoI) aata hai, to price ka realistic behavior kya hota hai?",
+      "correctOption": "Price rarely 1 seedhi candle me nikalta hai — hurdle se temporary pullback aata hai jo badi Gold candle ke andar ke untapped PoIs (especially LAST PoI) ko tap karta hai, phir Weekly/Daily Dealing Range direction me continue karta hai",
+      "distractors": [
+        { "text": "Hurdle touch hote hi Weekly aur Daily trend permanently reverse ho jaata hai", "whyWrong": "L10-N04 (28:54-29:43, 35:50-38:07): hurdle par aaya pullback temporary hota hai jab tak HTF Dealing Range intact hai." },
+        { "text": "Badi Gold candle kabhi apna last PoI retest nahi karti — seedha breakout par buy/sell kar lo", "whyWrong": "L10-N04: speaker ne Gold large-candle last-PoI retrace ko baar-baar highlight kiya hai." },
+        { "text": "Hurdle dikhne par use ignore kar ke apna target 5x bada kar dena chahiye", "whyWrong": "L10-N05: visible hurdle ignore karna ya accept na karna hi Greed ka root cause hai." }
+      ]
+    },
+    {
+      "id": "L10-Q04", "lecture": "L10", "ruleIds": ["L10-B01", "L10-B02"], "topicId": "T35_THREE_BS_DUAL_MINDSET_AND_ATH_DOJI_FILTERS", "cumulative": true,
+      "prompt": "Lecture 10 ke recursive '3 B's (Based On)' framework ka sahi order kya hai, aur ise kis L09/L10 concept ke saath fuse karna chahiye (E53)?",
+      "correctOption": "B1: Based on what market JUST DID (current framework) -> B2: Based on current framework -> next target liquidity (PD Arrays ya Swing H/L) -> B3: Based on Current Dealing Range (Premium/Discount); har tap ke baad B1 se dubara loop karo aur Power of 3 (AMD) / OLHC-OHLC ke saath fuse karo",
+      "distractors": [
+        { "text": "B1 = Breaker, B2 = BOS, B3 = Buy-side Liquidity — ek baar check kar ke poore hafte wahi rakho", "whyWrong": "L10-B01 (39:46-44:42): 3 B's ka matlab 'Based On' recursive loop hai, Breaker/BOS/BSL nahi, aur har tap ke baad B1 se dubara run hota hai." },
+        { "text": "Sirf Daily Narrative mindset kaafi hai; intraday 1H/15m par Daily candle unpack karne ki zaroorat nahi", "whyWrong": "L10-B02 (44:50-46:28, 54:04-57:53): Dual Mindset (Daily + Intraday) zaroori hai — Daily ko 1H me unpack kar ke hidden FVG+OB milte hain." },
+        { "text": "3 B's ko kabhi OLHC/OHLC ya AMD ke saath combine nahi karna chahiye", "whyWrong": "L10-B01 & E53 (1:24:05-1:25:06): speaker ne explicitly 3 B's + AMD/OLHC-OHLC fusion ko complete daily bias ke liye bataya hai." }
+      ]
+    },
+    {
+      "id": "L10-Q05", "lecture": "L10", "ruleIds": ["L10-B03", "L10-B04"], "topicId": "T35_THREE_BS_DUAL_MINDSET_AND_ATH_DOJI_FILTERS", "cumulative": true,
+      "prompt": "PoI Origin Depth Rule aur FVG Size Invariance ke hisaab se temporary 15m OB rejection vs HTF (1H/4H/Daily) PoI rejection me kya farq hota hai?",
+      "correctOption": "Temporary LTF (15m) OB se aaya rejection FIRST PoI se hi launch ho jaata hai, jabki HTF (1H/4H/Daily) PoI se aaya rejection LAST PoI tak drive karta hai; aur FVG ki value uske size se independent hoti hai (chhota FVG bhi bada move de sakta hai)",
+      "distractors": [
+        { "text": "Chhote FVG bilkul useless hote hain; sirf 100-pip bade FVG hi valid maane jaate hain", "whyWrong": "L10-B03 (1:02:01-1:02:27): FVG value size par depend nahi karti — tiny FVG bhi massive move launch kar sakta hai." },
+        { "text": "15m OB rejection hamesha Last PoI tak jaata hai aur Daily PoI rejection First PoI par ruk jaata hai", "whyWrong": "L10-B03 (57:53-58:56): ye bilkul ulta hai — 15m temporary OB -> First PoI; HTF PoI -> Last PoI." },
+        { "text": "Agar price OB ke paar body close na kare aur koi FVG na banaye, to turant aggressive entry le lo", "whyWrong": "L10-B04 (48:43-53:22): no-body-close / no-FVG glued moves counter-bias trap hote hain — footprints dikhne tak WAIT karo." }
+      ]
+    },
+    {
+      "id": "L10-Q06", "lecture": "L10", "ruleIds": ["L10-B05", "L10-B06"], "topicId": "T35_THREE_BS_DUAL_MINDSET_AND_ATH_DOJI_FILTERS", "cumulative": true,
+      "prompt": "All-Time High (ATH) par (Gold / Indian market / Bitcoin) reversal kab call karna chahiye (E52), aur unclear Daily Doji candle banne par kya karna chahiye?",
+      "correctOption": "ATH par tab tak reversal mat call karo jab tak ek confirmed 3-Candle Swing (preferred) YA ek Indecisive Candle ('इंसीसिव कैंडल' — NOT 'decisive') na bane; aur unclear Daily Doji par break lo aur structure clarity aane tak WAIT karo",
+      "distractors": [
+        { "text": "ATH par ek strong 'decisive' bullish candle bante hi turant reversal short kar do", "whyWrong": "L10-B06 & E52 (1:19:04-1:19:48, 1:22:18-1:22:34): PDF P10 ne ASR 'इंसीसिव' ko galti se 'decisive' likh diya tha — raw audio 'Indecisive Candle' (Doji/stall) ya 3-Candle Swing hai!" },
+        { "text": "ATH par har round number (e.g., 2500) par bina confirmation ke short limit order laga do", "whyWrong": "L10-B06: ATH par blind shorting mana hai; 3-Candle Swing ya Indecisive Candle gate mandatory hai." },
+        { "text": "Unclear Daily Doji sabse best high-conviction breakout day hota hai, double lot size se trade karo", "whyWrong": "L10-B05 (59:38-1:01:07): unclear Doji par bias ambiguous hota hai — pause karo aur structure shift ka wait karo." }
+      ]
+    },
+    {
+      "id": "L10-Q07", "lecture": "L10", "ruleIds": ["L10-K01", "L10-K02"], "topicId": "T36_FOREX_KILLZONES_AND_330_8_PRE_ASIAN_MODEL", "cumulative": true,
+      "prompt": "Raw audio (E49) ke hisaab se speaker ne TradingView ke 'FX Market Sessions' (by Toki) indicator me NY Time (UTC-4) par chaaron Killzones ke exact timings kya dale, aur sessions ke beech trading ka kya rule hai?",
+      "correctOption": "Asian 20:00-00:00, London 02:00-05:00, New York 07:00-12:00 (pre-LC 07:00-10:00), London Close 10:00-12:00 (joint with NY), 12-hour scale, Hamburger style; sessions ke beech ya close hone ke baad NO trading",
+      "distractors": [
+        { "text": "New York Killzone strictly 08:00-11:00 (LiteFinance +1h shift) aur sessions ke beech scalping allowed hai", "whyWrong": "E49 & L10-K01: LiteFinance +1h shift PDF P31-32 ka ungraded Category C Web Extra hai, aur inter-session trading strictly mana hai." },
+        { "text": "Indicator timezone UTC+0 rakhna hai aur London Close ko 14:00-18:00 par set karna hai", "whyWrong": "L10-K02 & E49 (1:28:13-1:33:29): Timezone = New York (UTC-4; winter UTC-5 DST), London Close = 10:00-12:00 (renamed from Sydney)." },
+        { "text": "Forex 24 ghante open hai isliye kisi bhi time 00:30 ya 06:00 NY par trade le sakte ho", "whyWrong": "L10-K01 (1:34:00-1:35:02): Killzones sirf high-volatility expansion windows hain; beech me ya session close ke baad koi trade nahi." }
+      ]
+    },
+    {
+      "id": "L10-Q08", "lecture": "L10", "ruleIds": ["L10-K03", "L10-K05"], "topicId": "T36_FOREX_KILLZONES_AND_330_8_PRE_ASIAN_MODEL", "cumulative": true,
+      "prompt": "3:30-8 Pre-Asian Zone Model me jab Asian session (8:00 PM NY ke baad) aapke 3:30-8 ke 15m PoI ko tap karta hai, to entry trigger aur risk management (CTC) ka sahi sequence kya hai?",
+      "correctOption": "Blind entry MAT lo — MANDATORY 1m displacement / MSS ka wait karo -> SL PoI/swing ke bahar -> Liquidity #1 par partial profit book kar ke SL ko CTC (cost-to-cost) par shift karo -> 15m PoI target karo",
+      "distractors": [
+        { "text": "8:00 PM se pehle hi 15m PoI par blind limit order laga do, 1m confirmation ki zaroorat nahi", "whyWrong": "L10-K03 (1:45:00-1:48:43): 1m displacement / MSS mandatory hai; speaker ne blind entries ko strictly mana kiya hai." },
+        { "text": "Counter-bias 3:30-8 trade me bhi hamesha poore week ka mega swing target hold karo", "whyWrong": "L10-K05 (1:59:25-1:59:41, 2:05:24-2:08:58): counter-bias 3:30-8 trades me sirf small TP (nearest liquidity) book karo aur jo mile accept karo." },
+        { "text": "Asian-only trader ko bhi bina London support dekhe trade NY tak hold rakhna chahiye", "whyWrong": "L10-K05: Asian-only trader Asian me book karta hai; full-time trader tabhi hold karta hai jab London last PoI reject kar ke support kare." }
+      ]
+    },
+    {
+      "id": "L10-Q09", "lecture": "L10", "ruleIds": ["L10-K04"], "topicId": "T36_FOREX_KILLZONES_AND_330_8_PRE_ASIAN_MODEL", "cumulative": true,
+      "prompt": "3:30-8 Pre-Asian Model me do edge cases aate hain: (A) 3:30-8 zone ke andar KOI PoI nahi bana, aur (B) clean PoI 8:00 PM ke BAAD (zone ke bahar) bana. Sahi action kya hoga?",
+      "correctOption": "Case (A): 3:30-8 (ya pre-3:30) ke swing High/Low ko liquidity pool maan kar uske sweep + opposite move par trade karo; Case (B): strict rules ke hisaab se SKIP karo kyunki PoI 3:30-8 zone ke bahar hai",
+      "distractors": [
+        { "text": "Case (A) me random candle ko OB bana lo, aur Case (B) me 8:30 PM ka PoI bhi 3:30-8 maan kar trade kar lo", "whyWrong": "L10-K04 (1:52:21-1:55:04, 2:12:52-2:14:14): no-PoI hone par swing H/L liquidity fallback use hota hai, aur out-of-zone PoIs strictly skip hote hain." },
+        { "text": "Dono cases me trade skip kar do — 3:30-8 me kabhi liquidity sweep fallback nahi hota", "whyWrong": "L10-K04: speaker ne explicitly no-PoI 3:30-8 liquidity sweep fallback teach aur demonstrate kiya hai." },
+        { "text": "Agar 3:30-8 se pehle huge London-Close displacement leg aayi ho to use ignore karo", "whyWrong": "L10-K04 & E53 (2:15:52-2:18:24, 2:20:16): huge prior leg ho to pehle last-PoI retrace expect karo; pre-3:30 LC leg zaroor check karo." }
+      ]
+    },
+    {
+      "id": "L10-Q10", "lecture": "L10", "ruleIds": ["L10-K06"], "topicId": "T36_FOREX_KILLZONES_AND_330_8_PRE_ASIAN_MODEL", "cumulative": true,
+      "prompt": "Gold (XAUUSD) aur USD Red-Folder News (6:00 PM / 7:30 PM / 8:00 PM IST) ke beech kya relation hota hai (E53)?",
+      "correctOption": "USD red-folder news XAUUSD par INVERSELY impact karti hai aur aksar Gold me sabse bada intraday expansion (jaise news whips/spikes) trigger karti hai",
+      "distractors": [
+        { "text": "USD news positive aane par XAUUSD hamesha same direction (up) me move karta hai", "whyWrong": "L10-K06 & E53 (1:04:35-1:04:51): XAUUSD (Gold vs USD) USD red-folder news ke INVERSE move karta hai." },
+        { "text": "USD news ka Gold par koi asar nahi hota — sirf INR news Gold ko hilati hai", "whyWrong": "L10-K06: Gold USD me priced hai (XAU/USD), isliye USD red-folder releases direct/inverse driver hote hain." },
+        { "text": "Lecture 10 me dual red-folder news trading strategy poori detail me cover ho chuki hai", "whyWrong": "L10-K06 & L10-C07: full dual-news trading strategy aage ke lecture ke liye deferred hai." }
+      ]
+    },
+    {
+      "id": "L10-Q11", "lecture": "L10", "ruleIds": ["L10-C01", "L10-C02"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "CBDR (2:00 PM - 8:00 PM NY) me Standard Deviation (STD-1..STD-4) box cloning ka strict rule kya hai, aur BEARISH Bias me kaun-sa Asian extreme sweep hona chahiye (E48, E50)?",
+      "correctOption": "CBDR box ko sirf ONE active bias direction me up to STD-1..STD-4 clone karo (dono side clone = gambling; mostly STD-1 & STD-2 par reaction); BEARISH Bias me Asian HIGH sweep hona chahiye -> Day High tab tak hold karta hai jab tak Asian LOW na tute (agar Asian Low pehle tut gaya to CBDR ABANDON karo!)",
+      "distractors": [
+        { "text": "CBDR box ko upar aur neeche dono side clone karo, aur Bearish Bias me pehle Asian LOW sweep hone ka wait karo", "whyWrong": "L10-C01, L10-C02 & E48 (2:23:47-2:32:37): dono side clone karna gambling hai; Bearish bias me Asian HIGH sweep hota hai (PDF Fig 10 me Asian High/Low labels ulte print ho gaye the!)." },
+        { "text": "Agar Bearish CBDR me Asian Low pehle tut jaaye to bhi double lot se sell pakde raho", "whyWrong": "L10-C02 (2:38:36-2:40:19): Bearish CBDR me Asian Low pehle break hote hi CBDR invalidate/abandon ho jaata hai." },
+        { "text": "CBDR sirf London me sweep hone par valid hai; Asian->London middle gap ka sweep invalid hota hai", "whyWrong": "L10-C02 & E53 (2:43:38-2:44:04): pre-London middle gap me Asian High/Low sweep + HTF bias + displacement par bhi CBDR valid rehta hai." }
+      ]
+    },
+    {
+      "id": "L10-Q12", "lecture": "L10", "ruleIds": ["L10-C03"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "CBDR kis mandatory HTF condition ke bina fail ho jaata hai (blind continuation trap)?",
+      "correctOption": "CBDR tabhi kaam karta hai jab Asian range ke aage ek UNTAPPED HTF (Daily/4H/1H) PoI maujood ho aur London/pre-London/NY Asian H/L sweep kar ke us HTF PoI ko tap kare + MANDATORY displacement de (bina HTF PoI ke blind continuation me CBDR fail hota hai)",
+      "distractors": [
+        { "text": "CBDR har roz har chart par bina kisi HTF PoI ya displacement ke 100% kaam karta hai", "whyWrong": "L10-C03 (2:35:30-2:37:32, 2:44:47-2:47:39): speaker ne do baar kaha displacement mandatory hai, HTF PoI zaroori hai, aur har din CBDR template nahi banta." },
+        { "text": "Agar CBDR box 60-80 pips ka ho to Gold me use Asian range se replace kar do", "whyWrong": "L10-C01 & Category C isolation: TradingView CBDR Asian-range fallback PDF P31-32 ka Web Extra hai; Gold me 60-80 pips box normal hai (30-40 rare)." },
+        { "text": "CBDR me 200-pip bada box sabse accurate hota hai", "whyWrong": "L10-C01 (2:27:00-2:29:14): jitna CHHOTA CBDR box hoga utna better hota hai." }
+      ]
+    },
+    {
+      "id": "L10-Q13", "lecture": "L10", "ruleIds": ["L10-C04"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "Speaker ke TradingView OTE (Optimal Trade Entry) Fibonacci tool par exact printed settings kya hain (E51/E69), aur Session-Range OTE kaise mark kiya jaata hai?",
+      "correctOption": "On-screen Fib levels: 0.618, 0.705, 0.79, 0.5, 0, 1, -0.27, -0.62, -1 (audio me speaker ne verbally '0.62 / 0.70 / 0.79' round kiya; BUY low->high, SELL high->low); OTE ya to SINGLE clean displacement leg (no major pullbacks) par ya Session Range par strictly BODY-TO-BODY (bina wicks) mark hota hai",
+      "distractors": [
+        { "text": "Session-Range OTE hamesha sabse lambi wicks ke tip-to-tip lagta hai aur target projections -0.27/-0.62/-1 use nahi hote", "whyWrong": "L10-C04, E51 & E69 (2:50:00 & 2:56:10): speaker ke chart par exact 0.618, 0.705, 0.79, 0.5, 0, 1, -0.27, -0.62, -1 printed hain aur Session-Range OTE strictly BODY-TO-BODY (no wicks) mark hota hai." },
+        { "text": "OTE ko multi-swing Dealing Range aur choppy sideways range dono par laga sakte ho", "whyWrong": "L10-C04: OTE sirf SINGLE clean leg (bina major pullbacks) ya clean body-to-body session range par lagta hai." },
+        { "text": "OTE ek hi fixed timeframe (sirf 5m) par lock rehta hai, 15m par switch nahi kar sakte", "whyWrong": "L10-C04 & E53 (3:01:57-3:02:19): legs ke hisaab se 5m <-> 15m (aur multi-Judas par 1H) par switch karna padta hai." }
+      ]
+    },
+    {
+      "id": "L10-Q14", "lecture": "L10", "ruleIds": ["L10-C05"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "OTE ke 4 prerequisites kya hain, aur agar ek clean OB+FVG PoI exact 0.5 (ya 0.5 ke thoda neeche) par baitha ho to speaker ka override rule (E51/E69) kya kehta hai?",
+      "correctOption": "Prereqs: (1) Daily bias known, (2) 4H/1H last PoI present, (3) clean leg forms, (4) OTE is LAST option. Override: agar clean OB+FVG PoI exact 0.5 ya uske thoda neeche hai to uspar entry lo — rigidly 0.618-0.79 (spoken 0.62-0.79) ka wait kar ke bade moves miss mat karo (FVG confluence required)",
+      "distractors": [
+        { "text": "0.618-0.79 ke andar na aaye to har 0.5 OB+FVG setup ko hamesha skip karo", "whyWrong": "L10-C05 & E51 (3:02:27-3:03:15): speaker ne explicitly warn kiya hai ki rigidly 0.618-0.79 ka wait karne se bade moves miss hote hain — 0.5/slightly-below-0.5 OB+FVG valid override hai." },
+        { "text": "OTE aapka FIRST aur sabse primary entry tool hona chahiye, even jab session seedha zone ke andar open ho", "whyWrong": "L10-C05 (2:59:47-3:00:08): OTE LAST option hai aur jab session directly zone ke andar open ho to problematic hota hai." },
+        { "text": "0.5 par bina kisi FVG confluence ke sirf Fib line dekh kar buy/sell kar lo", "whyWrong": "L10-C05: override ke liye clean OB+FVG PoI confluence mandatory hai, naked 0.5 line nahi." }
+      ]
+    },
+    {
+      "id": "L10-Q15", "lecture": "L10", "ruleIds": ["L10-C06"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "Judas Swing kya hota hai, aur jab ek hi NY session me 2-4 Judas Swings aa jaayein to LTF traps se bachne ka speaker ka exact solution kya hai (E53)?",
+      "correctOption": "Judas Swing session open (Asian 5:30 AM IST, London, NY, LC) par aane wala fake initial move hai jo stops hunt karta / untapped PoI tap karta hai; blind session-open orders mat lagao — check karo real momentum hai ya PoI tap, aur LTF multi-Judas traps se bachne ke liye 1H body-to-body OTE par zoom out karo",
+      "distractors": [
+        { "text": "Ek NY session me sirf 1 hi Judas Swing aa sakta hai, uske baad aankh band kar ke 1m OTE le lo", "whyWrong": "L10-C06 & E53 (3:03:47-3:06:43): speaker ne live dikhaya ki ek hi NY session me 2-4 Judas swings aa sakte hain; 1H body-to-body OTE use karo." },
+        { "text": "Judas Swing sirf London open par aata hai, Asian (5:30 AM IST) ya NY open par kabhi nahi", "whyWrong": "L10-C06 (2:02:39, 3:08:51-3:12:34): Judas Swing Asian, London, NY aur London Close sabhi session opens par aa sakta hai." },
+        { "text": "Judas Swing ka matlab hamesha full Daily trend reversal hota hai", "whyWrong": "L10-C06: Judas Swing fake manipulation move hai jo real bias expansion se pehle liquidity/PoI collect karta hai." }
+      ]
+    },
+    {
+      "id": "L10-Q16", "lecture": "L10", "ruleIds": ["L10-N02", "L10-B01", "L10-K01", "L10-C02", "L10-C04", "L10-C06"], "topicId": "T37_CBDR_OTE_AND_JUDAS_SWING_EXECUTION", "cumulative": true,
+      "prompt": "Lecture 10 ke poore Institutional Execution Chain ko ek saath sahi jodo (Cumulative Mastery Check):",
+      "correctOption": "Daily + DR Narrative & Recursive 3 B's (+ AMD/OLHC) -> Strictly inside NY UTC-4 Killzones (Toki setup) -> 3:30-8 (1m displacement) / CBDR (Bias-only STD-1..4 + Asian H/L sweep into HTF PoI + displacement) / OTE (0.618/0.705/0.79 or 0.5 OB+FVG override) -> Survive Multi-Judas via 1H body-to-body OTE + 14-20 trade capital space",
+      "distractors": [
+        { "text": "Trade between sessions + Clone CBDR both sides + Follow PDF Fig 10 swapped labels + Draw session OTE wick-to-wick skipping 0.5 OB+FVG", "whyWrong": "Ye chaaron points L10-K01, L10-C01, E48 aur L10-C04/C05 (E51/E69) ke bilkul khilaaf hain." },
+        { "text": "Short ATH on first decisive candle + Blind limit orders at NY open + 4 oversized trades for capital", "whyWrong": "E52 (Indecisive/3-candle swing at ATH), L10-C06 (no blind open orders) aur E53 (14-20 trades space) ka violation hai." },
+        { "text": "Treat Ch 8 'Gwayar Funding' launch terms & LiteFinance +1h Killzone shift as mandatory graded SMC rules", "whyWrong": "L10-C07 & Category C isolation: Ch 8 Gwayar Funding promotional/unverified hai aur Ch 10 Web extras strictly ungraded hain." }
+      ]
+    },
+    {
+      "id": "L11-Q01", "lecture": "L11", "ruleIds": ["L11-F01"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "Lecture 11 ke hisaab se trading ka apartment kin 4 interdependent pillars par khada hai, aur koi bhi 10-15 min ki single strategy har jagah kaam kyun nahi karti?",
+      "correctOption": "4 Pillars = Fractal Nature + Bias + Market Structure + Liquidity; har strategy sirf apni sahi fractal location par kaam karti hai — Fractal Nature miss karne par 20-40% unexplained losses psychology tod dete hain",
+      "distractors": [
+        { "text": "4 Pillars = Silver Bullet + Standard Deviation + AMD + Wyckoff; inme se koi bhi ek har chart par chal jaati hai", "whyWrong": "L11-F01: speaker ne saaf kaha ki koi bhi 10-15 min ki akeli strategy har jagah kaam nahi karti — ye sab fractal location par depend karti hain." },
+        { "text": "Sirf Market Structure + Order Block kaafi hain, Fractal Nature aur Liquidity optional hain", "whyWrong": "L11-F01: agar 4 me se 1 bhi pillar weak ya missing ho to poora trading apartment gir jaata hai." },
+        { "text": "Sirf NY/Asia/London High-Low mark karna hi 4 Pillars hai", "whyWrong": "L11-F01: session H/L ek isolated tool hai; asli 4 pillars Fractal Nature, Bias, Market Structure aur Liquidity hain." }
+      ]
+    },
+    {
+      "id": "L11-Q02", "lecture": "L11", "ruleIds": ["L11-F02", "L11-F03"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "Single-Focus Eye Law aur Scale-Mismatch Law kya sikhate hain, aur agar Daily (D1) timeframe sideways/ranging ho to lower timeframes (H4/H1/M15/M5) par kya hota hai?",
+      "correctOption": "Ek TF par focus karne se baaki TFs chhup jaate hain (har TF ek puzzle piece hai); pattern har TF par same hota hai sirf scale/distance badalta hai; aur agar D1 ranging ho to saare LTFs (H4/H1/M30/M15/M5) range aur SL trap banate hain",
+      "distractors": [
+        { "text": "D1 ranging hone par M5 aur M1 par sabse clean trend moves milte hain kyunki LTF alag chalta hai", "whyWrong": "L11-F03 (1:35:43-1:36:35): D1 range me hone par H4/H1/M30/M15/M5 sab range aur SL trap banate hain." },
+        { "text": "Har timeframe par bilkul alag patterns bante hain aur unka scale same rehta hai", "whyWrong": "L11-F03: pattern har TF par exact same hota hai (PoI tap -> opposing PoI -> trap), sirf scale, timing aur candle count badalta hai." },
+        { "text": "Bas 1m aur 5m ko ek saath dekh lena kaafi hai, HTF puzzle pieces zaroori nahi", "whyWrong": "L11-F02: har TF puzzle ka ek alag piece hai jise uske exact slot me fit karna padta hai." }
+      ]
+    },
+    {
+      "id": "L11-Q03", "lecture": "L11", "ruleIds": ["L11-F04"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "Post-Completion Trap Law aur HTF-Boss ('Baap/Owner') Hierarchy ke hisaab se ek clean Daily (D1) buying PoI Day 12-15 par achanak kyun toot jaata hai?",
+      "correctOption": "Jab D1 apna local target complete kar chuka ho aur uska Boss/Parent HTF (Weekly W1 FVG/PoI) abhi pending ho, to W1 (3-4 candles = 15-20 days) apna PoI mitigate karne ke liye beech ke D1 PoIs tod deta hai",
+      "distractors": [
+        { "text": "Kyunki D1 PoI kabhi kaam nahi karta, sirf 5m PoI kaam karta hai", "whyWrong": "L11-F04: har TF apna target complete hone ke baad hi trap banata hai jab parent HTF ka target pending ho." },
+        { "text": "Kyunki W1 hamesha D1 ke order maanta hai, isliye D1 ne khud apna direction badla", "whyWrong": "L11-F04: Higher TF Boss hota hai — W1 pending hone par D1 toot-ta hai aur MN1 pending hone par W1 toot-ta hai." },
+        { "text": "Kyunki Daily me 10 candles banti hain ek hafte me", "whyWrong": "L11-F04: 1 Weekly candle = 5 trading days (3-4 W1 candles = 15-20 trading days)." }
+      ]
+    },
+    {
+      "id": "L11-Q04", "lecture": "L11", "ruleIds": ["L11-F05"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "Lecture 11 ke 3-Tier Role Matrix ke anusaar HTF (W1/D1), Mid-TF (H4/H1), aur LTF (M15/M5/M1) ka exact role kya hai?",
+      "correctOption": "HTF (W1/D1) = Main Objective & Destination; Mid-TF (H4/H1) = Pullback Hurdle & Continuation Zones; LTF (M15/M5/M1) = Liquidity creation & execution ONLY inside aligned HTF/Mid-TF zones (random intermediate LTF OBs skip karo)",
+      "distractors": [
+        { "text": "LTF (M5/M1) main destination set karta hai aur W1/D1 sirf entry confirmation ke liye hota hai", "whyWrong": "L11-F05: bilkul ulta — W1/D1 main objective/destination deta hai aur LTF sirf HTF/Mid-TF zone ke andar execution deta hai." },
+        { "text": "Mid-TF (H4/H1) ko ignore karo aur har intermediate M5/M15 OB par buy/sell karo", "whyWrong": "L11-F05: speaker heuristic ke hisaab se ~90% random standalone OBs fail hote hain; sirf HTF/Mid-TF aligned zones trade karo." },
+        { "text": "Teeno tiers ka same kaam hai — jis TF par OB dikhe wahin entry lo", "whyWrong": "L11-F05: har tier ka strict alag role hai (Objective vs Pullback/Continuation Zones vs Liquidity/Execution)." }
+      ]
+    },
+    {
+      "id": "L11-Q05", "lecture": "L11", "ruleIds": ["L11-F06"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "No-Extra-Bridge Law aur Mandatory 3-Question Pullback Gate ke hisaab se agar H4 pullback chal raha ho aur aapko uska exact END POINT nahi pata, to kya karna chahiye?",
+      "correctOption": "Pullback me KABHI enter mat karo (trade miss karna better hai); yaad rakho koi extra bypass bridge nahi hota — H4 hurdle se neeche aane ke liye price raaste ke saare LTF buying PoIs tod kar retail SLs khayega",
+      "distractors": [
+        { "text": "Raaste ke pehle M5 ya M15 buying OB par buy kar lo kyunki market neeche aane ke liye bypass bridge use karega", "whyWrong": "L11-F06: market ke paas koi extra bridge nahi — pullback ko H4 PoI tak aane ke liye beech ke LTF buying PoIs todne hi padte hain." },
+        { "text": "Bina end point jaane sell kar do aur jab man kare tab exit kar lo", "whyWrong": "L11-F06 (2:30:51-2:34:36): rule #2 strictly kehta hai ki exact end point pata na ho to pullback me enter mat karo." },
+        { "text": "Parent TF check karne ki zaroorat nahi, har H4 pullback full trend reversal hota hai", "whyWrong": "L11-F06 rule #3: parent TF check karo — agar parent TF ka unmitigated PoI aage pending hai to ye Temporary Pullback hai, real reversal nahi." }
+      ]
+    },
+    {
+      "id": "L11-Q06", "lecture": "L11", "ruleIds": ["L11-F07"], "topicId": "T38_ADVANCED_FRACTAL_NATURE_AND_TIME_CYCLE_ALGORITHM", "cumulative": true,
+      "prompt": "Dual Fractal Time-Cycle Algorithm me W1 PoI tap hone ke baad 1m timeframe 1-2 FVGs tap karke neeche ke baaki 1m FVGs ko chhod kar upar kyun bhaag jaata hai?",
+      "correctOption": "Taaki upar wale parent timeframe (3m/5m) me FVG ban sake (phir 5m runs for 15m -> 30m/1H -> 4H -> D1 -> W1); aur jab HTF FVG ban jaata hai, tab Algo 2 me price H4/H1 hurdle se laut kar us HTF FVG ko fill karta hai",
+      "distractors": [
+        { "text": "Kyunki 1m FVGs kabhi kaam nahi karte aur market hamesha top-down (W1 se 1m) FVG banata hai", "whyWrong": "L11-F07: PoI creation bottom-up (1m -> 3m/5m -> 15m -> 30m/1H -> 4H -> D1 -> W1) chalta hai." },
+        { "text": "Kyunki market HTF FVG banane ke baad kabhi wapas fill karne nahi aata", "whyWrong": "L11-F07 Algo 2: HTF FVG create hone ke baad price H4/H1 hurdle se laut kar use mitigate karta hai." },
+        { "text": "Ye sirf random news spike hota hai, iska higher timeframes se koi lena-dena nahi", "whyWrong": "L11-F07: ye structured fractal time-cycle algorithm hai jo har timeframe ke FVGs banata aur fill karta hai." }
+      ]
+    },
+    {
+      "id": "L11-Q07", "lecture": "L11", "ruleIds": ["L11-B01", "L11-B02", "L11-B03"], "topicId": "T39_ADVANCED_BIAS_LIQUIDITY_PURPOSE_MSS_AND_PD_ZONES", "cumulative": true,
+      "prompt": "Lecture 11 ke hisaab se Bias ka ASLI purpose kya hai (basic 'PoI-to-PoI' soch ke muqable), aur agar OB tap ke baad koi opposing PoI nazar na aaye to kya karna chahiye?",
+      "correctOption": "Bias ka asli purpose ek side ke Stop-Losses (liquidity) sweep karke counterparty fuel collect karna aur opposite side ke SLs tak deliver karna hai (PoIs sirf medium/'zariya' hain); agar opposing PoI na dikhe to WAIT karo — Bias khud apna fresh OB+FVG path bana dega",
+      "distractors": [
+        { "text": "Bias ka ek hi kaam hai PoI A se seedha PoI B par jaana, liquidity ka koi role nahi", "whyWrong": "L11-B02: sirf PoI-to-PoI sochne se traders intermediate hurdles par 50-50 trap me phans jaate hain; asli engine SL/liquidity hunt hai." },
+        { "text": "Agar opposing PoI na dikhe to turant random entry le lo kyunki market wait nahi karta", "whyWrong": "L11-B03 (3:12:53-3:14:13): confusion hone par WAIT karo — Bias candles print karke khud apna fresh OB+FVG path bana lega." },
+        { "text": "PoI me sirf Simple OB aur Normal FVG aate hain; BPR, Breaker ya Rejection Block PoI nahi hain", "whyWrong": "L11-B01: PoI = All FVGs (Normal, iFVG, BPR, Breakaway, Liquidity Gap, Gap Imbalance, VI) + All Blocks (Simple, Advanced, Mitigation, Breaker, Reclaim, Rejection)." }
+      ]
+    },
+    {
+      "id": "L11-Q08", "lecture": "L11", "ruleIds": ["L11-B04", "L11-B06"], "topicId": "T39_ADVANCED_BIAS_LIQUIDITY_PURPOSE_MSS_AND_PD_ZONES", "cumulative": true,
+      "prompt": "Jab aapko apna Bias unclear ya galat lage, to kaunsa MSS self-correction signal sabse reliable hai aur uske aate hi exact next step kya hai?",
+      "correctOption": "1H MSS (ya 15m-1H; sirf 5m fake traps deta hai) -> turant jump mat karo -> D1/W1 par zoom karke dekho kis HTF PoI ki wajah se 1H MSS aaya, destination mark karo, phir post-MSS last OB pullback par enter karo (zid chhod kar adapt karo)",
+      "distractors": [
+        { "text": "5m MSS aate hi bina D1/W1 dekhe turant market order se enter kar lo", "whyWrong": "L11-B04 (3:22:02-3:22:54): akela 5m baar-baar fake-MSS traps deta hai; 1H MSS dekho aur D1/W1 HTF PoI verify karo." },
+        { "text": "Apne purane bias par zid karke tike raho chahe 1H MSS opposite direction me print ho jaye", "whyWrong": "L11-B06: market 1H MSS aur failed PoIs ke through second chance deta hai — zid chhod kar bias adapt karo." },
+        { "text": "1H MSS ke baad pullback ka wait mat karo, breakout candle par hi chase karo", "whyWrong": "L11-B04: HTF PoI aur destination mark karne ke baad post-MSS last OB pullback par entry lo." }
+      ]
+    },
+    {
+      "id": "L11-Q09", "lecture": "L11", "ruleIds": ["L11-B05"], "topicId": "T39_ADVANCED_BIAS_LIQUIDITY_PURPOSE_MSS_AND_PD_ZONES", "cumulative": true,
+      "prompt": "Lecture 11 me Premium / Discount Fibonacci kaise setup aur apply hota hai (E54 terminology note ke saath), aur agar Discount/Premium zone me koi PoI na ho to exception kya hai?",
+      "correctOption": "Sirf 0 (Black), 0.5 (Green EQ), 1 (Red) — hamesha MAJOR structure par (minor swings par nahi); BUY strictly <0.5 Discount, SELL strictly >0.5 Premium (below 0.5 sell = trap). Exception: agar zone me koi PoI na ho to direct 0.5 EQ se launch valid hai",
+      "distractors": [
+        { "text": "Minor internal swings par Fib lagao aur 0.5 EQ ke neeche SELL karo kyunki price sasta hai", "whyWrong": "L11-B05: minor swings par Fib nahi lagta aur 0.5 EQ ke neeche SELL karna trap hai (BUY <0.5, SELL >0.5)." },
+        { "text": "Agar 0.5 ke neeche/upar koi PoI na ho to 0.5 EQ se launch hamesha invalid hota hai", "whyWrong": "L11-B05 (3:34:35, 5:09:24) & L09-R03/E46: zero-PoI exception me price seedha 0.5 EQ se launch kar sakta hai." },
+        { "text": "0.236, 0.382 aur 0.786 sab tick rakho aur dono direction me 0.5 ke upar buy karo", "whyWrong": "L11-B05: sirf 0, 0.5, 1 tick rakhne hain aur BUY strictly <0.5 Discount me hota hai." }
+      ]
+    },
+    {
+      "id": "L11-Q10", "lecture": "L11", "ruleIds": ["L11-S01", "L11-S03"], "topicId": "T40_SPIKE_CATCHING_RESET_ENGINE_AND_ITH_ITL_BRIDGE", "cumulative": true,
+      "prompt": "Explosive Spike-Catching Law ke hisaab se 5m par sharp 1:3-1:5 spike kab expected hota hai, aur us spike trade ka Take Profit (TP) kahan rakhna chahiye?",
+      "correctOption": "Jab 5m apna zone tap kar chuka ho aur uske parent TF (15m) me abhi ZERO FVG bana ho, tab 15m FVG banane ke liye spike aata hai; spike trade ka TP immediately next higher TF T+1 PoI (5m spike -> 15m PoI) par rakho",
+      "distractors": [
+        { "text": "5m spike trade ka TP hamesha door ke Daily ya Weekly bias par rakho taaki multi-hour pullback jhel sako", "whyWrong": "L11-S03 (4:09:26-4:10:05): spike trade ka TP immediately next higher TF (T+1) PoI par rakho, door ke Daily bias par nahi." },
+        { "text": "Agar 5m FVG skip ho kar price bhaag jaye to running candle ko chase karo", "whyWrong": "L11-S01 (4:04:12-4:05:32): agar LTF FVG skip ho jaye to chase mat karo, naye created parent TF FVG par shift ho jao." },
+        { "text": "Spike sirf tab aata hai jab parent TF me pehle se 3 FVGs ban chuke hon", "whyWrong": "L11-S01: spike tab aata hai jab parent TF me ZERO FVG bana ho aur use forge karna baaki ho." }
+      ]
+    },
+    {
+      "id": "L11-Q11", "lecture": "L11", "ruleIds": ["L11-S02"], "topicId": "T40_SPIKE_CATCHING_RESET_ENGINE_AND_ITH_ITL_BRIDGE", "cumulative": true,
+      "prompt": "Bottom-up spike algorithm (1m -> 3m -> 5m -> 15m -> 30m -> 1H) ko chalate samay H4/H1 Pullback Hurdle ya Continuation Zone aane par kya mandatory rule lagta hai?",
+      "correctOption": "RESET GATE: H4/H1 Pullback Hurdle tap hote hi poora 1m->1H cycle neeche ki taraf RESET hota hai (HTF FVG fill karne), aur H4/H1 Continuation Zone tap hote hi dobara upar ki taraf RESET hota hai — kabhi loop ko blindly hurdle ke aage mat chalao",
+      "distractors": [
+        { "text": "H4/H1 Pullback Hurdle ko ignore karo aur 1m->1H upward loop ko bina ruke chalate raho", "whyWrong": "L11-S02: H4/H1 hurdle par loop blindly chalane se aap pullback reversal me phans jaoge — wahan RESET mandatory hai." },
+        { "text": "H4 Continuation Zone par market hamesha trend khatam kar deta hai, reset nahi hota", "whyWrong": "L11-S02: H4/H1 continuation zone tap hote hi upward 1m->1H cycle dobara fresh RESET hoti hai." },
+        { "text": "Reset sirf Monthly candle close hone par hota hai, H4/H1 par nahi", "whyWrong": "L11-S02: har H4/H1 Pullback aur Continuation zone par 1m->1H cycle reset hoti hai." }
+      ]
+    },
+    {
+      "id": "L11-Q12", "lecture": "L11", "ruleIds": ["L11-S04", "L11-S05"], "topicId": "T40_SPIKE_CATCHING_RESET_ENGINE_AND_ITH_ITL_BRIDGE", "cumulative": true,
+      "prompt": "H1/H4 par ITH/ITL break vs sirf STH/STL break me kya farak hai (E55), aur 15m par fake ITH/ITL traps se kaise bacha jaata hai?",
+      "correctOption": "H1/H4 ITH/ITL break = Full Bias Flip / Wrong-Bias Alarm; sirf STL/STH break = Temporary Pullback (sirf ITL-STL ke beech ke untapped PoI tak — tap hote hi counter-sell band!). Har H1/H4 STL/STH protected 15m ITL/ITH banata hai; bina H1 backing wale beech ke 15m ITH/ITL TRAP hote hain",
+      "distractors": [
+        { "text": "H1 STL break hote hi overall trend bearish ho jaata hai aur ITL-STL ke beech ka PoI fail ho jaata hai", "whyWrong": "L11-S04: sirf STL break = Temporary Pullback; ITL-STL ke beech ka untapped PoI tap hote hi sell band karke BUY ke liye reset hona hai." },
+        { "text": "Har 15m ITH/ITL equally strong hota hai chahe H1 STH/STL se match kare ya na kare", "whyWrong": "L11-S05 (4:28:48-4:34:29): jo 15m ITH/ITL bina H1 STH/STL backing ke beech me bante hain wo TRAP hote hain aur sweep ho jaate hain." },
+        { "text": "ITH/ITL sirf 1m chart par mark hota hai, H1/H4 par nahi", "whyWrong": "L11-S04 (4:23:13-4:23:33): bias health diagnostic ke liye ITH/ITL aur STH/STL H1 aur H4 par map hote hain." }
+      ]
+    },
+    {
+      "id": "L11-Q13", "lecture": "L11", "ruleIds": ["L11-L01", "L11-L02"], "topicId": "T41_FRACTAL_LIQUIDITY_ERL_IRL_AND_FAKE_INDUCEMENT", "cumulative": true,
+      "prompt": "Fractal Liquidity Law aur ERL vs IRL Sequence ke hisaab se lower timeframe kiske liye liquidity banata hai, aur price ERL tak kaise pahunchta hai?",
+      "correctOption": "Koi bhi TF khud ke liye liquidity nahi banata — har LTF apne parent HTF ko fuel dene ke liye liquidity banata hai. Price kabhi IRL (M1-M30 internal swings/EQL/EQH) sweep kiye bina direct ERL (H1/H4/D1 swings/PoIs) par nahi jata; dono ERL me se bias ke hisaab se sirf EK pehle tootega",
+      "distractors": [
+        { "text": "Price pehle dono opposing ERL ek saath todta hai aur uske baad IRL banata hai", "whyWrong": "L11-L02: pehle IRL sweep mandatory hai, aur active HTF bias ke hisaab se dono ERL me se sirf EK pehle tootega." },
+        { "text": "5m sirf 5m ke liye liquidity banata hai, HTF destination se uska koi matlab nahi", "whyWrong": "L11-L01: koi bhi TF khud ke liye liquidity nahi banata — har LTF apne parent HTF ko fuel dene ke liye liquidity build karta hai." },
+        { "text": "ERL ka matlab M1 internal swings hai aur IRL ka matlab Daily swings hai", "whyWrong": "L11-L02: ulta — ERL = H1/H4/D1 major swings/HTF PoIs; IRL = M1-M15/M30 internal swings/EQL/EQH." }
+      ]
+    },
+    {
+      "id": "L11-Q14", "lecture": "L11", "ruleIds": ["L11-L03", "L11-L04"], "topicId": "T41_FRACTAL_LIQUIDITY_ERL_IRL_AND_FAKE_INDUCEMENT", "cumulative": true,
+      "prompt": "Agar kisi clean OB/FVG ke aage ZERO LTF liquidity ho vs kisi turning point par ZERO old PoI ho par IRL sweep + Displacement + FVG aa jaye — dono cases me rule kya kehta hai?",
+      "correctOption": "No-Liquidity = Dead PoI (bina liquidity wala OB/FVG fail/break hoga); jabki ZERO old PoI hone par bhi clean Liquidity Grab + mandatory Displacement + FVG tap valid institutional entry hai (aur Liquidity + PoI together = 'Deadly Combo')",
+      "distractors": [
+        { "text": "Bina liquidity wala clean OB 100% chalta hai, aur bina old PoI ke liquidity sweep kabhi valid nahi hota", "whyWrong": "L11-L03 & L11-L04: bilkul ulta — 'bina liquidity ke PoI kisi bhi kaam ka nahi', aur Liquidity Sweep + Displacement zero old PoI par bhi valid hai." },
+        { "text": "IRL sweep hote hi displacement ka wait kiye bina turant market entry le lo", "whyWrong": "L11-L03 (4:46:54-4:48:19): sweep ke baad Displacement ka wait mandatory hai; bina displacement price deeper ERL sweep kar sakta hai." },
+        { "text": "Competing sides me kam liquidity wali side hamesha zyada strong move deti hai", "whyWrong": "L11-L04: jis side ne stronger multi-TF liquidity (Pool + Trendline + Swing) harvest ki ho wahi side jeetti hai." }
+      ]
+    },
+    {
+      "id": "L11-Q15", "lecture": "L11", "ruleIds": ["L11-L05"], "topicId": "T41_FRACTAL_LIQUIDITY_ERL_IRL_AND_FAKE_INDUCEMENT", "cumulative": true,
+      "prompt": "Lecture 11 ka 'Advanced Inducement' L03 ke classic BOS/CHoCH IDM se kaise alag hai, aur institutions iske baad entry zone kaise banate hain?",
+      "correctOption": "Advanced Inducement ek weak, slow, overlapping counter-bias LTF move hai (candles chipki hui, har candle pichli ka >=50% retrace kare, koi HTF target nahi) jo retail ko counter OBs me fasata hai; phir institutions displacement se use tod kar apna fresh 'private PoI' banate hain aur wahan se rally karte hain",
+      "distractors": [
+        { "text": "Advanced Inducement ek tez explosive displacement leg hota hai jo HTF PoI target karta hai", "whyWrong": "L11-L05 (5:01:15-5:03:43): Advanced Inducement weak, slow, >=50% overlapping move hota hai jisme koi strength ya HTF target nahi hota." },
+        { "text": "Advanced Inducement ke baad agar koi purana OB na ho to institutions wahan se rally nahi kar sakte", "whyWrong": "L11-L05: institutions inducement todne wale displacement me khud apna fresh 'private PoI' bana lete hain." },
+        { "text": "Ye bilkul L03 ke classic IDM jaisa hai aur iske andar counter-trend OBs par trade karna safe hai", "whyWrong": "L11-L05: iske andar ke counter-trend OBs retail trap hote hain jinhe institutions smash karte hain." }
+      ]
+    },
+    {
+      "id": "L11-Q16", "lecture": "L11", "ruleIds": ["L11-F04", "L11-F06", "L11-B02", "L11-S02", "L11-S04", "L11-L02", "L11-L04"], "topicId": "T41_FRACTAL_LIQUIDITY_ERL_IRL_AND_FAKE_INDUCEMENT", "cumulative": true,
+      "prompt": "Lecture 11 ke chaaron Advanced Pillars ko ek saath sahi institutional workflow me jodo (Cumulative Mastery Check):",
+      "correctOption": "W1/D1 Boss Objective (Liquidity Hunt) -> H4/H1 Pullback/Continuation Zones & Major 0/0.5/1 PD -> H1/H4 ITH/ITL vs STH/STL Health Check (1H MSS self-correction) -> Mandatory IRL-Before-ERL + Liquidity-Backed PoI (Deadly Combo) -> Bottom-Up Spike Entry (T+1 TP) & Reset at H4/H1 Hurdles",
+      "distractors": [
+        { "text": "5m MSS se bias flip -> Random mid-air LTF OBs bina liquidity -> H4 pullback me bina end point entry -> Daily target on 5m spike", "whyWrong": "Ye chaaron steps L11-B04, L11-F05/L04, L11-F06 aur L11-S03 ka direct violation hain." },
+        { "text": "Direct ERL chase bina IRL sweep -> Slow >=50% overlapping counter-bias OBs par sell -> H1 STL break par full reversal call", "whyWrong": "L11-L02 (IRL first), L11-L05 (fake inducement trap) aur L11-S04 (STL break = temp pullback) ka violation hai." },
+        { "text": "Ignore W1 pending FVG on D1 PoI -> Never reset bottom-up loop at H4 hurdle -> Sell below 0.5 EQ in downtrend", "whyWrong": "L11-F04 (HTF Boss), L11-S02 (H4/H1 Reset Gate) aur L11-B05 (Sell strictly >0.5 Premium) ka violation hai." }
+      ]
+    },
+    {
+      "id": "L12-Q01", "lecture": "L12", "ruleIds": ["L12-D01"], "topicId": "T42_ORDER_FLOW_DELTA_ABSORPTION_AND_FORT_FRAMEWORK", "cumulative": true,
+      "prompt": "Lecture 12 ke hisaab se normal TradingView OHLC candles me kya hidden rehta hai jiski wajah se akeli candle theories (OB #1 vs OB #2, FVG #1 vs last FVG) me 40-45 min delay aur confusion aata hai?",
+      "correctOption": "Aggressive buy/sell contracts ki actual quantity, kaun trap ho raha hai, aur kaun passive orders se absorption kar raha hai — OHLC candles sirf price ka upar/neeche move dikhati hain",
+      "distractors": [
+        { "text": "TradingView candles me Open aur Close price galat hoti hai", "whyWrong": "L12-D01: OHLC price levels sahi hote hain, par candle ke andar ka aggressive contract flow aur trap data hidden rehta hai." },
+        { "text": "TradingView par 5m timeframe available nahi hota", "whyWrong": "L12-D01: problem timeframe ki nahi, OHLC-only data blindness ki hai." },
+        { "text": "OHLC candles me hamesha 100% absorption clearly dikh jata hai", "whyWrong": "L12-D01 & L12-D04: absorption dekhne ke liye aggressive contract delta / Order Flow data chahiye." }
+      ]
+    },
+    {
+      "id": "L12-Q02", "lecture": "L12", "ruleIds": ["L12-D02", "L12-D03"], "topicId": "T42_ORDER_FLOW_DELTA_ABSORPTION_AND_FORT_FRAMEWORK", "cumulative": false,
+      "prompt": "Ek 5m candle me 4 price levels par orders aate hain: 4301 (800B/300S), 4300 (600B/400S), 4299 (300B/700S), 4298 (200B/900S). Candle close par Net Delta kya hoga aur opening level (+500) par judge karna kyun galat hai?",
+      "correctOption": "Total = 1,900 Buy - 2,300 Sell = -400 Negative Delta; sirf opening level (+500) ya ek single candle dekh kar control judge nahi karna chahiye — poori candle close aur multi-bar swing structure dekho",
+      "distractors": [
+        { "text": "+500 Positive Delta, kyunki 4301 par opening me 800 buyers aaye the", "whyWrong": "L12-D02 & L12-D03: opening level ka +500 poore 5m bar ka result nahi hai; sabhi price levels ka summation -400 hai." },
+        { "text": "+4,200 Positive Delta, kyunki total volume Buy + Sell hota hai", "whyWrong": "L12-D02: Net Delta = Aggressive Buy Contracts MINUS Aggressive Sell Contracts (sum nahi)." },
+        { "text": "0 Neutral Delta, kyunki dono sides ke orders cancel ho jaate hain", "whyWrong": "L12-D02: 1,900 - 2,300 = -400 Negative Delta bachta hai." }
+      ]
+    },
+    {
+      "id": "L12-Q03", "lecture": "L12", "ruleIds": ["L12-D04"], "topicId": "T42_ORDER_FLOW_DELTA_ABSORPTION_AND_FORT_FRAMEWORK", "cumulative": false,
+      "prompt": "Agar ek resistance level (e.g., 4301 ya 4377) par lagatar Positive Delta / aggressive buy bubbles aa rahe hain phir bhi price upar nahi ja pa raha aur reject kar raha hai — iska kya matlab hai?",
+      "correctOption": "Hidden Big Players un aggressive buyers ke orders ko passive sell limits se Absorb kar rahe hain (Absorption) -> high-probability reversal down (Positive Delta != 100% up)",
+      "distractors": [
+        { "text": "Positive Delta ka matlab 100% guarantee hai ki price upar hi phatega", "whyWrong": "L12-D04: speaker explicitly kehte hain Positive Delta != 100% up aur Negative Delta != 100% down." },
+        { "text": "Market me volume khatam ho gaya hai, koi bhi participate nahi kar raha", "whyWrong": "L12-D04: aggressive buying heavy hai, par hidden institutional absorption usko rok rahi hai." },
+        { "text": "Ye data feed error hai, is level par turant breakout BUY laga dena chahiye", "whyWrong": "L12-D04: absorption par BUY karna seedha Big Player trap me fasna hai." }
+      ]
+    },
+    {
+      "id": "L12-Q04", "lecture": "L12", "ruleIds": ["L12-D05"], "topicId": "T42_ORDER_FLOW_DELTA_ABSORPTION_AND_FORT_FRAMEWORK", "cumulative": false,
+      "prompt": "Lecture 12 ke Dual-Tool 'Fort' (Kila) Architecture me Top Chart (Cumulative Candle Price Pressure) aur Bottom Chart (Cumulative Sub-Bar Direction Balance) ka kya-kya role hai?",
+      "correctOption": "Top Chart = Fort/Kile ka Control (Dominance) kis ke paas hai (winning/holding/losing); Bottom Chart = Abhi Fort par Attack kaun kar raha hai. Sirf attack karne se fort nahi jeeta jata jab tak Top Chart control flip confirm na kare",
+      "distractors": [
+        { "text": "Top Chart sirf 1m entry deta hai aur Bottom Chart Daily bias batata hai", "whyWrong": "L12-D05: dono ek hi timeframe par Control (Top) vs Attack (Bottom) dikhate hain." },
+        { "text": "Bottom Chart par ek red attack aate hi Fort sellers ke paas chala jata hai", "whyWrong": "L12-D05 (Fort Rule): sirf attack karne se koi fort nahi jeetta — Top Chart control loss confirm karna mandatory hai." },
+        { "text": "Dono charts bilkul identical hote hain, kisi ek ko delete kar sakte hain", "whyWrong": "L12-D05 & L12-D06: dono ke beech ka divergence hi institutional traps expose karta hai." }
+      ]
+    },
+    {
+      "id": "L12-Q05", "lecture": "L12", "ruleIds": ["L12-D06"], "topicId": "T42_ORDER_FLOW_DELTA_ABSORPTION_AND_FORT_FRAMEWORK", "cumulative": true,
+      "prompt": "Mandatory 3-Chart Confirmation Law ke hisaab se agar Top Chart bullish aur Bottom Chart bearish (ya dono conflict) dikha rahe hon to trader ko kya karna chahiye?",
+      "correctOption": "WAIT karo! Sirf ek tool dekh kar kabhi trade mat lo — Top Chart (Control) + Bottom Chart (Attack) + Live Gold Price Chart teeno ka ek direction me sync/alignment mandatory hai",
+      "distractors": [
+        { "text": "Bottom Chart zyada fast hota hai isliye hamesha Bottom Chart par turant enter kar lo", "whyWrong": "L12-D06: sirf ek tool par trade lena strictly forbidden hai; conflict = WAIT." },
+        { "text": "Gold Price Chart ko hide kar do aur sirf dono Order Flow tools se trade lo", "whyWrong": "L12-D06: Live Gold Price Chart 3rd mandatory confirmation pillar hai." },
+        { "text": "Dono directions me hedge BUY aur SELL ek saath laga do", "whyWrong": "L12-D06: alignment ka wait karna rule hai, blind hedging nahi." }
+      ]
+    },
+    {
+      "id": "L12-Q06", "lecture": "L12", "ruleIds": ["L12-T01"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": false,
+      "prompt": "Bi-Directional & Top<->Bottom Swap Invariance Rule (L12-T01) ke mutabik sabhi 5 Order Flow divergence/trap patterns par kaunsa fundamental rule apply hota hai?",
+      "correctOption": "Sabhi 5 patterns Bullish <-> Bearish dono directions me mirror hote hain AND dono sub-charts ke beech Top <-> Bottom swap ho sakte hain (ICT SMT divergence ki tarah)",
+      "distractors": [
+        { "text": "Divergence hamesha sirf Bottom Chart par hi banti hai, Top Chart par kabhi nahi", "whyWrong": "L12-T01: jo structure kabhi bottom chart par banta hai wo dusri baar top chart par swap ho kar ban sakta hai." },
+        { "text": "Ye 5 patterns sirf Bearish SELL trades ke liye kaam karte hain, BUY me nahi", "whyWrong": "L12-T01: har pattern Bullish aur Bearish dono directions me mirror hota hai." },
+        { "text": "Swap hone par pattern invalid ho jata hai aur trade skip karni chahiye", "whyWrong": "L12-T01: swap hona completely normal aur valid hai." }
+      ]
+    },
+    {
+      "id": "L12-Q07", "lecture": "L12", "ruleIds": ["L12-T02"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": true,
+      "prompt": "Pattern 1 (Failed-Attack Swing Trap, 9:30-9:50) me Bottom Chart pichla swing low tod deta hai jabki Top Chart 50% bhi nahi tod pata aur Gold barely 3 pts (4306->4303) girta hai. Sahi interpretation aur entry trigger kya hai?",
+      "correctOption": "Aggressive sellers TRAPPED ho gaye hain (Fort control nahi toota); next confirming opposite candle (9:50 green across Top + Bottom + Gold) par BUY entry lo",
+      "distractors": [
+        { "text": "Bottom Chart ne low tod diya hai isliye 9:45 par breakout SELL le lo", "whyWrong": "L12-T02: yahi retail trap hai — Top Chart (Control) ne low nahi toda aur Gold barely move hua." },
+        { "text": "9:45 red candle chalti hui me hi bina 9:50 green confirmation ke BUY maar do", "whyWrong": "L12-T02 & L12-D06: 3-chart confirming opposite candle (9:50 green) ka wait mandatory hai." },
+        { "text": "Gold sirf 3 pts gira hai isliye market band hai, chart close kar do", "whyWrong": "L12-T02: heavy selling attack par bhi sirf 3 pt drop hona hi seller trap ka sabse bada proof hai." }
+      ]
+    },
+    {
+      "id": "L12-Q08", "lecture": "L12", "ruleIds": ["L12-T03", "L12-D01"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": true,
+      "prompt": "Pattern 2 (Asymmetric Swing-High/Low Break Divergence, 1:50-2:00) me ek chart 1:50 par apna prior swing high break kar deta hai jabki dusra FAIL ho jata hai. Entry ka sahi tareeqa kya hai?",
+      "correctOption": "1:50 sirf pehla weakness/trap warning hai — turant jump mat karo; control-shift confirmation candles (1:55 & 2:00 bearish) + Gold chart weakness/FVG ka wait karke SELL enter karo (jo pure OHLC SMC se ~40-45 min pehle signal deta hai)",
+      "distractors": [
+        { "text": "1:50 candle close hone se pehle hi bina confirmation ke aggressive SELL laga do", "whyWrong": "L12-T03: 1:50 pehla warning sign hai; control-shift confirmation candles (1:55 & 2:00) mandatory hain." },
+        { "text": "Ek chart ne high toda hai to breakout BUY pakka hai", "whyWrong": "L12-T03: dusre chart ka swing high na tod pana hi buyer weakness/trap divergence hai." },
+        { "text": "Order Flow entry hamesha normal OHLC SMC se 40-45 min LATE aati hai", "whyWrong": "L12-D01 & L12-T03 (1:01:03-1:01:44): Order Flow 40-45 min EARLIER trap expose kar deta hai." }
+      ]
+    },
+    {
+      "id": "L12-Q09", "lecture": "L12", "ruleIds": ["L12-T04"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": false,
+      "prompt": "Pattern 3 (Shrinking-Attack Equal-Highs vs Deep-Break Weak-Bounce, 1 Sep 5:10-5:35) ki exact pahchan kya hai?",
+      "correctOption": "Ek chart equal highs (ya minor higher highs) banate hue baar-baar lows todta jaye (shrinking buyer attacks, expanding seller attacks), jabki dusra chart ~90% retrace / low break karke sirf 30-50% weak bounce de -> liquidity grab (5:10-5:15) ke baad structure break (5:20/5:35) par entry",
+      "distractors": [
+        { "text": "Dono charts lagatar strong higher highs aur higher lows banayein", "whyWrong": "L12-T04: wo clean uptrend hoga, Pattern 3 shrinking-attack divergence nahi." },
+        { "text": "Dusra chart 120% bounce karke naya high bana de", "whyWrong": "L12-T04: dusre chart par ~90% drop/low-break ke baad sirf 30-50% weak bounce hona zaroori hai." },
+        { "text": "Liquidity grab hote hi structure break ka wait kiye bina turant sell maar do", "whyWrong": "L12-T04: structure break (5:20/5:35) entry confirm karta hai." }
+      ]
+    },
+    {
+      "id": "L12-Q10", "lecture": "L12", "ruleIds": ["L12-T05"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": false,
+      "prompt": "Pattern 4 (Trend-Pullback Final-Leg Size Mismatch, 9:25-10:10) me strong trend leg + 30-50% pullback + minor break ke baad final counter-attempt leg dono Order Flow charts par kaisi dikhti hai?",
+      "correctOption": "Ek chart par LARGE (heavy trapped counter-trend participation, e.g. 9:25) aur dusre chart par SMALL — phir subsequent swing break (9:50/10:10) trapped counterparties aur trend continuation confirm karta hai",
+      "distractors": [
+        { "text": "Dono charts par final counter-attempt leg bilkul barabar aur flat hoti hai", "whyWrong": "L12-T05: ek chart par LARGE aur dusre par SMALL leg-size mismatch hi Pattern 4 ka core signal hai." },
+        { "text": "Strong trend leg ke baad 95% reversal aana chahiye aur koi pullback nahi", "whyWrong": "L12-T05: 30-50% pullback + ~90%/minor swing break ke baad leg-size mismatch dekha jata hai." },
+        { "text": "LARGE leg ka matlab trend hamesha reverse ho gaya", "whyWrong": "L12-T05: LARGE vs SMALL divergence trapped counter-traders dikhati hai jo trend continuation fuel karte hain." }
+      ]
+    },
+    {
+      "id": "L12-Q11", "lecture": "L12", "ruleIds": ["L12-T06"], "topicId": "T43_CUMULATIVE_DELTA_DIVERGENCE_AND_TRAP_PATTERNS", "cumulative": true,
+      "prompt": "Pattern 5A (Fake Swing-Break Filter) aur Pattern 5B (3-Swing L-M-R & Double-Top/Bottom Failure) kaise kaam karte hain?",
+      "correctOption": "5A: Ek chart high tode jabki dusra 50% ke neeche rahe -> DO NOT BUY (trap filter), dono charts ka downward break align (12:10) hone par SELL lo. 5B: Dono charts par synchronized 3-swing Left-Mid-Right (7:50) YA ek chart par Double Top/Bottom jabki dusra wahan pahunchne me fail ho (4:05)",
+      "distractors": [
+        { "text": "5A me ek chart high todte hi BUY karna mandatory hai, dusra chart 50% ke neeche ho to aur achha", "whyWrong": "L12-T06: bilkul ulta — dusra chart <50% hona BUY trap filter hai (DO NOT BUY!)." },
+        { "text": "5B me 3-swing ka Left swing sabse highest hona chahiye bearish ke liye", "whyWrong": "L12-T06: bearish 3-swing me MID swing sabse highest (aur bullish me MID sabse lowest) hota hai." },
+        { "text": "5B Double Top me dono charts ka exact equal top banana zaroori hai", "whyWrong": "L12-T06 (4:05): ek chart Double Top/Bottom banaye jabki dusra wahan tak pahunchne me FAIL ho — yahi divergence hai." }
+      ]
+    },
+    {
+      "id": "L12-Q12", "lecture": "L12", "ruleIds": ["L12-E01"], "topicId": "T44_ORDER_FLOW_EXECUTION_SMC_CONFLUENCE_AND_DATA_BOUNDARY", "cumulative": false,
+      "prompt": "Trapped-Position Panic-Close Fuel Law (L12-E01) ke hisaab se jab trapped breakout/FVG buyers panic hokar ya retest par breakeven me apni BUY position close karte hain, to market me kya hota hai?",
+      "correctOption": "BUY position close karne se automatic SELL orders execute hote hain, jo downward selling pressure ko aur tez accelerate karte hain (mirror for trapped sellers fueling upward rallies)",
+      "distractors": [
+        { "text": "BUY position close karne se extra BUY orders create hote hain aur price upar jata hai", "whyWrong": "L12-E01: mechanical order book rule — long (BUY) exit hamesha SELL order se close hota hai." },
+        { "text": "Position close karne ka price par koi asar nahi padta, sirf fresh entries move karti hain", "whyWrong": "L12-E01 (37:16-37:51, 1:54:06-1:56:06): trapped traders ka panic-close/SL hi institutional moves ka major fuel hai." },
+        { "text": "Trapped buyers kabhi breakeven par exit nahi karte", "whyWrong": "L12-E01: minor retest par trapped buyers breakeven/small loss me cut karte hain jisse fresh sell wave aati hai." }
+      ]
+    },
+    {
+      "id": "L12-Q13", "lecture": "L12", "ruleIds": ["L12-E02", "L12-E03"], "topicId": "T44_ORDER_FLOW_EXECUTION_SMC_CONFLUENCE_AND_DATA_BOUNDARY", "cumulative": true,
+      "prompt": "Order Flow Module 1 ke liye primary practical timeframes aur mandatory High-Volume Session Filter kya hai?",
+      "correctOption": "Primary practical TFs = 5m aur 15m (scale-aware raho; 1H rare par massive institutional traps deta hai). Strictly active high-volume sessions me trade lo: Asian ~7:30-8:00+, London, New York, London Close — 4:00 AM post-open low-volume chop avoid karo",
+      "distractors": [
+        { "text": "Sirf 1m chart aur 4:00 AM post-open chop sabse best hai kyunki volatility kam hoti hai", "whyWrong": "L12-E02 & L12-E03: 4:00 AM chop sirf 8-10 pt noise deta hai; 5m/15m active high-volume sessions me best kaam karta hai." },
+        { "text": "5m Order Flow signal milne par hamesha 1H/Daily mega-rally ke liye hold karna chahiye", "whyWrong": "L12-E02 (40:33-40:44): 5m par 1H scale expect mat karo — timeframe scale-discipline rakho." },
+        { "text": "1H chart par Order Flow bilkul kaam nahi karta", "whyWrong": "L12-E02 (1:52:02-1:56:13): 1H par bhi work karta hai, bas signals rare aur high-impact hote hain." }
+      ]
+    },
+    {
+      "id": "L12-Q14", "lecture": "L12", "ruleIds": ["L12-E04"], "topicId": "T44_ORDER_FLOW_EXECUTION_SMC_CONFLUENCE_AND_DATA_BOUNDARY", "cumulative": false,
+      "prompt": "Lecture 12 me Order Flow trade ka Stop-Loss kahan anchor kiya jata hai, aur profit booking ka live Order Flow Exit Trigger kya hai?",
+      "correctOption": "SL entry candle/swing ke bahar (+ optional 5-10 pt buffer) YA safe structural anchor (past swing / OB / FVG ke bahar) rakho; Exit Trigger = jab dual Order Flow charts par opposing divergence print hone lage (e.g., 2:05 exit)",
+      "distractors": [
+        { "text": "Order Flow trades me SL lagane ki zaroorat nahi hoti kyunki traps 100% accurate hote hain", "whyWrong": "L12-E04: speaker explicitly entry candle/swing ya past structural anchor SL rakhna sikhate hain." },
+        { "text": "Opposing divergence dikhne par position double (pyramid) kar deni chahiye", "whyWrong": "L12-E04 (1:37:50-1:38:00): opposing divergence exit/profit-booking signal hai, add-on nahi." },
+        { "text": "Hamesha fixed 2-point SL aur fixed 200-point TP rakho", "whyWrong": "L12-E04: SL structural/candle-based (+ optional 5-10 pt buffer) aur exit opposing divergence aware hota hai." }
+      ]
+    },
+    {
+      "id": "L12-Q15", "lecture": "L12", "ruleIds": ["L12-E05"], "topicId": "T44_ORDER_FLOW_EXECUTION_SMC_CONFLUENCE_AND_DATA_BOUNDARY", "cumulative": true,
+      "prompt": "Lecture 12 ke opening hype ('SMC/ICT becomes useless') vs 1:48:05-1:51:44 ke actual operational teaching ko reconcile karte hue (E57), SMC/ICT aur Order Flow ko saath me kaise use karna chahiye?",
+      "correctOption": "Order Flow ko apne HTF SMC PoIs (Daily OB, FVG, Mitigation Block, Breaker Block, Liquidity Grab, S/R) ke saath confirmation filter ke roop me combine karo — jaise Daily Bearish OB hone par bearish Order Flow divergences hunt karo, aur jis PoI par divergence na bane use skip karo",
+      "distractors": [
+        { "text": "L01-L11 ke saare SMC rules delete kar do aur bina HTF PoI/Bias dekhe random 5m divergences trade karo", "whyWrong": "L12-E05 & E57: speaker ne khud 1:48:05-1:51:44 par Daily Bearish OB + Order Flow confluence rule sikhaya hai." },
+        { "text": "Agar HTF PoI par Order Flow divergence na bane tab bhi blind limit order rakh do", "whyWrong": "L12-E05: divergence absent hone par us trap PoI zone ko skip karna hi Order Flow filter ka asli faayda hai." },
+        { "text": "Order Flow sirf retail S/R par chalta hai, Mitigation ya Breaker Block par nahi", "whyWrong": "L12-E05 (1:50:35-1:51:44): speaker explicitly OB, FVG, Mitigation Block, Breaker Block aur S/R sab ke saath combine karna batate hain." }
+      ]
+    },
+    {
+      "id": "L12-Q16", "lecture": "L12", "ruleIds": ["L12-P01", "L12-D01", "L12-D05", "L12-D06", "L12-E03", "L12-E05"], "topicId": "T44_ORDER_FLOW_EXECUTION_SMC_CONFLUENCE_AND_DATA_BOUNDARY", "cumulative": true,
+      "prompt": "Real CME Order Flow data boundary (E58/G54) aur L12 complete operational workflow ke hisaab se kaunsa statement 100% accurate aur honest hai?",
+      "correctOption": "Real Order Flow ke liye CME Futures tick/bid-ask data (Rithmic/dxFeed) chahiye — plain MT5 OHLC CSVs se fake delta kabhi fabricate nahi kiya ja sakta (G54). Operational edge = HTF SMC PoI + Active High-Volume Session + Dual Fort Control/Attack Divergence + 3-Chart Confirmation + Opposing-Divergence Exit",
+      "distractors": [
+        { "text": "Plain MT5 OHLC candle body size ko 100 se multiply karke exact CME Net Delta nikala ja sakta hai", "whyWrong": "E58 & G54: OHLC se CME aggressive buy/sell contract counts kabhi fabricate nahi kiye ja sakte." },
+        { "text": "GUARDEER PRIME subscription lena aur Rs 60-70k/month prop-firm income guarantee hona graded SMC rule hai", "whyWrong": "L12-P01 & E71: commercial software pitch (GUARDEER PRIME, ASR 'Gwayar Prime') aur prop-firm income projections strictly ungraded meta ke roop me isolated hain." },
+        { "text": "Order Flow me 3-chart confirmation aur session filter optional hain", "whyWrong": "L12-D06 & L12-E03: dono mandatory execution filters hain." }
+      ]
+    }
+  ]
+}

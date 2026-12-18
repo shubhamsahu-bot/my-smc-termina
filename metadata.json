@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Institutional SMC Muscle Memory Training System",
+  "description": "Offline-first PWA trading simulator and cumulative 12-lecture Smart Money Concepts (SMC) training system built on historical XAUUSD data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

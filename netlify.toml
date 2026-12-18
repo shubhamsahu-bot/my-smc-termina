@@ -1,0 +1,51 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Route /api/* to Netlify Functions BEFORE SPA fallback
+[[redirects]]
+  from = "/api/health"
+  to = "/.netlify/functions/health"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/live/fetch-sheet"
+  to = "/.netlify/functions/fetch-sheet"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/live/ai-analyze"
+  to = "/.netlify/functions/ai-analyze"
+  status = 200
+  force = true
+
+# SPA fallback for React routes
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Ensure mobile PWA always picks up the latest build
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/manifest.webmanifest"
+  [headers.values]
+    Cache-Control = "no-cache"
