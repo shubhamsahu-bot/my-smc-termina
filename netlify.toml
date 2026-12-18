@@ -28,6 +28,12 @@
   status = 200
   force = true
 
+[[redirects]]
+  from = "/api/live/send-telegram"
+  to = "/.netlify/functions/send-telegram"
+  status = 200
+  force = true
+
 # SPA fallback for React routes
 [[redirects]]
   from = "/*"
