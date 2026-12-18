@@ -12,6 +12,7 @@ import {
   Maximize2,
   Pause,
   Play,
+  RefreshCw,
   RotateCcw,
   Trash2,
   Upload,
@@ -45,20 +46,31 @@ import { LECTURE_HINGLISH_GUIDES } from './data/hinglishRuleHelper';
 import {
   clearAllSampleCandles,
   clearSampleCandlesForTimeframe,
+  clearSignalHistory,
   createDefaultProgress,
+  deleteJournalEntry,
+  deleteSignalHistoryRecord,
   getAllTimeframeStats,
   getCandlesForTimeframe,
+  importJournalEntries,
   loadCustomLectures,
+  loadJournalEntries,
   loadMistakes,
+  loadSignalHistory,
   loadTrades,
   loadUserProgress,
   replaceAllMistakes,
   replaceAllTrades,
   saveCustomLecture,
+  saveJournalEntry,
   saveMistake,
   saveTrade,
   saveUserProgress,
   upsertCandlesIncremental,
+  upsertSignalHistoryRecord,
+  type JournalEntryRecord,
+  type SignalHistoryRecord,
+  type SignalOutcomeStatus,
 } from './services/idbStorage';
 import { parseMt5CsvText } from './services/mt5CsvParser';
 import {
@@ -128,10 +140,21 @@ import { ConceptVaultView } from './components/ConceptVaultView';
 import { MistakeLoopHeatmapView } from './components/MistakeLoopHeatmapView';
 import { DataSyncHubView } from './components/DataSyncHubView';
 import { LiveMonitorView } from './components/LiveMonitorView';
+import { TradingJournalView } from './components/TradingJournalView';
 import { OfflineIndicator, PWAInstallButton } from './components/PWAControls';
-import { decodeShareableLiveConfigFromUrl } from './services/liveSheetService';
+import {
+  decodeShareableLiveConfigFromUrl,
+  fetchLiveCandlesOnce,
+  filterCurrentIstDateCandles,
+  loadLiveFeedConfig,
+  mergeLiveCandlesWithOffline,
+  normalizeLiveSymbol,
+  validateLiveFeedConfig,
+  type LiveFeedConfig,
+  type LiveTimeframe,
+} from './services/liveSheetService';
 
-type NavView = 'TERMINAL' | 'LIVE' | 'CURRICULUM' | 'VAULT' | 'MISTAKES' | 'DATA_SYNC';
+type NavView = 'TERMINAL' | 'LIVE' | 'JOURNAL' | 'CURRICULUM' | 'VAULT' | 'MISTAKES' | 'DATA_SYNC';
 type TrainingMode =
   | 'MODE_A_MASTERY'
   | 'MODE_LIVE_PRACTICE'
@@ -300,6 +323,22 @@ export default function App() {
   const [mistakes, setMistakes] = useState<MistakeLogRecord[]>([]);
   const [trades, setTrades] = useState<SimulatedTrade[]>([]);
   const [customLectures, setCustomLectures] = useState<CustomLectureModule[]>([]);
+  const [signalHistory, setSignalHistory] = useState<SignalHistoryRecord[]>([]);
+  const [journalEntries, setJournalEntries] = useState<JournalEntryRecord[]>([]);
+  const [journalSignalDraft, setJournalSignalDraft] = useState<SignalHistoryRecord | null>(null);
+
+  // Active Google Sheet Live Feed overlay for Replay Mode (strictly RAM-only; never written to IndexedDB)
+  const [activeLiveFeedConfig, setActiveLiveFeedConfig] = useState<LiveFeedConfig | null>(() => {
+    const candidate = initialLiveLink?.config ?? loadLiveFeedConfig();
+    return candidate && validateLiveFeedConfig(candidate) === null ? candidate : null;
+  });
+  const [activeLiveFeedConnected, setActiveLiveFeedConnected] = useState<boolean>(false);
+  const [liveReplayCandlesByTf, setLiveReplayCandlesByTf] =
+    useState<Partial<Record<LiveTimeframe, Candle[]>> | null>(null);
+  const [replayLiveAutoSync, setReplayLiveAutoSync] = useState<boolean>(false);
+  const [replayLiveSyncing, setReplayLiveSyncing] = useState<boolean>(false);
+  const [replayLiveSyncedLabel, setReplayLiveSyncedLabel] = useState<string | null>(null);
+  const replayAutoPulledRef = useRef<boolean>(false);
 
   const curriculum = useMemo(
     () => buildCurriculumSnapshot(customLectures),
@@ -476,44 +515,137 @@ export default function App() {
   useEffect(() => {
     let active = true;
     (async () => {
-      const [{ loaded, stats, derivedFrom }, savedProg, savedMistakes, savedTrades, savedCustom] =
-        await Promise.all([
+      try {
+        const [
+          { loaded, stats, derivedFrom },
+          savedProg,
+          savedMistakes,
+          savedTrades,
+          savedCustom,
+          savedSignals,
+          savedJournal,
+        ] = await Promise.all([
           refreshCandlesFromIdb(),
           loadUserProgress(),
           loadMistakes(),
           loadTrades(),
           loadCustomLectures(),
+          loadSignalHistory(),
+          loadJournalEntries(),
         ]);
-      if (!active) return;
+        if (!active) return;
 
-      setProgress(savedProg);
-      setMistakes(savedMistakes);
-      setTrades(savedTrades);
-      setCustomLectures(savedCustom);
+        setProgress(savedProg);
+        setMistakes(savedMistakes);
+        setTrades(savedTrades);
+        setCustomLectures(savedCustom);
+        setSignalHistory(savedSignals);
+        setJournalEntries(savedJournal);
 
-      // Prefer a directly uploaded real CSV timeframe before auto-derived higher TFs
-      const directMt5Tf = TF_PICK_PRIORITY.find(
-        (tf) => stats.find((s) => s.timeframe === tf)?.source === 'mt5' && !derivedFrom[tf]
-      );
-      const anyMt5Tf = TF_PICK_PRIORITY.find(
-        (tf) => stats.find((s) => s.timeframe === tf)?.source === 'mt5'
-      );
-      const sampleTf = TF_PICK_PRIORITY.find(
-        (tf) => stats.find((s) => s.timeframe === tf)?.source === 'sample'
-      );
-      const initialTf: Timeframe = directMt5Tf ?? anyMt5Tf ?? sampleTf ?? 'M15';
-      setTimeframe(initialTf);
-      if (loaded[initialTf].length > 0) {
-        initDefaultRangeForTf(initialTf, loaded[initialTf]);
+        // Prefer a directly uploaded real CSV timeframe before auto-derived higher TFs
+        const directMt5Tf = TF_PICK_PRIORITY.find(
+          (tf) => stats.find((s) => s.timeframe === tf)?.source === 'mt5' && !derivedFrom[tf]
+        );
+        const anyMt5Tf = TF_PICK_PRIORITY.find(
+          (tf) => stats.find((s) => s.timeframe === tf)?.source === 'mt5'
+        );
+        const sampleTf = TF_PICK_PRIORITY.find(
+          (tf) => stats.find((s) => s.timeframe === tf)?.source === 'sample'
+        );
+        const initialTf: Timeframe = directMt5Tf ?? anyMt5Tf ?? sampleTf ?? 'M15';
+        setTimeframe(initialTf);
+        if (loaded[initialTf].length > 0) {
+          initDefaultRangeForTf(initialTf, loaded[initialTf]);
+        }
+      } catch {
+        // Ignore blocked/restricted IndexedDB environments so the terminal still boots cleanly
+      } finally {
+        if (active) setInitializing(false);
       }
-      setInitializing(false);
     })();
     return () => {
       active = false;
     };
   }, [refreshCandlesFromIdb, initDefaultRangeForTf]);
 
-  const currentTfCandles = candlesByTf[timeframe];
+  const mergedCandlesByTf = useMemo(
+    () => mergeLiveCandlesWithOffline(candlesByTf, liveReplayCandlesByTf),
+    [candlesByTf, liveReplayCandlesByTf]
+  );
+
+  const currentTfCandles = mergedCandlesByTf[timeframe];
+
+  // Signal History & Trading Journal persistence handlers (IndexedDB)
+  const handleUpsertSignalHistory = useCallback(async (rec: SignalHistoryRecord) => {
+    await upsertSignalHistoryRecord(rec);
+    setSignalHistory((prev) => {
+      const idx = prev.findIndex((r) => r.id === rec.id || r.fingerprint === rec.fingerprint);
+      const next = idx >= 0 ? prev.map((r, i) => (i === idx ? rec : r)) : [rec, ...prev];
+      return next.sort((a, b) => b.triggeredAtIso.localeCompare(a.triggeredAtIso));
+    });
+  }, []);
+
+  const signalHistoryRef = useRef<SignalHistoryRecord[]>(signalHistory);
+  useEffect(() => {
+    signalHistoryRef.current = signalHistory;
+  }, [signalHistory]);
+
+  const handleUpdateSignalStatus = useCallback(async (id: string, status: SignalOutcomeStatus) => {
+    const existing = signalHistoryRef.current.find((r) => r.id === id);
+    if (!existing) return;
+    const updatedRec: SignalHistoryRecord = {
+      ...existing,
+      status,
+      statusManual: true,
+      updatedAtIso: new Date().toISOString(),
+    };
+    setSignalHistory((prev) => prev.map((r) => (r.id === id ? updatedRec : r)));
+    await upsertSignalHistoryRecord(updatedRec);
+  }, []);
+
+  const handleDeleteSignalHistory = useCallback(async (id: string) => {
+    await deleteSignalHistoryRecord(id);
+    setSignalHistory((prev) => prev.filter((r) => r.id !== id));
+  }, []);
+
+  const handleClearSignalHistory = useCallback(async () => {
+    await clearSignalHistory();
+    setSignalHistory([]);
+    showToast('Signal history clear ho gayi.');
+  }, [showToast]);
+
+  const handleSaveJournalEntry = useCallback(async (entry: JournalEntryRecord) => {
+    await saveJournalEntry(entry);
+    setJournalEntries((prev) => {
+      const idx = prev.findIndex((e) => e.id === entry.id);
+      const next = idx >= 0 ? prev.map((e, i) => (i === idx ? entry : e)) : [entry, ...prev];
+      return next.sort((a, b) => {
+        const d = b.dateIst.localeCompare(a.dateIst);
+        return d !== 0 ? d : b.updatedAtIso.localeCompare(a.updatedAtIso);
+      });
+    });
+  }, []);
+
+  const handleImportJournalEntries = useCallback(async (entries: JournalEntryRecord[]) => {
+    const count = await importJournalEntries(entries);
+    setJournalEntries(await loadJournalEntries());
+    return count;
+  }, []);
+
+  const handleDeleteJournalEntry = useCallback(async (id: string) => {
+    await deleteJournalEntry(id);
+    setJournalEntries((prev) => prev.filter((e) => e.id !== id));
+  }, []);
+
+  const handleOpenSignalInJournal = useCallback((rec: SignalHistoryRecord) => {
+    setJournalSignalDraft(rec);
+    setNav('JOURNAL');
+  }, []);
+
+  const handleActiveLiveFeedChange = useCallback((cfg: LiveFeedConfig | null, connected: boolean) => {
+    setActiveLiveFeedConfig(cfg && validateLiveFeedConfig(cfg) === null ? cfg : null);
+    setActiveLiveFeedConnected(connected);
+  }, []);
 
   const hasAnySampleData = useMemo(
     () => tfStats.some((s) => s.source === 'sample' && s.count > 0),
@@ -823,16 +955,16 @@ export default function App() {
         h4Bias: 'NEUTRAL',
         h1Bias: 'NEUTRAL',
         m15Bias: 'NEUTRAL',
-        d1HasData: candlesByTf.D1.length >= 8,
-        h4HasData: candlesByTf.H4.length >= 8,
-        h1HasData: candlesByTf.H1.length >= 8,
+        d1HasData: mergedCandlesByTf.D1.length >= 8,
+        h4HasData: mergedCandlesByTf.H4.length >= 8,
+        h1HasData: mergedCandlesByTf.H1.length >= 8,
       };
     }
     const t = currentBar.time;
-    const d1Slice = sliceUpToTime(candlesByTf.D1, t, 60);
-    const h4Slice = sliceUpToTime(candlesByTf.H4, t, 80);
-    const h1Slice = sliceUpToTime(candlesByTf.H1, t, 80);
-    const m15Slice = sliceUpToTime(candlesByTf.M15, t, 120);
+    const d1Slice = sliceUpToTime(mergedCandlesByTf.D1, t, 60);
+    const h4Slice = sliceUpToTime(mergedCandlesByTf.H4, t, 80);
+    const h1Slice = sliceUpToTime(mergedCandlesByTf.H1, t, 80);
+    const m15Slice = sliceUpToTime(mergedCandlesByTf.M15, t, 120);
     return {
       d1Bias: d1Slice.length >= 8 ? analyzeSmcSlice(d1Slice).bias : 'NEUTRAL',
       h4Bias: h4Slice.length >= 8 ? analyzeSmcSlice(h4Slice).bias : 'NEUTRAL',
@@ -842,7 +974,7 @@ export default function App() {
       h4HasData: h4Slice.length >= 8,
       h1HasData: h1Slice.length >= 8,
     };
-  }, [candlesByTf.D1, candlesByTf.H4, candlesByTf.H1, candlesByTf.M15, currentBar]);
+  }, [mergedCandlesByTf.D1, mergedCandlesByTf.H4, mergedCandlesByTf.H1, mergedCandlesByTf.M15, currentBar]);
 
   const activeSpeakerEvent =
     mode === 'MODE_LIVE_PRACTICE' ? (speakerQueue[0] ?? null) : null;
@@ -1188,14 +1320,14 @@ export default function App() {
       seenSpeakerEventIdsRef.current.clear();
 
       if (mode === 'MODE_A_MASTERY') {
-        const nextBars = candlesByTf[nextTf];
+        const nextBars = mergedCandlesByTf[nextTf];
         if (nextBars.length === 0) {
           setQuickCsvTf(nextTf);
         }
         return;
       }
 
-      const nextBars = candlesByTf[nextTf];
+      const nextBars = mergedCandlesByTf[nextTf];
       if (nextBars.length === 0) {
         setReplayRangeStart(0);
         setReplayRangeEnd(0);
@@ -1258,7 +1390,7 @@ export default function App() {
       replayToDate,
       replayToTime,
       mode,
-      candlesByTf,
+      mergedCandlesByTf,
       derivedFromByTf,
       showPriorContext,
       clearSpeakerState,
@@ -2725,6 +2857,198 @@ export default function App() {
           : 0;
 
   const isReplayMode = mode !== 'MODE_A_MASTERY';
+
+  // Pull & merge current-date live candles from active Google Sheet directly into Replay Mode (RAM-only)
+  const handleSyncLiveSheetIntoReplay = useCallback(
+    async (cfgOverride?: LiveFeedConfig, selectTodayRange = false, silent = false) => {
+      const cfg = cfgOverride ?? activeLiveFeedConfig;
+      if (!cfg || validateLiveFeedConfig(cfg) !== null) {
+        if (!silent) showToast('Pehle Live tab me apni Google Sheet connect karo.');
+        return;
+      }
+      const symLabel = normalizeLiveSymbol(cfg.symbol) || 'Live';
+      setReplayLiveSyncing(true);
+      try {
+        const res = await fetchLiveCandlesOnce(cfg, false);
+        setLiveReplayCandlesByTf(res.byTf);
+        const nowSec = Math.floor(Date.now() / 1000);
+        setReplayLiveSyncedLabel(`${toIstTimeStr(nowSec, false)} IST`);
+
+        const nextMerged = mergeLiveCandlesWithOffline(candlesByTf, res.byTf);
+        const preferOrder: Timeframe[] = ['M5', 'M15', 'H1', 'M1', 'H4', 'D1'];
+        const targetTf: Timeframe =
+          nextMerged[timeframe].length > 0
+            ? timeframe
+            : preferOrder.find((tf) => nextMerged[tf].length > 0) ?? timeframe;
+        const targetBars = nextMerged[targetTf];
+        if (targetTf !== timeframe) {
+          setTimeframe(targetTf);
+        }
+
+        if (targetBars.length === 0) {
+          if (!silent) showToast(`Google Sheet me koi valid ${symLabel} candle nahi mili.`);
+          return;
+        }
+
+        const todaySlice = filterCurrentIstDateCandles(targetBars, nowSec);
+        if (selectTodayRange || rangeEmpty || currentTfCandles.length === 0) {
+          const idx = findIstRangeIndices(targetBars, todaySlice.dateIst, '00:00', todaySlice.dateIst, '23:59');
+          if (!idx.empty) {
+            setIsPlaying(false);
+            setReplayFromDate(todaySlice.dateIst);
+            setReplayFromTime('00:00');
+            setReplayToDate(todaySlice.dateIst);
+            setReplayToTime('23:59');
+            setReplayRangeStart(idx.start);
+            setReplayRangeEnd(idx.end);
+            setReplayIndex(idx.start);
+            setRangeEmpty(false);
+            setDrawings([]);
+            clearSpeakerState();
+            if (!silent) {
+              showToast(
+                `Live ${symLabel} ${targetTf} synced (${todaySlice.dateIst} · ${idx.end - idx.start + 1} candles) · Candle 1 se shuru!`
+              );
+            }
+          }
+        } else {
+          // Extend active range up to latest live bar without rewinding user's current replay candle
+          const anchorTime = currentTfCandles[replayIndex]?.time ?? null;
+          const isViewingToday = replayToDate === todaySlice.dateIst;
+          const nextToDate = isViewingToday ? todaySlice.dateIst : replayToDate || todaySlice.dateIst;
+          const nextToTime = isViewingToday ? '23:59' : replayToTime || '23:59';
+          const idx = findIstRangeIndices(
+            targetBars,
+            replayFromDate || todaySlice.dateIst,
+            replayFromTime || '00:00',
+            nextToDate,
+            nextToTime
+          );
+          if (!idx.empty) {
+            setReplayToDate(nextToDate);
+            setReplayToTime(nextToTime);
+            setReplayRangeStart(idx.start);
+            setReplayRangeEnd(idx.end);
+            if (anchorTime !== null) {
+              const found = findLastIndexAtOrBefore(targetBars, anchorTime);
+              if (found >= idx.start) {
+                setReplayIndex(Math.min(idx.end, found));
+              }
+            }
+          }
+          if (!silent) {
+            showToast(
+              `Live ${symLabel} ${targetTf} updated (${todaySlice.dateIst} · latest bar included, RAM-only).`
+            );
+          }
+        }
+      } catch (err) {
+        if (!silent) {
+          showToast(err instanceof Error ? err.message : 'Live sheet replay sync fail hua.');
+        }
+      } finally {
+        setReplayLiveSyncing(false);
+      }
+    },
+    [
+      activeLiveFeedConfig,
+      candlesByTf,
+      clearSpeakerState,
+      currentTfCandles,
+      rangeEmpty,
+      replayFromDate,
+      replayFromTime,
+      replayIndex,
+      replayToDate,
+      replayToTime,
+      showToast,
+      timeframe,
+    ]
+  );
+
+  const handleReplayTodayWithLive = useCallback(
+    (cfg: LiveFeedConfig, byTf: Record<LiveTimeframe, Candle[]>) => {
+      setActiveLiveFeedConfig(cfg);
+      setLiveReplayCandlesByTf(byTf);
+      const nowSec = Math.floor(Date.now() / 1000);
+      setReplayLiveSyncedLabel(`${toIstTimeStr(nowSec, false)} IST`);
+
+      const nextMerged = mergeLiveCandlesWithOffline(candlesByTf, byTf);
+      const preferOrder: Timeframe[] = ['M5', 'M15', 'H1', 'M1', 'H4', 'D1'];
+      const targetTf: Timeframe =
+        (byTf[timeframe]?.length ?? 0) > 0
+          ? timeframe
+          : preferOrder.find((tf) => (byTf[tf]?.length ?? 0) > 0) ?? 'M5';
+      const targetBars = nextMerged[targetTf];
+      const todaySlice = filterCurrentIstDateCandles(targetBars, nowSec);
+      const idx = findIstRangeIndices(targetBars, todaySlice.dateIst, '00:00', todaySlice.dateIst, '23:59');
+
+      setTimeframe(targetTf);
+      switchMode('MODE_B_REPLAY');
+      setNav('TERMINAL');
+      const symLabel = normalizeLiveSymbol(cfg.symbol) || 'Live';
+      if (!idx.empty) {
+        setReplayFromDate(todaySlice.dateIst);
+        setReplayFromTime('00:00');
+        setReplayToDate(todaySlice.dateIst);
+        setReplayToTime('23:59');
+        setReplayRangeStart(idx.start);
+        setReplayRangeEnd(idx.end);
+        setReplayIndex(idx.start);
+        setRangeEmpty(false);
+        showToast(
+          `Live ${symLabel} ${targetTf} (${todaySlice.dateIst} · ${idx.end - idx.start + 1} candles) Replay Mode me Candle 1 se load hua!`
+        );
+      } else {
+        showToast(`Live ${symLabel} ${targetTf} loaded in Replay Mode.`);
+      }
+    },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [candlesByTf, showToast, timeframe]
+  );
+
+  // Auto-pull current-date live candles once when entering Replay while the Google Sheet feed is active
+  useEffect(() => {
+    if (
+      nav === 'TERMINAL' &&
+      isReplayMode &&
+      activeLiveFeedConnected &&
+      activeLiveFeedConfig &&
+      !liveReplayCandlesByTf &&
+      !replayLiveSyncing &&
+      !replayAutoPulledRef.current
+    ) {
+      replayAutoPulledRef.current = true;
+      void handleSyncLiveSheetIntoReplay(activeLiveFeedConfig, currentTfCandles.length === 0, true);
+    }
+  }, [
+    activeLiveFeedConfig,
+    activeLiveFeedConnected,
+    currentTfCandles.length,
+    handleSyncLiveSheetIntoReplay,
+    isReplayMode,
+    liveReplayCandlesByTf,
+    nav,
+    replayLiveSyncing,
+  ]);
+
+  // Optional auto-sync timer inside Replay Mode
+  useEffect(() => {
+    if (
+      nav !== 'TERMINAL' ||
+      !isReplayMode ||
+      !replayLiveAutoSync ||
+      !activeLiveFeedConfig ||
+      activeLiveFeedConfig.refreshSec <= 0
+    ) {
+      return;
+    }
+    const id = window.setInterval(() => {
+      void handleSyncLiveSheetIntoReplay(activeLiveFeedConfig, false, true);
+    }, activeLiveFeedConfig.refreshSec * 1000);
+    return () => window.clearInterval(id);
+  }, [activeLiveFeedConfig, handleSyncLiveSheetIntoReplay, isReplayMode, nav, replayLiveAutoSync]);
+
   const showChartInStudy = mode === 'MODE_A_MASTERY' && showStudyChart;
   const availableMinDate =
     currentTfCandles.length > 0 ? toIstDateStr(currentTfCandles[0].time) : '';
@@ -2891,6 +3215,7 @@ export default function App() {
               [
                 ['TERMINAL', 'Terminal'],
                 ['LIVE', 'Live'],
+                ['JOURNAL', 'Journal'],
                 ['CURRICULUM', 'Curriculum'],
                 ['VAULT', 'Vault'],
                 ['MISTAKES', 'Mistakes'],
@@ -3294,9 +3619,46 @@ export default function App() {
                         </button>
                       </div>
 
-                      {currentTfCandles.length > 0 && (
-                        <div className="flex items-center gap-1.5 text-[11px]">
-                          {replayFromDate && (
+                      {(currentTfCandles.length > 0 || activeLiveFeedConfig || liveReplayCandlesByTf) && (
+                        <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
+                          {activeLiveFeedConfig && (
+                            <>
+                              <button
+                                type="button"
+                                disabled={replayLiveSyncing}
+                                onClick={() =>
+                                  void handleSyncLiveSheetIntoReplay(
+                                    activeLiveFeedConfig,
+                                    currentTfCandles.length === 0,
+                                    false
+                                  )
+                                }
+                                className="inline-flex items-center gap-1 rounded border border-emerald-300 bg-emerald-50 px-2 py-1 font-semibold text-emerald-800 hover:bg-emerald-100 disabled:opacity-50 whitespace-nowrap"
+                                title="Active Google Sheet se aaj ki live candles Replay me sync karo (sirf RAM me)"
+                              >
+                                <RefreshCw className={`h-3 w-3 ${replayLiveSyncing ? 'animate-spin' : ''}`} />
+                                {replayLiveSyncing ? 'Syncing...' : 'Sync Live Sheet'}
+                              </button>
+                              <button
+                                type="button"
+                                onClick={() => setReplayLiveAutoSync((v) => !v)}
+                                className={`rounded border px-2 py-1 font-medium whitespace-nowrap ${
+                                  replayLiveAutoSync
+                                    ? 'border-emerald-400 bg-emerald-600 text-white'
+                                    : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50'
+                                }`}
+                                title="Replay Mode me live sheet ko automatically refresh rakho"
+                              >
+                                Auto: {replayLiveAutoSync ? 'ON' : 'OFF'}
+                              </button>
+                            </>
+                          )}
+                          {replayLiveSyncedLabel && (
+                            <span className="font-mono text-[10px] text-emerald-700 whitespace-nowrap">
+                              Live {replayLiveSyncedLabel}
+                            </span>
+                          )}
+                          {currentTfCandles.length > 0 && replayFromDate && (
                             <button
                               type="button"
                               onClick={() =>
@@ -3307,31 +3669,35 @@ export default function App() {
                               Full Day
                             </button>
                           )}
-                          <button
-                            type="button"
-                            onClick={() => {
-                              const def = initDefaultRangeForTf(timeframe, currentTfCandles);
-                              if (def) showToast(`Latest din (${def.fromDate}) Candle 1 se load hua.`);
-                            }}
-                            className="rounded border border-slate-200 px-2 py-1 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
-                          >
-                            Latest Day
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() =>
-                              applyIstRange(
-                                toIstDateStr(currentTfCandles[0].time),
-                                toIstTimeStr(currentTfCandles[0].time),
-                                toIstDateStr(currentTfCandles[currentTfCandles.length - 1].time),
-                                toIstTimeStr(currentTfCandles[currentTfCandles.length - 1].time),
-                                'FIRST'
-                              )
-                            }
-                            className="rounded border border-slate-200 px-2 py-1 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
-                          >
-                            All CSV
-                          </button>
+                          {currentTfCandles.length > 0 && (
+                            <button
+                              type="button"
+                              onClick={() => {
+                                const def = initDefaultRangeForTf(timeframe, currentTfCandles);
+                                if (def) showToast(`Latest din (${def.fromDate}) Candle 1 se load hua.`);
+                              }}
+                              className="rounded border border-slate-200 px-2 py-1 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
+                            >
+                              Latest Day
+                            </button>
+                          )}
+                          {currentTfCandles.length > 0 && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                applyIstRange(
+                                  toIstDateStr(currentTfCandles[0].time),
+                                  toIstTimeStr(currentTfCandles[0].time),
+                                  toIstDateStr(currentTfCandles[currentTfCandles.length - 1].time),
+                                  toIstTimeStr(currentTfCandles[currentTfCandles.length - 1].time),
+                                  'FIRST'
+                                )
+                              }
+                              className="rounded border border-slate-200 px-2 py-1 text-slate-700 hover:bg-slate-50 whitespace-nowrap"
+                            >
+                              All CSV
+                            </button>
+                          )}
                         </div>
                       )}
                     </div>
@@ -3891,6 +4257,29 @@ export default function App() {
             initialUrlConfig={initialLiveLink?.config ?? null}
             initialMobileHint={initialLiveLink?.mobileHint ?? false}
             onNotify={showToast}
+            signalHistory={signalHistory}
+            onUpsertSignalHistory={handleUpsertSignalHistory}
+            onUpdateSignalStatus={handleUpdateSignalStatus}
+            onDeleteSignalHistory={handleDeleteSignalHistory}
+            onClearSignalHistory={handleClearSignalHistory}
+            onOpenSignalInJournal={handleOpenSignalInJournal}
+            onReplayTodayWithLive={handleReplayTodayWithLive}
+            onActiveLiveFeedChange={handleActiveLiveFeedChange}
+          />
+        ) : nav === 'JOURNAL' ? (
+          <TradingJournalView
+            entries={journalEntries}
+            onSaveEntry={handleSaveJournalEntry}
+            onImportEntries={handleImportJournalEntries}
+            onDeleteEntry={handleDeleteJournalEntry}
+            signalHistory={signalHistory}
+            onUpdateSignalStatus={handleUpdateSignalStatus}
+            onDeleteSignal={handleDeleteSignalHistory}
+            onClearSignals={handleClearSignalHistory}
+            initialSignalDraft={journalSignalDraft}
+            onConsumeSignalDraft={() => setJournalSignalDraft(null)}
+            onNotify={showToast}
+            activeSymbol={normalizeLiveSymbol(activeLiveFeedConfig?.symbol) || 'XAUTUSD'}
           />
         ) : nav === 'CURRICULUM' ? (
           <CurriculumMapView
